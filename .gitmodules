@@ -1,0 +1,3 @@
+[submodule "shadcn-baselines"]
+	path = shadcn-baselines
+	url = https://github.com/csdog/shadcn-baselines.git
