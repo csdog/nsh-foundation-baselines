@@ -18,7 +18,7 @@ report. The upstream submodule was pinned to
 | Web | Chromium 151.0.7922.34, DejaVu, UTC, 1×, desktop and phone viewports, light and dark, `nsh.7372f1255f.wasm` |
 | Linux | Debian 13, GTK 4.18.6, GStreamer 1.26.2, Cairo, Xvfb at 96 DPI, light and dark |
 
-Windows, Android, and iOS are pending first capture and review.
+Windows and iOS are pending first capture and review.
 
 ## Linux capture refresh
 
@@ -28,6 +28,13 @@ matched pixel-for-pixel across two independent captures. The two Textarea
 cases were recaptured after disabling caret blinking. The gallery source
 remains `1cf41198376465779284b0b424dbd35e9c070621`. The capture and renderer
 settings are documented in the source changes through `e3c7a2b`.
+
+## Android gesture set
+
+The first Android set covers dismissing Drawer by dragging and advancing
+Carousel by swiping, each in light and dark themes. All four 1080 × 2400
+captures matched pixel-for-pixel on API 35 with the Pixel 6 emulator.
+[GitHub Actions capture and review](https://github.com/csdog/nsh-foundation-baselines/actions/runs/46411014645)
 
 The private UI baseline workflow accepts a source commit SHA and a platform.
 Jobs use GitHub-hosted runners. Linux runs in Debian 13 with Xvfb. Windows
