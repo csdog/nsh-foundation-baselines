@@ -41,6 +41,12 @@ Carousel by swiping, each in light and dark themes. All four 1080 × 2400
 captures matched pixel-for-pixel on API 35 with the Pixel 6 emulator.
 [GitHub Actions capture and review](https://github.com/csdog/nsh-foundation-baselines/actions/runs/46411014645)
 
+The expanded Android run also captured all 20 default cases twice with
+matching pixels. The additional 16 images cover Accordion, Blocks,
+Carousel navigation, Create, open Drawer, Installation, Switch, and
+Textarea in both themes.
+[Expanded capture and review](https://github.com/csdog/nsh-foundation-baselines/actions/runs/46421709547/attempts/2)
+
 ## iOS gesture set
 
 The first iOS set covers the same Drawer and Carousel interactions in light
