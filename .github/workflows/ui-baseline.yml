@@ -122,7 +122,10 @@ jobs:
           sdkmanager --install 'platforms;android-35' 'build-tools;35.0.1' "ndk;$ndk" emulator "$image"
           rustup target add x86_64-linux-android
           sudo chmod a+rw /dev/kvm
-          echo no | avdmanager create avd --force --name nsh-baseline --package "$image" --device pixel_6
+          export ANDROID_AVD_HOME="$RUNNER_TEMP/nsh-avd"
+          mkdir -p "$ANDROID_AVD_HOME"
+          avdmanager create avd --force --name nsh-baseline --package "$image" --device pixel_6 <<< no
+          "$ANDROID_HOME/emulator/emulator" -list-avds | grep -Fx nsh-baseline
           "$ANDROID_HOME/emulator/emulator" -avd nsh-baseline -no-window -no-audio -no-snapshot -no-boot-anim -gpu swiftshader_indirect \
             > "$RUNNER_TEMP/nsh-emulator.log" 2>&1 &
           emulator_pid=$!
