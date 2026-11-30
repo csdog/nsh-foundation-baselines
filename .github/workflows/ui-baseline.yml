@@ -123,14 +123,20 @@ jobs:
           rustup target add x86_64-linux-android
           sudo chmod a+rw /dev/kvm
           echo no | avdmanager create avd --force --name nsh-baseline --package "$image" --device pixel_6
-          emulator -avd nsh-baseline -no-window -no-audio -no-snapshot -no-boot-anim -gpu swiftshader_indirect \
+          "$ANDROID_HOME/emulator/emulator" -avd nsh-baseline -no-window -no-audio -no-snapshot -no-boot-anim -gpu swiftshader_indirect \
             > "$RUNNER_TEMP/nsh-emulator.log" 2>&1 &
-          if ! timeout 300 bash -c 'adb wait-for-device && until [[ $(adb shell getprop sys.boot_completed | tr -d "\r") == 1 ]]; do sleep 2; done'; then
-            cat "$RUNNER_TEMP/nsh-emulator.log"
-            exit 1
-          fi
-          adb shell input keyevent 82
-          echo "ANDROID_NDK_HOME=$ANDROID_HOME/ndk/$ndk" >> "$GITHUB_ENV"
+          emulator_pid=$!
+          for ((elapsed=0; elapsed<300; elapsed+=2)); do
+            if ! kill -0 "$emulator_pid" 2>/dev/null; then break; fi
+            if [[ $(adb shell getprop sys.boot_completed 2>/dev/null | tr -d '\r' || true) == 1 ]]; then
+              adb shell input keyevent 82
+              echo "ANDROID_NDK_HOME=$ANDROID_HOME/ndk/$ndk" >> "$GITHUB_ENV"
+              exit 0
+            fi
+            sleep 2
+          done
+          cat "$RUNNER_TEMP/nsh-emulator.log"
+          exit 1
       - name: Prepare the iOS simulator toolchain
         if: inputs.platform == 'ios'
         run: |
