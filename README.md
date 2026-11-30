@@ -54,12 +54,15 @@ and dark themes. All four 1320 × 2868 captures matched pixel-for-pixel on the
 iPhone 16 Pro Max simulator.
 [GitHub Actions capture and review](https://github.com/csdog/nsh-foundation-baselines/actions/runs/46407819082)
 
-The draft adds 13 screenshots whose first captures matched pixel-for-pixel
-across two independent simulator jobs. The gallery UI was unchanged between
-the source revisions. Accordion light and both Textarea screenshots are
-pending repeatability evidence.
+Thirteen more screenshots had matching first captures across two independent
+simulator jobs. The gallery UI was unchanged between the source revisions.
 [First simulator job](https://github.com/csdog/nsh-foundation-baselines/actions/runs/46423020272)
 · [Second simulator job](https://github.com/csdog/nsh-foundation-baselines/actions/runs/46430490985)
+
+The full review passed 20 cases in each capture pass, with every pair matching
+pixel-for-pixel. It provided the Accordion light and both Textarea references,
+bringing the iOS set to 20 screenshots.
+[Full simulator review](https://github.com/csdog/nsh-foundation-baselines/actions/runs/46440327977)
 
 ## Windows desktop set
 
