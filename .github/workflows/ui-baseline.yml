@@ -14,9 +14,9 @@ on:
         options: [web, linux, windows, android, ios]
         default: web
       mode:
-        description: Verify pinned baselines, review twice-captured candidates, or capture evidence
+        description: Verify pinned baselines, review candidates, capture evidence, or run Web motion checks
         type: choice
-        options: [verify, review, capture]
+        options: [verify, review, capture, motion]
         default: verify
       case:
         description: Case name or glob (optional)
@@ -29,7 +29,7 @@ permissions:
   contents: read
 
 env:
-  BASELINE_SHA: 557e444e3eb4aea7924fc0687e0c78ad9a8f3e4d
+  BASELINE_SHA: 1af3d21285ddfee4707795af2939229b0f6febd5
   NSH_VERSION: v0.7.0
   CARGO_PROFILE_DEV_DEBUG: '0'
   NO_HUSKY_HOOKS: '1'
@@ -146,6 +146,7 @@ jobs:
           rustup target add aarch64-apple-ios-sim
           xcrun simctl list devices booted available
       - name: Capture and compare screenshots
+        if: inputs.mode != 'motion'
         shell: bash
         working-directory: source
         env:
@@ -169,9 +170,25 @@ jobs:
             exec xvfb-run -a -s '-noreset -screen 0 1440x1000x24 -dpi 96' python scripts/ui-baseline/run.py "${args[@]}"
           fi
           python scripts/ui-baseline/run.py "${args[@]}"
+      - name: Capture Web motion checkpoints
+        if: inputs.mode == 'motion'
+        shell: bash
+        working-directory: source
+        env:
+          BASELINE_PLATFORM: ${{ inputs.platform }}
+          MOTION_CASE: ${{ inputs.case }}
+        run: |
+          if [[ "$BASELINE_PLATFORM" != web ]]; then
+            echo '::error::Motion checkpoints currently run on Web.'
+            exit 1
+          fi
+          args=()
+          if [[ -n "$MOTION_CASE" ]]; then args+=(--case "$MOTION_CASE"); fi
+          python scripts/ui-baseline/motion.py "${args[@]}"
       - uses: actions/upload-artifact@v4
-        if: always()
+        if: ${{ !cancelled() && (failure() || inputs.mode != 'verify') }}
         with:
-          name: ${{ inputs.platform }}-ui-report
-          path: source/target/ui-baseline/${{ inputs.platform }}/
+          name: ${{ inputs.platform }}-${{ inputs.mode == 'motion' && 'motion' || 'ui' }}-report
+          path: source/target/${{ inputs.mode == 'motion' && 'ui-motion' || 'ui-baseline' }}/${{ inputs.platform }}/
           if-no-files-found: ignore
+          retention-days: 7
