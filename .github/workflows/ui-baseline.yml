@@ -110,6 +110,9 @@ jobs:
         run: scripts/docs-web.sh
       - uses: android-actions/setup-android@v3
         if: inputs.platform == 'android'
+        with:
+          packages: platform-tools
+          log-accepted-android-sdk-licenses: false
       - name: Boot the Android baseline emulator
         if: inputs.platform == 'android'
         shell: bash
