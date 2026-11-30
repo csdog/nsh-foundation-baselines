@@ -127,3 +127,6 @@ jobs:
             --body "Reviewed source: $SOURCE_SHA. [Capture and review]($GITHUB_SERVER_URL/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID).")
           echo "Baseline publication PR: $pr" >> "$GITHUB_STEP_SUMMARY"
           gh pr merge "$pr" --merge --match-head-commit "$(git rev-parse HEAD)"
+          pin=$(gh pr view "$pr" --json mergeCommit --jq '.mergeCommit.oid')
+          [[ "$pin" =~ ^[a-f0-9]{40}$ ]]
+          echo "Approved baseline revision: $pin" >> "$GITHUB_STEP_SUMMARY"
