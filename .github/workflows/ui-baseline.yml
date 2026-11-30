@@ -34,9 +34,21 @@ env:
 
 jobs:
   baseline:
-    runs-on: ${{ inputs.platform == 'web' && fromJSON('["ubuntu-24.04"]') || fromJSON(format('["self-hosted","nsh-baseline-{0}"]', inputs.platform)) }}
+    runs-on: ${{ (inputs.platform == 'web' || inputs.platform == 'linux') && fromJSON('["ubuntu-24.04"]') || fromJSON(format('["self-hosted","nsh-baseline-{0}"]', inputs.platform)) }}
+    container: ${{ inputs.platform == 'linux' && 'debian:13' || '' }}
     timeout-minutes: 45
     steps:
+      - name: Set up the Linux renderer
+        if: inputs.platform == 'linux'
+        shell: bash
+        run: |
+          apt-get update
+          apt-get install -y build-essential ca-certificates curl git clang cmake pkg-config libssl-dev \
+            libgtk-4-dev libgstreamer1.0-dev libgstreamer-plugins-base1.0-dev \
+            fonts-dejavu-core fonts-dejavu-extra python3-venv xvfb xauth
+          python3 -m venv "$RUNNER_TEMP/nsh-baseline-venv"
+          curl --proto '=https' --tlsv1.2 -sSf https://sh.rustup.rs | sh -s -- -y --profile minimal
+          printf '%s\n' "$HOME/.cargo/bin" "$RUNNER_TEMP/nsh-baseline-venv/bin" >> "$GITHUB_PATH"
       - name: Validate the source commit input
         shell: bash
         env:
@@ -59,6 +71,7 @@ jobs:
         working-directory: baselines
         run: git submodule update --init --depth 1
       - uses: actions/setup-python@v5
+        if: inputs.platform != 'linux'
         with:
           python-version: '3.12'
       - run: python -m pip install -r source/scripts/ui-baseline/requirements.txt
@@ -77,6 +90,9 @@ jobs:
           CC_wasm32_unknown_unknown: clang
           AR_wasm32_unknown_unknown: llvm-ar
         run: scripts/docs-web.sh
+      - name: Install the Native Shell CLI on Linux
+        if: inputs.platform == 'linux'
+        run: cargo install --locked nsh-cli --version '=0.7.0'
       - name: Capture and compare screenshots
         shell: bash
         working-directory: source
@@ -94,6 +110,7 @@ jobs:
             args+=(--device "$BASELINE_DEVICE")
           fi
           if [[ "$BASELINE_PLATFORM" == linux && -z "${DISPLAY:-}" && -z "${WAYLAND_DISPLAY:-}" ]]; then
+            export GDK_BACKEND=x11 GTK_A11Y=none GSETTINGS_BACKEND=memory LC_ALL=C.UTF-8 TZ=UTC
             exec xvfb-run -a -s '-noreset -screen 0 1440x1000x24 -dpi 96' python scripts/ui-baseline/run.py "${args[@]}"
           fi
           python scripts/ui-baseline/run.py "${args[@]}"
