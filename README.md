@@ -27,6 +27,13 @@ cases were recaptured after disabling caret blinking. The gallery source
 remains `1cf41198376465779284b0b424dbd35e9c070621`. The capture and renderer
 settings are documented in the source changes through `e3c7a2b`.
 
+## Additional Web component states
+
+The additional 28 screenshots cover nested Drawer, Carousel first and last
+slides and RTL, keyboard-focused and disabled Switch, and open Popover.
+Each state was captured in both themes at desktop and phone widths and
+matched pixel-for-pixel across independent browser sessions.
+
 ## Android gesture set
 
 The first Android set covers dismissing Drawer by dragging and advancing
