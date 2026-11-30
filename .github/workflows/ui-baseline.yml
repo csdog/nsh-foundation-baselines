@@ -30,11 +30,13 @@ permissions:
 
 env:
   BASELINE_SHA: 551cda20ed0ea3b80421544ba053b1f6af1a2ab3
+  NSH_VERSION: v0.7.0
+  CARGO_PROFILE_DEV_DEBUG: '0'
   NO_HUSKY_HOOKS: '1'
 
 jobs:
   baseline:
-    runs-on: ${{ (inputs.platform == 'web' || inputs.platform == 'linux') && fromJSON('["ubuntu-24.04"]') || fromJSON(format('["self-hosted","nsh-baseline-{0}"]', inputs.platform)) }}
+    runs-on: ${{ fromJSON('{"web":"ubuntu-24.04","linux":"ubuntu-24.04","windows":"windows-2025","android":"ubuntu-24.04","ios":"macos-15"}')[inputs.platform] }}
     container: ${{ inputs.platform == 'linux' && 'debian:13' || '' }}
     timeout-minutes: 45
     steps:
@@ -75,6 +77,23 @@ jobs:
         with:
           python-version: '3.12'
       - run: python -m pip install -r source/scripts/ui-baseline/requirements.txt
+      - name: Install the pinned Native Shell distribution
+        if: inputs.platform != 'windows'
+        shell: bash
+        run: |
+          release="https://github.com/longbridge/nsh/releases/download/$NSH_VERSION"
+          curl -fsSL "$release/install.sh" -o "$RUNNER_TEMP/install-nsh.sh"
+          NSH_INSTALL_DIR="$RUNNER_TEMP/nsh" sh "$RUNNER_TEMP/install-nsh.sh"
+          echo "$RUNNER_TEMP/nsh/bin" >> "$GITHUB_PATH"
+      - name: Install the pinned Native Shell Windows distribution
+        if: inputs.platform == 'windows'
+        shell: pwsh
+        run: |
+          $env:NSH_INSTALL_DIR = Join-Path $env:RUNNER_TEMP 'nsh'
+          $installer = Join-Path $env:RUNNER_TEMP 'install-nsh.ps1'
+          Invoke-WebRequest "https://github.com/longbridge/nsh/releases/download/$env:NSH_VERSION/install.ps1" -OutFile $installer
+          & $installer
+          Join-Path $env:NSH_INSTALL_DIR 'bin' | Out-File -FilePath $env:GITHUB_PATH -Encoding utf8 -Append
       - name: Set up the Web renderer
         if: inputs.platform == 'web'
         run: |
@@ -82,7 +101,6 @@ jobs:
           sudo apt-get install -y clang llvm fonts-dejavu-core fonts-dejavu-extra
           rustup target add wasm32-unknown-unknown
           python -m playwright install --with-deps --only-shell chromium
-          cargo install --locked nsh-cli --version '=0.7.0'
       - name: Build Web docs
         if: inputs.platform == 'web'
         working-directory: source
@@ -90,9 +108,29 @@ jobs:
           CC_wasm32_unknown_unknown: clang
           AR_wasm32_unknown_unknown: llvm-ar
         run: scripts/docs-web.sh
-      - name: Install the Native Shell CLI on Linux
-        if: inputs.platform == 'linux'
-        run: cargo install --locked nsh-cli --version '=0.7.0'
+      - name: Boot the Android baseline emulator
+        if: inputs.platform == 'android'
+        shell: bash
+        run: |
+          image='system-images;android-35;google_apis;x86_64'
+          ndk='27.3.13750724'
+          sdkmanager --install 'platforms;android-35' 'build-tools;35.0.1' "ndk;$ndk" emulator "$image"
+          rustup target add x86_64-linux-android
+          sudo chmod a+rw /dev/kvm
+          echo no | avdmanager create avd --force --name nsh-baseline --package "$image" --device pixel_6
+          emulator -avd nsh-baseline -no-window -no-audio -no-snapshot -no-boot-anim -gpu swiftshader_indirect \
+            > "$RUNNER_TEMP/nsh-emulator.log" 2>&1 &
+          if ! timeout 300 bash -c 'adb wait-for-device && until [[ $(adb shell getprop sys.boot_completed | tr -d "\r") == 1 ]]; do sleep 2; done'; then
+            cat "$RUNNER_TEMP/nsh-emulator.log"
+            exit 1
+          fi
+          adb shell input keyevent 82
+          echo "ANDROID_NDK_HOME=$ANDROID_HOME/ndk/$ndk" >> "$GITHUB_ENV"
+      - name: Prepare the iOS simulator toolchain
+        if: inputs.platform == 'ios'
+        run: |
+          rustup target add aarch64-apple-ios-sim
+          xcrun simctl list devices booted available
       - name: Capture and compare screenshots
         shell: bash
         working-directory: source

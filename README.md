@@ -21,8 +21,9 @@ report. The upstream submodule was pinned to
 Windows, Android, and iOS are pending first capture and review.
 
 The private UI baseline workflow accepts a source commit SHA and a platform.
-Web and Linux use GitHub-hosted runners. Linux runs in Debian 13 with Xvfb.
-Windows, Android, and iOS use runners labeled `nsh-baseline-<platform>`.
+Jobs use GitHub-hosted runners. Linux runs in Debian 13 with Xvfb. Windows
+uses the Windows desktop host. The mobile jobs use an Android API 35
+emulator and the Xcode simulator.
 Keep the workflow's `BASELINE_SHA` on the approved screenshot commit. Update
 the pin after approving and committing a replacement set. Download the
 `<platform>-ui-report` artifact to inspect the screenshots and diagnostics.
