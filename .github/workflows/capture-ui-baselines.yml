@@ -191,11 +191,16 @@ jobs:
           case "$BASELINE_PLATFORM" in
             web) python scripts/ui-baseline/motion.py "${args[@]}" ;;
             android)
-              command -v ffmpeg >/dev/null || sudo apt-get install -y ffmpeg
+              if ! command -v ffmpeg >/dev/null || ! command -v ffprobe >/dev/null; then
+                sudo apt-get -o Acquire::Retries=3 update
+                sudo apt-get -o Acquire::Retries=3 install -y --no-install-recommends ffmpeg
+              fi
               python scripts/ui-baseline/native_motion.py --platform android --device "${MOTION_DEVICE:-emulator-5554}" "${args[@]}"
               ;;
             ios)
-              command -v ffmpeg >/dev/null || brew install ffmpeg
+              if ! command -v ffmpeg >/dev/null || ! command -v ffprobe >/dev/null; then
+                brew install ffmpeg
+              fi
               python scripts/ui-baseline/native_motion.py --platform ios --device "${MOTION_DEVICE:-iPhone 16 Pro Max}" "${args[@]}"
               ;;
             *) echo '::error::Motion capture supports Web, Android, and iOS.'; exit 1 ;;
