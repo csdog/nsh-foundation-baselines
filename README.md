@@ -1,0 +1,21 @@
+# NSH Foundation UI baselines
+
+Each platform directory contains approved NSH screenshots. Verifiers pin
+this repository to a full commit SHA. The `shadcn-baselines` submodule
+provides upstream screenshots for manual reference.
+
+## Initial Web and Linux set
+
+The 288 Web and 16 Linux images were imported byte-for-byte from the
+approved references in the NSH workspace. Fresh captures of NSH Foundation
+`1cf41198376465779284b0b424dbd35e9c070621` passed all 304 comparisons.
+Review included the Web and Linux screenshot overviews and the per-case
+report. The upstream submodule was pinned to
+`3d48a3317291a3d33ae3102542b3120973aad043` for that review.
+
+| Platform | Capture environment |
+| --- | --- |
+| Web | Chromium 151.0.7922.34, DejaVu, UTC, 1×, desktop and phone viewports, light and dark, `nsh.7372f1255f.wasm` |
+| Linux | Debian 13, GTK 4.18.6, GStreamer 1.26.2, Cairo, Xvfb at 96 DPI, light and dark |
+
+Windows, Android, and iOS are pending first capture and review.
