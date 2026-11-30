@@ -47,12 +47,19 @@ Carousel navigation, Create, open Drawer, Installation, Switch, and
 Textarea in both themes.
 [Expanded capture and review](https://github.com/csdog/nsh-foundation-baselines/actions/runs/46421709547/attempts/2)
 
-## iOS gesture set
+## iOS simulator set
 
 The first iOS set covers the same Drawer and Carousel interactions in light
 and dark themes. All four 1320 × 2868 captures matched pixel-for-pixel on the
 iPhone 16 Pro Max simulator.
 [GitHub Actions capture and review](https://github.com/csdog/nsh-foundation-baselines/actions/runs/46407819082)
+
+The draft adds 13 screenshots whose first captures matched pixel-for-pixel
+across two independent simulator jobs. The gallery UI was unchanged between
+the source revisions. Accordion light and both Textarea screenshots are
+pending repeatability evidence.
+[First simulator job](https://github.com/csdog/nsh-foundation-baselines/actions/runs/46423020272)
+· [Second simulator job](https://github.com/csdog/nsh-foundation-baselines/actions/runs/46430490985)
 
 ## Windows desktop set
 
