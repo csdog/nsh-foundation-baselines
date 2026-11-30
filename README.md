@@ -20,6 +20,15 @@ report. The upstream submodule was pinned to
 
 Windows, Android, and iOS are pending first capture and review.
 
+## Linux capture refresh
+
+The refreshed Linux set uses DejaVu Sans, a 1200 ms settling interval after
+interaction, and GTK caret blinking disabled for Textarea. All 16 cases
+matched pixel-for-pixel across two independent captures. The two Textarea
+cases were recaptured after disabling caret blinking. The gallery source
+remains `1cf41198376465779284b0b424dbd35e9c070621`. The capture and renderer
+settings are documented in the source changes through `e3c7a2b`.
+
 The private UI baseline workflow accepts a source commit SHA and a platform.
 Jobs use GitHub-hosted runners. Linux runs in Debian 13 with Xvfb. Windows
 uses the Windows desktop host. The mobile jobs use an Android API 35
