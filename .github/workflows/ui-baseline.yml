@@ -14,7 +14,7 @@ on:
         options: [web, linux, windows, android, ios]
         default: web
       mode:
-        description: Verify pinned baselines, review candidates, capture evidence, or run Web motion checks
+        description: Verify pinned baselines, review candidates, capture evidence, or record motion
         type: choice
         options: [verify, review, capture, motion]
         default: verify
@@ -24,12 +24,30 @@ on:
       device:
         description: iOS simulator or Android serial (optional)
         type: string
+  workflow_call:
+    inputs:
+      source_sha:
+        required: true
+        type: string
+      platform:
+        required: true
+        type: string
+      mode:
+        required: true
+        type: string
+      component:
+        required: true
+        type: string
+      device:
+        type: string
+      baseline_revision:
+        required: true
+        type: string
 
 permissions:
   contents: read
 
 env:
-  BASELINE_SHA: fb1884d20c735596c2313cd949b319a9d8ad53fa
   NSH_VERSION: v0.7.0
   CARGO_PROFILE_DEV_DEBUG: '0'
   NO_HUSKY_HOOKS: '1'
@@ -63,6 +81,14 @@ jobs:
           ref: ${{ inputs.source_sha }}
           path: source
           persist-credentials: false
+      - name: Resolve the approved baseline revision
+        shell: bash
+        env:
+          REQUESTED_BASELINE: ${{ inputs.baseline_revision }}
+        run: |
+          pin="${REQUESTED_BASELINE:-$GITHUB_SHA}"
+          [[ "$pin" =~ ^[a-f0-9]{40}$ ]] || exit 1
+          echo "BASELINE_SHA=$pin" >> "$GITHUB_ENV"
       - uses: actions/checkout@v4
         with:
           ref: ${{ env.BASELINE_SHA }}
@@ -153,11 +179,15 @@ jobs:
           BASELINE_PLATFORM: ${{ inputs.platform }}
           BASELINE_MODE: ${{ inputs.mode }}
           BASELINE_CASE: ${{ inputs.case }}
+          BASELINE_COMPONENT: ${{ inputs.component }}
           BASELINE_DEVICE: ${{ inputs.device }}
         run: |
           args=("$BASELINE_MODE" --platform "$BASELINE_PLATFORM" --baselines ../baselines --baseline-revision "$BASELINE_SHA")
           if [[ -n "$BASELINE_CASE" ]]; then
             args+=(--case "$BASELINE_CASE")
+          fi
+          if [[ -n "$BASELINE_COMPONENT" ]]; then
+            args+=(--component "$BASELINE_COMPONENT")
           fi
           if [[ -n "$BASELINE_DEVICE" ]]; then
             args+=(--device "$BASELINE_DEVICE")
@@ -170,21 +200,29 @@ jobs:
             exec xvfb-run -a -s '-noreset -screen 0 1440x1000x24 -dpi 96' python scripts/ui-baseline/run.py "${args[@]}"
           fi
           python scripts/ui-baseline/run.py "${args[@]}"
-      - name: Capture Web motion checkpoints
+      - name: Capture motion evidence
         if: inputs.mode == 'motion'
         shell: bash
         working-directory: source
         env:
           BASELINE_PLATFORM: ${{ inputs.platform }}
           MOTION_CASE: ${{ inputs.case }}
+          MOTION_DEVICE: ${{ inputs.device }}
         run: |
-          if [[ "$BASELINE_PLATFORM" != web ]]; then
-            echo '::error::Motion checkpoints currently run on Web.'
-            exit 1
-          fi
           args=()
           if [[ -n "$MOTION_CASE" ]]; then args+=(--case "$MOTION_CASE"); fi
-          python scripts/ui-baseline/motion.py "${args[@]}"
+          case "$BASELINE_PLATFORM" in
+            web) python scripts/ui-baseline/motion.py "${args[@]}" ;;
+            android)
+              command -v ffmpeg >/dev/null || sudo apt-get install -y ffmpeg
+              python scripts/ui-baseline/native_motion.py --platform android --device "${MOTION_DEVICE:-emulator-5554}" "${args[@]}"
+              ;;
+            ios)
+              command -v ffmpeg >/dev/null || brew install ffmpeg
+              python scripts/ui-baseline/native_motion.py --platform ios --device "${MOTION_DEVICE:-iPhone 16 Pro Max}" "${args[@]}"
+              ;;
+            *) echo '::error::Motion capture supports Web, Android, and iOS.'; exit 1 ;;
+          esac
       - uses: actions/upload-artifact@v4
         if: ${{ !cancelled() && (failure() || inputs.mode != 'verify') }}
         with:

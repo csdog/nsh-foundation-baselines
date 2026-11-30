@@ -82,6 +82,15 @@ The private UI baseline workflow accepts a source commit SHA and a platform.
 Jobs use GitHub-hosted runners. Linux runs in Debian 13 with Xvfb. Windows
 uses the Windows desktop host. The mobile jobs use an Android API 35
 emulator and the Xcode simulator.
-Keep the workflow's `BASELINE_SHA` on the approved screenshot commit. Update
-the pin after approving and committing a replacement set. Download the
-`<platform>-ui-report` artifact to inspect the screenshots and diagnostics.
+The workflow resolves the selected branch to one commit SHA before capture.
+All platforms in a publication review use the same resolved revision.
+Download the `<platform>-ui-report` artifact for screenshots and diagnostics.
+
+The **Publish NSH UI baselines** workflow reviews an exact component on its
+planned platforms. It repeats captures, checks complete candidate manifests,
+and generates the affected `Index.md` files. Publishing requires an approved
+source commit on the source repository's `main` branch. The job creates a
+baseline PR and uses the normal GitHub merge path so branch rules apply.
+Enable PR creation for the repository's workflow token, or configure
+`NSH_BASELINES_WRITE_TOKEN` in this repository with Contents and Pull requests
+write access for publication.
