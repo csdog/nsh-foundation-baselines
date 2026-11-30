@@ -29,7 +29,7 @@ permissions:
   contents: read
 
 env:
-  BASELINE_SHA: 551cda20ed0ea3b80421544ba053b1f6af1a2ab3
+  BASELINE_SHA: cdb819a8dfdf16632651cf555667a79211ba6478
   NSH_VERSION: v0.7.0
   CARGO_PROFILE_DEV_DEBUG: '0'
   NO_HUSKY_HOOKS: '1'
