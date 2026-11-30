@@ -86,7 +86,7 @@ The workflow resolves the selected branch to one commit SHA before capture.
 All platforms in a publication review use the same resolved revision.
 Download the `<platform>-ui-report` artifact for screenshots and diagnostics.
 
-The **Publish NSH UI baselines** workflow reviews an exact component on its
+The `component-review` mode reviews an exact component on its
 planned platforms. It repeats captures, checks complete candidate manifests,
 and generates the affected `Index.md` files. Publishing requires an approved
 source commit on the source repository's `main` branch. The job creates a
