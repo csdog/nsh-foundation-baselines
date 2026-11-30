@@ -18,8 +18,6 @@ report. The upstream submodule was pinned to
 | Web | Chromium 151.0.7922.34, DejaVu, UTC, 1×, desktop and phone viewports, light and dark, `nsh.7372f1255f.wasm` |
 | Linux | Debian 13, GTK 4.18.6, GStreamer 1.26.2, Cairo, Xvfb at 96 DPI, light and dark |
 
-Windows is pending first capture and review.
-
 ## Linux capture refresh
 
 The refreshed Linux set uses DejaVu Sans, a 1200 ms settling interval after
@@ -42,6 +40,13 @@ The first iOS set covers the same Drawer and Carousel interactions in light
 and dark themes. All four 1320 × 2868 captures matched pixel-for-pixel on the
 iPhone 16 Pro Max simulator.
 [GitHub Actions capture and review](https://github.com/csdog/nsh-foundation-baselines/actions/runs/46407819082)
+
+## Windows Accordion set
+
+The first Windows set covers Accordion in light and dark themes. Both
+pairs matched pixel-for-pixel on the hosted Windows Server 2025 runner.
+The runner captured a 1028 × 749 window.
+[GitHub Actions capture and review](https://github.com/csdog/nsh-foundation-baselines/actions/runs/46411978340)
 
 The private UI baseline workflow accepts a source commit SHA and a platform.
 Jobs use GitHub-hosted runners. Linux runs in Debian 13 with Xvfb. Windows
