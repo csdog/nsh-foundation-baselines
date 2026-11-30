@@ -54,12 +54,19 @@ and dark themes. All four 1320 × 2868 captures matched pixel-for-pixel on the
 iPhone 16 Pro Max simulator.
 [GitHub Actions capture and review](https://github.com/csdog/nsh-foundation-baselines/actions/runs/46407819082)
 
-## Windows Accordion set
+## Windows desktop set
 
 The first Windows set covers Accordion in light and dark themes. Both
 pairs matched pixel-for-pixel on the hosted Windows Server 2025 runner.
 The runner captured a 1028 × 749 window.
 [GitHub Actions capture and review](https://github.com/csdog/nsh-foundation-baselines/actions/runs/46411978340)
+
+The expanded Windows set contains 16 screenshots. Fifteen pairs matched
+pixel-for-pixel in the expanded review. The first light-theme Blocks captures
+from two independent hosted jobs also matched pixel-for-pixel. Within each
+job the second capture differed by four antialiased pixels on the copy icon.
+The baseline uses the first capture. [Expanded review](https://github.com/csdog/nsh-foundation-baselines/actions/runs/46420891164)
+· [Independent Blocks capture](https://github.com/csdog/nsh-foundation-baselines/actions/runs/46426123012)
 
 The private UI baseline workflow accepts a source commit SHA and a platform.
 Jobs use GitHub-hosted runners. Linux runs in Debian 13 with Xvfb. Windows
