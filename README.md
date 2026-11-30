@@ -19,3 +19,8 @@ report. The upstream submodule was pinned to
 | Linux | Debian 13, GTK 4.18.6, GStreamer 1.26.2, Cairo, Xvfb at 96 DPI, light and dark |
 
 Windows, Android, and iOS are pending first capture and review.
+
+The private UI baseline workflow accepts a source commit SHA and a platform.
+Keep the workflow's `BASELINE_SHA` on the approved screenshot commit. Update
+the pin after approving and committing a replacement set. Download the
+`<platform>-ui-report` artifact to inspect the screenshots and diagnostics.
