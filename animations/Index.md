@@ -9,6 +9,9 @@
 | Web | [switch-normal](./web/switch-normal/Index.md) | 7 |
 | Web | [switch-reduced](./web/switch-reduced/Index.md) | 2 |
 | Web | [carousel-normal](./web/carousel-normal/Index.md) | 4 |
+| Linux | [drawer](./linux/drawer/Index.md) | 5 |
+| Linux | [switch](./linux/switch/Index.md) | 5 |
+| Linux | [carousel](./linux/carousel/Index.md) | 3 |
 | Android | [drawer](./android/drawer/Index.md) | 3 |
 | Android | [carousel](./android/carousel/Index.md) | 3 |
 | iOS | [drawer](./ios/drawer/Index.md) | 4 |
