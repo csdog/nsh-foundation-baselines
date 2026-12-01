@@ -8,3 +8,11 @@
 | 2 | default / initial | desktop / dark | ![Button dark](../button-desktop-dark.png) | ![shadcn dark](https://github.com/csdog/shadcn-baselines/raw/3d48a3317291a3d33ae3102542b3120973aad043/button/button-default-initial-dark.png) |
 | 3 | default / initial | phone / light | ![Button light](../button-phone-light.png) | ![shadcn light](https://github.com/csdog/shadcn-baselines/raw/3d48a3317291a3d33ae3102542b3120973aad043/button/button-default-initial-light.png) |
 | 4 | default / initial | phone / dark | ![Button dark](../button-phone-dark.png) | ![shadcn dark](https://github.com/csdog/shadcn-baselines/raw/3d48a3317291a3d33ae3102542b3120973aad043/button/button-default-initial-dark.png) |
+| 5 | default / activated | desktop / light | ![Button light](../button-activated-desktop-light.png) | — |
+| 6 | default / activated | desktop / dark | ![Button dark](../button-activated-desktop-dark.png) | — |
+| 7 | default / activated | phone / light | ![Button light](../button-activated-phone-light.png) | — |
+| 8 | default / activated | phone / dark | ![Button dark](../button-activated-phone-dark.png) | — |
+| 9 | default / disabled | desktop / light | ![Button light](../button-disabled-desktop-light.png) | — |
+| 10 | default / disabled | desktop / dark | ![Button dark](../button-disabled-desktop-dark.png) | — |
+| 11 | default / disabled | phone / light | ![Button light](../button-disabled-phone-light.png) | — |
+| 12 | default / disabled | phone / dark | ![Button dark](../button-disabled-phone-dark.png) | — |
