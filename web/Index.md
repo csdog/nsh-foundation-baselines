@@ -14,7 +14,7 @@
 | 8 | Blocks | [4 张](./blocks/Index.md) | [参考与记录](https://github.com/csdog/shadcn-baselines/blob/3d48a3317291a3d33ae3102542b3120973aad043/blocks/Index.md) |
 | 9 | Breadcrumb | [4 张](./breadcrumb/Index.md) | [参考与记录](https://github.com/csdog/shadcn-baselines/blob/3d48a3317291a3d33ae3102542b3120973aad043/breadcrumb/Index.md) |
 | 10 | Bubble | [4 张](./bubble/Index.md) | [参考与记录](https://github.com/csdog/shadcn-baselines/blob/3d48a3317291a3d33ae3102542b3120973aad043/bubble/Index.md) |
-| 11 | Button | [12 张](./button/Index.md) | [参考与记录](https://github.com/csdog/shadcn-baselines/blob/3d48a3317291a3d33ae3102542b3120973aad043/button/Index.md) |
+| 11 | Button | [16 张](./button/Index.md) | [参考与记录](https://github.com/csdog/shadcn-baselines/blob/3d48a3317291a3d33ae3102542b3120973aad043/button/Index.md) |
 | 12 | Button Group | [4 张](./button-group/Index.md) | [参考与记录](https://github.com/csdog/shadcn-baselines/blob/3d48a3317291a3d33ae3102542b3120973aad043/button-group/Index.md) |
 | 13 | Calendar | [4 张](./calendar/Index.md) | [参考与记录](https://github.com/csdog/shadcn-baselines/blob/3d48a3317291a3d33ae3102542b3120973aad043/calendar/Index.md) |
 | 14 | Card | [4 张](./card/Index.md) | [参考与记录](https://github.com/csdog/shadcn-baselines/blob/3d48a3317291a3d33ae3102542b3120973aad043/card/Index.md) |

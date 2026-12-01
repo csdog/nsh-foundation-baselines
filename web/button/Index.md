@@ -16,3 +16,7 @@
 | 10 | default / disabled | desktop / dark | ![Button dark](../button-disabled-desktop-dark.png) | — |
 | 11 | default / disabled | phone / light | ![Button light](../button-disabled-phone-light.png) | — |
 | 12 | default / disabled | phone / dark | ![Button dark](../button-disabled-phone-dark.png) | — |
+| 13 | default / held | desktop / light | ![Button light](../button-held-desktop-light.png) | — |
+| 14 | default / held | desktop / dark | ![Button dark](../button-held-desktop-dark.png) | — |
+| 15 | default / held | phone / light | ![Button light](../button-held-phone-light.png) | — |
+| 16 | default / held | phone / dark | ![Button dark](../button-held-phone-dark.png) | — |
