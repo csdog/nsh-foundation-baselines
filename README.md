@@ -78,19 +78,8 @@ job the second capture differed by four antialiased pixels on the copy icon.
 The baseline uses the first capture. [Expanded review](https://github.com/csdog/nsh-foundation-baselines/actions/runs/46420891164)
 · [Independent Blocks capture](https://github.com/csdog/nsh-foundation-baselines/actions/runs/46426123012)
 
-The private UI baseline workflow accepts a source commit SHA and a platform.
-Jobs use GitHub-hosted runners. Linux runs in Debian 13 with Xvfb. Windows
-uses the Windows desktop host. The mobile jobs use an Android API 35
-emulator and the Xcode simulator.
-The workflow resolves the selected branch to one commit SHA before capture.
-All platforms in a publication review use the same resolved revision.
-Download the `<platform>-ui-report` artifact for screenshots and diagnostics.
-
-The `component-review` mode reviews an exact component on its
-planned platforms. It repeats captures, checks complete candidate manifests,
-and generates the affected `Index.md` files. Publishing requires an approved
-source commit on the source repository's `main` branch. The job creates a
-baseline PR and uses the normal GitHub merge path so branch rules apply.
-Enable PR creation for the repository's workflow token, or configure
-`NSH_BASELINES_WRITE_TOKEN` in this repository with Contents and Pull requests
-write access for publication.
+Capture, review, verification, and publication run in the NSH Foundation
+source repository. This repository stores the approved screenshots and
+indexes. The source workflow resolves a single baseline commit for each
+run and uses a pull request to publish validated snapshot updates.
+[Source workflow](https://github.com/csdog/nsh-foundation/actions/workflows/ui-baseline.yml)
