@@ -21,6 +21,7 @@
 | Android | [drawer](./android/drawer/Index.md) | 3 |
 | Android | [carousel](./android/carousel/Index.md) | 3 |
 | Android | [carousel-last-edge](./android/carousel-last-edge/Index.md) | 2 |
+| Android | [carousel-nested](./android/carousel-nested/Index.md) | 4 |
 | Android | [sheet](./android/sheet/Index.md) | 3 |
 | Android | [switch-normal](./android/switch-normal/Index.md) | 5 |
 | Android | [switch-reduced](./android/switch-reduced/Index.md) | 3 |
