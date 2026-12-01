@@ -28,5 +28,6 @@
 | iOS | [drawer](./ios/drawer/Index.md) | 4 |
 | iOS | [carousel](./ios/carousel/Index.md) | 4 |
 | iOS | [carousel-last-edge](./ios/carousel-last-edge/Index.md) | 2 |
+| iOS | [carousel-nested](./ios/carousel-nested/Index.md) | 5 |
 | iOS | [switch-normal](./ios/switch-normal/Index.md) | 5 |
 | iOS | [switch-reduced](./ios/switch-reduced/Index.md) | 3 |
