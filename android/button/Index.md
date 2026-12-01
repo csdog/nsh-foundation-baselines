@@ -8,3 +8,5 @@
 | 2 | default / initial | phone / dark | ![Button dark](../button-phone-dark.png) | ![shadcn dark](https://github.com/csdog/shadcn-baselines/raw/3d48a3317291a3d33ae3102542b3120973aad043/button/button-default-initial-dark.png) |
 | 3 | default / activated | phone / light | ![Button light](../button-activated-phone-light.png) | — |
 | 4 | default / activated | phone / dark | ![Button dark](../button-activated-phone-dark.png) | — |
+| 5 | default / disabled | phone / light | ![Button light](../button-disabled-phone-light.png) | — |
+| 6 | default / disabled | phone / dark | ![Button dark](../button-disabled-phone-dark.png) | — |
