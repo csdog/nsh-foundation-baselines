@@ -50,7 +50,7 @@
 | 44 | Native Select | 待采集 | — |
 | 45 | Navigation Menu | 待采集 | [参考与记录](https://github.com/csdog/shadcn-baselines/blob/3d48a3317291a3d33ae3102542b3120973aad043/navigation-menu/Index.md) |
 | 46 | Pagination | 待采集 | [参考与记录](https://github.com/csdog/shadcn-baselines/blob/3d48a3317291a3d33ae3102542b3120973aad043/pagination/Index.md) |
-| 47 | Popover | [5 张](./popover/Index.md) | [参考与记录](https://github.com/csdog/shadcn-baselines/blob/3d48a3317291a3d33ae3102542b3120973aad043/popover/Index.md) |
+| 47 | Popover | [6 张](./popover/Index.md) | [参考与记录](https://github.com/csdog/shadcn-baselines/blob/3d48a3317291a3d33ae3102542b3120973aad043/popover/Index.md) |
 | 48 | Progress | 待采集 | [参考与记录](https://github.com/csdog/shadcn-baselines/blob/3d48a3317291a3d33ae3102542b3120973aad043/progress/Index.md) |
 | 49 | Questionnaire | 待采集 | [参考与记录](https://github.com/csdog/shadcn-baselines/blob/3d48a3317291a3d33ae3102542b3120973aad043/questionnaire/Index.md) |
 | 50 | Radio Group | 待采集 | [参考与记录](https://github.com/csdog/shadcn-baselines/blob/3d48a3317291a3d33ae3102542b3120973aad043/radio-group/Index.md) |
