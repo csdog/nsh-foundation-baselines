@@ -8,3 +8,5 @@
 | 2 | default / initial | desktop / dark | ![Button dark](../button-desktop-dark.png) | ![shadcn dark](https://github.com/csdog/shadcn-baselines/raw/3d48a3317291a3d33ae3102542b3120973aad043/button/button-default-initial-dark.png) |
 | 3 | default / activated | desktop / light | ![Button light](../button-activated-desktop-light.png) | — |
 | 4 | default / activated | desktop / dark | ![Button dark](../button-activated-desktop-dark.png) | — |
+| 5 | default / disabled | desktop / light | ![Button light](../button-disabled-desktop-light.png) | — |
+| 6 | default / disabled | desktop / dark | ![Button dark](../button-disabled-desktop-dark.png) | — |
