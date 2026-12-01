@@ -1,0 +1,15 @@
+# 动画基准
+
+关键帧来自已审核的确定性采样或原生录屏。
+
+| 平台 | 用例 | 检查点 |
+| --- | --- | --- |
+| Web | [drawer-normal](./web/drawer-normal/Index.md) | 6 |
+| Web | [drawer-reduced](./web/drawer-reduced/Index.md) | 6 |
+| Web | [switch-normal](./web/switch-normal/Index.md) | 7 |
+| Web | [switch-reduced](./web/switch-reduced/Index.md) | 2 |
+| Web | [carousel-normal](./web/carousel-normal/Index.md) | 4 |
+| Android | [drawer](./android/drawer/Index.md) | 3 |
+| Android | [carousel](./android/carousel/Index.md) | 3 |
+| iOS | [drawer](./ios/drawer/Index.md) | 4 |
+| iOS | [carousel](./ios/carousel/Index.md) | 4 |
