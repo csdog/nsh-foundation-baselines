@@ -21,11 +21,13 @@
 | Android | [drawer](./android/drawer/Index.md) | 3 |
 | Android | [carousel](./android/carousel/Index.md) | 3 |
 | Android | [carousel-last-edge](./android/carousel-last-edge/Index.md) | 2 |
+| Android | [carousel-nested](./android/carousel-nested/Index.md) | 4 |
 | Android | [sheet](./android/sheet/Index.md) | 3 |
 | Android | [switch-normal](./android/switch-normal/Index.md) | 5 |
 | Android | [switch-reduced](./android/switch-reduced/Index.md) | 3 |
 | iOS | [drawer](./ios/drawer/Index.md) | 4 |
 | iOS | [carousel](./ios/carousel/Index.md) | 4 |
 | iOS | [carousel-last-edge](./ios/carousel-last-edge/Index.md) | 2 |
+| iOS | [carousel-nested](./ios/carousel-nested/Index.md) | 5 |
 | iOS | [switch-normal](./ios/switch-normal/Index.md) | 5 |
 | iOS | [switch-reduced](./ios/switch-reduced/Index.md) | 3 |
