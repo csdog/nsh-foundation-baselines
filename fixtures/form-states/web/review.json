@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "status": "reviewed-candidate",
+  "status": "approved-for-publication",
   "fixture": "web-form-interactions",
   "scope": {
     "platform": "web",
@@ -19,6 +19,15 @@
     "fixture_entry": {
       "path": "apps/docs/tests/ui-visual-form-states.tsx",
       "sha256": "73395a41218f7471e14a5e6c16870af52f9dae1ab6a388d6df668e9139d229d9"
+    },
+    "merged_revision": "4279f06b6ac0599457af25aecd74ade0c1313fe4",
+    "verified_tree": "4e20638cbeaa3870a39aca36acec55802359a615",
+    "pull_request": 13,
+    "checks": {
+      "web_static_run_id": 46965042526,
+      "five_platform_motion_run_id": 46965042443,
+      "successful_attempt": 2,
+      "verified_baseline": "75de1d71666a97548448bd811a3af5c4a0cdd897"
     }
   },
   "artifact": {

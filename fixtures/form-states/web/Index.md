@@ -27,3 +27,6 @@
 
 采集固定 Chromium 151.0.7922.34 和 `--disable-partial-raster`，保留首轮原图、两轮哈希和控件边界。
 [采集作业](https://github.com/csdog/nsh-foundation/actions/runs/46964604070/job/143761886543) · [两轮原始产物](https://github.com/csdog/nsh-foundation/actions/runs/46964604070/artifacts/15650332785) · [逐图凭据](./review.json)
+
+源码 PR 的 Web 静态与五端动画门禁通过。合并源码 `4279f06` 与审核树一致。
+[源码 PR](https://github.com/csdog/nsh-foundation/pull/13) · [五端验收](https://github.com/csdog/nsh-foundation/actions/runs/46965042443/attempts/2)
