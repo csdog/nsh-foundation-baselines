@@ -17,3 +17,5 @@
 [独立组件夹具 · Dropdown Menu](./fixtures/dropdown-menu/Index.md)
 
 [独立组件夹具 · Form States](./fixtures/form-states/Index.md)
+
+[独立组件夹具 · Button](./fixtures/button/Index.md)

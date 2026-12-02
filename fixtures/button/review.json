@@ -1,0 +1,92 @@
+{
+  "fixture": "button-default-held",
+  "status": "approved",
+  "baseline_parent": "4cf1c70327a3a8ccb871f9d480197980adafeb87",
+  "source_candidate": "232f850049a936335025dfa7c00135a74f9405f4",
+  "source_pull_request": 11,
+  "source_head": "b226101efe2cefa451704f44e8ca1fde912f9cf3",
+  "merged_source": "ad03492f19a79f380ae82ffeda082529397ffb24",
+  "tested_tree": "0a6bd6cfacadee5d63fcab6d2c23abbb55f7f6e4",
+  "native_captures": {
+    "linux": {
+      "source": "d1b69140f87ba92937f8620752e4f28ef639178e",
+      "run_id": 46836575501,
+      "artifact_id": 15583254032,
+      "archive_sha256": "f1cd8fd56fc71135a1f04de3a04f6c9b8487da577b2abf2ee6c78a66d055a77d",
+      "images_sha256": {
+        "dark-before.png": "1fa4b74c0f51b9d0ed4721adc525e5b31dbcb0dd0af665a2828792ece0173233",
+        "dark-disabled-before.png": "8fa34cbe227e506521b65e0a51b384230774b15c5bcd1395979b6271b9efdd4f",
+        "dark-disabled-held.png": "8fa34cbe227e506521b65e0a51b384230774b15c5bcd1395979b6271b9efdd4f",
+        "dark-disabled-released.png": "8fa34cbe227e506521b65e0a51b384230774b15c5bcd1395979b6271b9efdd4f",
+        "dark-held.png": "6375123d685be1f8617dea25ef37ac79ec4e97b93cb2eadebd91c306a65afeca",
+        "dark-released.png": "ebcdb0af376fecbf2377eec3449f71da589367b4375ec792bf72c9334f050d39",
+        "light-before.png": "182160c8f2741dadfb05b0207d771dc4a8d56af16f1afe7ea7bd58e2236a0f3e",
+        "light-disabled-before.png": "948c3ce1a256d980f7a0f2a9f6def36ba12ba6fc2a7da50d5d4b219e31042c4f",
+        "light-disabled-held.png": "948c3ce1a256d980f7a0f2a9f6def36ba12ba6fc2a7da50d5d4b219e31042c4f",
+        "light-disabled-released.png": "948c3ce1a256d980f7a0f2a9f6def36ba12ba6fc2a7da50d5d4b219e31042c4f",
+        "light-held.png": "516229c2465ebbd791c1f0f44eb21dc53f48b5fed579c7f5dc849534f1cb2798",
+        "light-released.png": "76f59a8f9c8511cab10aa7c0cd61b1d302303d0217fc3a745a1bdaccb6976bda"
+      }
+    },
+    "ios": {
+      "source": "34a14f4d5ebfa3f4d8968e6d2b57076b52abdc0a",
+      "run_id": 46862039056,
+      "artifact_id": 15597233967,
+      "archive_sha256": "f0e73427bef849ad9e7e32b464f22eac5c079fddf441601a7a48defe1fce1e02",
+      "images_sha256": {
+        "dark-before.png": "6c8bbd5b1d399ab49f0f3ba45ae99253f0624acbaffb8115c5e04edb90ef47e4",
+        "dark-disabled-before.png": "75da0b7108170a55e662d5dd3b6b85c4f93ce3fed7de870e2122dcfbc4167500",
+        "dark-disabled-held.png": "75da0b7108170a55e662d5dd3b6b85c4f93ce3fed7de870e2122dcfbc4167500",
+        "dark-disabled-released.png": "75da0b7108170a55e662d5dd3b6b85c4f93ce3fed7de870e2122dcfbc4167500",
+        "dark-held.png": "3c66d802bea9208110793253f23fef52b8b7e21a07a389fac04a5f490f4a2511",
+        "dark-released.png": "75da0b7108170a55e662d5dd3b6b85c4f93ce3fed7de870e2122dcfbc4167500",
+        "light-before.png": "d28f9dbdf5525cfbfc74b193389e1a9453ced7ed46ec1f2af51eeb7a9b77243e",
+        "light-disabled-before.png": "fdc1aaeb67aa4ba9ee1e755a93b872f0aeb03f3add7432f7a95dc33b4b2122a4",
+        "light-disabled-held.png": "fdc1aaeb67aa4ba9ee1e755a93b872f0aeb03f3add7432f7a95dc33b4b2122a4",
+        "light-disabled-released.png": "fdc1aaeb67aa4ba9ee1e755a93b872f0aeb03f3add7432f7a95dc33b4b2122a4",
+        "light-held.png": "80969d7c084a82f54043575836d06765dcaea7ff873cfa72cca09dc51f63df89",
+        "light-released.png": "fdc1aaeb67aa4ba9ee1e755a93b872f0aeb03f3add7432f7a95dc33b4b2122a4"
+      }
+    },
+    "windows": {
+      "source": "232f850049a936335025dfa7c00135a74f9405f4",
+      "run_id": 46861277366,
+      "artifact_id": 15597015933,
+      "archive_sha256": "35f3480c69d1cebe7fda56b62f33383fec0f440da0b3c9b5dfc55a3e3f956736",
+      "images_sha256": {
+        "light-before.png": "5459ad5fc4c3a236f6dbd4128e16f5e86936762622156112ed4e31a1df778b89",
+        "light-held.png": "65ae400c6e56f524e9af16021c3bf71912b07f7bf64b81f205a45ac075bddf82",
+        "light-released.png": "5459ad5fc4c3a236f6dbd4128e16f5e86936762622156112ed4e31a1df778b89",
+        "light-disabled-before.png": "aae180a858365640680cd6940f2f0f8feeb7b08f083059646214cf8753fb80c7",
+        "light-disabled-held.png": "aae180a858365640680cd6940f2f0f8feeb7b08f083059646214cf8753fb80c7",
+        "light-disabled-released.png": "aae180a858365640680cd6940f2f0f8feeb7b08f083059646214cf8753fb80c7",
+        "dark-before.png": "fda363fb899fa8e6bb5da8493c1d24cb625cdd2e1f789876378517692000de08",
+        "dark-held.png": "7b2777800198bef0a1d5896493685e3d85a9d63d9a239a746bd47b2b3767ba84",
+        "dark-released.png": "fda363fb899fa8e6bb5da8493c1d24cb625cdd2e1f789876378517692000de08",
+        "dark-disabled-before.png": "b87b4436c44d96fe5b82e297c65219e2ea3c4e35469267c3625c6347a1e1ef8e",
+        "dark-disabled-held.png": "b87b4436c44d96fe5b82e297c65219e2ea3c4e35469267c3625c6347a1e1ef8e",
+        "dark-disabled-released.png": "b87b4436c44d96fe5b82e297c65219e2ea3c4e35469267c3625c6347a1e1ef8e"
+      }
+    },
+    "android": {
+      "source": "232f850049a936335025dfa7c00135a74f9405f4",
+      "run_id": 46861277367,
+      "artifact_id": 15594363189,
+      "archive_sha256": "e4012e191d160c9e2b45673ba3a30c029492a5bbc1508ad0830b5576fd6b579c",
+      "images_sha256": {
+        "light-before.png": "b68cd2b916832a52d23c7b5cf4564639ab3f1798ac419bbbc8703839caff5d7d",
+        "light-held.png": "d6f7c9866e39030a746bdd40a69a9e388f5bc8961704dc16e38ce8cbb703232d",
+        "light-released.png": "b68cd2b916832a52d23c7b5cf4564639ab3f1798ac419bbbc8703839caff5d7d",
+        "light-disabled-before.png": "b68cd2b916832a52d23c7b5cf4564639ab3f1798ac419bbbc8703839caff5d7d",
+        "light-disabled-held.png": "b68cd2b916832a52d23c7b5cf4564639ab3f1798ac419bbbc8703839caff5d7d",
+        "light-disabled-released.png": "b68cd2b916832a52d23c7b5cf4564639ab3f1798ac419bbbc8703839caff5d7d",
+        "dark-before.png": "33ed20295cb51152d7826c669e1a7e70955227fceb71427fc7b6ce3400a12eba",
+        "dark-held.png": "df966d2d7de5a8a5c6eec32c235b2df4d312010facb0d519e94c6c3f7587d4c8",
+        "dark-released.png": "33ed20295cb51152d7826c669e1a7e70955227fceb71427fc7b6ce3400a12eba",
+        "dark-disabled-before.png": "33ed20295cb51152d7826c669e1a7e70955227fceb71427fc7b6ce3400a12eba",
+        "dark-disabled-held.png": "33ed20295cb51152d7826c669e1a7e70955227fceb71427fc7b6ce3400a12eba",
+        "dark-disabled-released.png": "33ed20295cb51152d7826c669e1a7e70955227fceb71427fc7b6ce3400a12eba"
+      }
+    }
+  }
+}
