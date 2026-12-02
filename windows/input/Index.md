@@ -8,3 +8,5 @@
 | 2 | field-group / value | desktop / dark | ![Input dark](../input-value-desktop-dark.png) | — |
 | 3 | field-group / error | desktop / light | ![Input light](../input-error-desktop-light.png) | — |
 | 4 | field-group / error | desktop / dark | ![Input dark](../input-error-desktop-dark.png) | — |
+| 5 | disabled / initial | desktop / light | ![Input light](../input-disabled-desktop-light.png) | ![shadcn light](https://github.com/csdog/shadcn-baselines/raw/3d48a3317291a3d33ae3102542b3120973aad043/input/input-disabled-initial-light.png) |
+| 6 | disabled / initial | desktop / dark | ![Input dark](../input-disabled-desktop-dark.png) | ![shadcn dark](https://github.com/csdog/shadcn-baselines/raw/3d48a3317291a3d33ae3102542b3120973aad043/input/input-disabled-initial-dark.png) |

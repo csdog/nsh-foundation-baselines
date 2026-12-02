@@ -1,0 +1,104 @@
+{
+  "source_pull_request": "https://github.com/csdog/nsh-foundation/pull/10",
+  "source_head": "22dca6c45ed2e48832671a6907fd934c71ab6824",
+  "baseline_parent": "53afeaeea6c15aa9f9c68f91bdf31cf80458bbbf",
+  "native": [
+    {
+      "platform": "linux",
+      "source": "bae626344360ad7a3bd9f9ca3184d9e553228270",
+      "run_id": 46833051823,
+      "artifact_id": 15581979356,
+      "canvas": [
+        384,
+        480
+      ],
+      "repeat": "byte-identical",
+      "images_sha256": {
+        "linux/checkbox-focused-desktop-dark.png": "ef2df95ebd9128e36f07bf1f6f5a004f34cf8ac73fd25f68c8e41d110e4b76c7",
+        "linux/checkbox-focused-desktop-light.png": "102a39e51a37a7a20b5b6de0871803d4fd453ab76bb9ff7c502975a51c7729f1",
+        "linux/input-disabled-desktop-dark.png": "5dfdd42e487519e0d01752cec10ea771795cfb26bd095febdf2d92e50811b460",
+        "linux/input-disabled-desktop-light.png": "769690e024281fcefa0e81db5c308dd9ae9e803fafa937313e1c4241a5d069bf",
+        "linux/select-focused-desktop-dark.png": "a601d3ad5fe0447fd9c1f6d77455465f1f01f6da48fc4543e20c72fb0b0c7038",
+        "linux/select-focused-desktop-light.png": "4ae2dc101b29289ab1aa71f51d327f35f0dc8e0c704a79caf2474d29c569edc9"
+      }
+    },
+    {
+      "platform": "windows",
+      "source": "f38a64251593926f423af57c0fa9f17f0ca88ea3",
+      "run_id": 46836433388,
+      "artifact_id": 15584267423,
+      "canvas": [
+        384,
+        480
+      ],
+      "repeat": "byte-identical",
+      "images_sha256": {
+        "windows/checkbox-focused-desktop-dark.png": "3b772daee046121f9b6487249a9463b7d89b396e65a6f7e95147887af644bd7b",
+        "windows/checkbox-focused-desktop-light.png": "538ae877a8279f5627060221e9aa133cb36c27da849f6db40e0056fa77201c9a",
+        "windows/input-disabled-desktop-dark.png": "a77103feb7faea29a5a4b917d694886db2c78abf906275fd3d2883d6eb1cac7a",
+        "windows/input-disabled-desktop-light.png": "fbd6337b5a0a4b9ccc16e21d89dd2971cbf3a6aae7141c8f6844e99d2212e587",
+        "windows/select-focused-desktop-dark.png": "cfe4db47472005265ce58abd2c1b15dbc69c2dd3aec05b7f2e933e917cc5aa19",
+        "windows/select-focused-desktop-light.png": "1784fba0bc5eb277b611da7fe093553510a3e6f854be0fb93897af031278ff0f"
+      }
+    },
+    {
+      "platform": "android",
+      "source": "60ac8b13aaa64e5918140dc491c7ed3fa6ea6ad1",
+      "run_id": 46838873997,
+      "artifact_id": 15583713676,
+      "canvas": [
+        1080,
+        2400
+      ],
+      "repeat": "byte-identical",
+      "images_sha256": {
+        "android/input-disabled-phone-dark.png": "c87c716fe6b9390047108a97099e19d11eafca4d04d5935a90cd24711c64c16b",
+        "android/input-disabled-phone-light.png": "b432eefea27f2d6ee72849a8a48b9db5571bf76cbf1768acafbb2f6311ae243b"
+      }
+    },
+    {
+      "platform": "android",
+      "source": "b625bb929b1dfd67c1d61a6a4c22b7766e7efca5",
+      "run_id": 46841918150,
+      "artifact_id": 15585969122,
+      "canvas": [
+        1080,
+        2400
+      ],
+      "repeat": "byte-identical",
+      "images_sha256": {
+        "android/select-touch-open-phone-dark.png": "4800584f12814c4b926bf5f6b7eb945a822aca756623f1a80138efbebc126673",
+        "android/select-touch-open-phone-light.png": "e5705bf8e41915945c1f66c3822f21d011cc9c9bb22b5c12ae671b447c9aeea4"
+      }
+    },
+    {
+      "platform": "ios",
+      "source": "b625bb929b1dfd67c1d61a6a4c22b7766e7efca5",
+      "run_id": 46841925233,
+      "artifact_id": 15589868117,
+      "canvas": [
+        1320,
+        2868
+      ],
+      "repeat": "byte-identical",
+      "images_sha256": {
+        "ios/input-disabled-phone-dark.png": "d270a49b3ec174d6006eec1b8035684f73f887c92b7ef8d2acd25909bc09f8e6",
+        "ios/input-disabled-phone-light.png": "b738bf028a7446c37f6a80cae9b3ad563d96ee8bf8a65f861e0d7715166115ba",
+        "ios/select-touch-open-phone-dark.png": "4345bdc05bb3679582861aef6e3f02094b6db6f2c71da94dab998173a1947474",
+        "ios/select-touch-open-phone-light.png": "0874e8409b8139057924d041a4698f21798f690e412eb194d348d29319f93643"
+      }
+    }
+  ],
+  "reference": {
+    "source": "0e5b2e621a9ee4cf6a604bbe6c5c0d5b70561eb4",
+    "run_id": 46853834405,
+    "artifact_id": 15589408118,
+    "provenance": "shadcn/provenance.json",
+    "verified_equal_to": {
+      "run_id": 46837743656,
+      "artifact_id": 15582752193
+    }
+  },
+  "tested_merge_tree_source": "227139ef0df78c55bba5906561a1f29d8f0f6da0",
+  "merged_source": "69c42aab38628ad59cbcc29a626ccc4fca02a5e7"
+}
