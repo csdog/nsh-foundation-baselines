@@ -1,0 +1,1572 @@
+{
+  "46809430638": {
+    "web": {
+      "case": "dropdown-menu-default-open",
+      "platform": "web",
+      "canvas": {
+        "width": 384,
+        "height": 480
+      },
+      "scale": 1,
+      "source": "b0946ee073ceb9ea08889f2c8ae9f7dfcd0fd8ea",
+      "shadcn": {
+        "revision": "0e5b2e621a9ee4cf6a604bbe6c5c0d5b70561eb4",
+        "path": "/examples/base/dropdown-menu-demo"
+      },
+      "captures": [
+        {
+          "theme": "dark",
+          "image": "nsh-dropdown-menu-default-open-dark.png",
+          "trigger": {
+            "x": 24,
+            "y": 24,
+            "width": 61,
+            "height": 32
+          },
+          "menu": {
+            "x": 24,
+            "y": 60,
+            "width": 160,
+            "height": 381
+          }
+        },
+        {
+          "theme": "light",
+          "image": "nsh-dropdown-menu-default-open-light.png",
+          "trigger": {
+            "x": 24,
+            "y": 24,
+            "width": 61,
+            "height": 32
+          },
+          "menu": {
+            "x": 24,
+            "y": 60,
+            "width": 160,
+            "height": 381
+          }
+        }
+      ],
+      "renderer": "Chromium 151.0.7922.34"
+    },
+    "linux": {
+      "schema_version": 1,
+      "case": "dropdown-menu-default-open",
+      "canvas": {
+        "width": 384,
+        "height": 480
+      },
+      "source": "b0946ee073ceb9ea08889f2c8ae9f7dfcd0fd8ea",
+      "platform": "linux",
+      "device": null,
+      "renderer": "nsh 0.7.0 (3f8ecd8)",
+      "runner": "Linux-7.0.0-1018-aws-x86_64-with-glibc2.41",
+      "locale": "en-US",
+      "reduced_motion": true,
+      "shadcn": {
+        "revision": "0e5b2e621a9ee4cf6a604bbe6c5c0d5b70561eb4",
+        "path": "/examples/base/dropdown-menu-demo"
+      },
+      "captures": [
+        {
+          "theme": "dark",
+          "presentation": "anchored-below",
+          "reference": "anchored-reference-candidate",
+          "raw": "dark-window.png",
+          "geometry": {
+            "theme": "dark",
+            "presentation": "anchored",
+            "viewport": {
+              "x": 0,
+              "y": 0,
+              "width": 384,
+              "height": 480,
+              "hidden": false,
+              "clipped": false
+            },
+            "canvas": {
+              "x": 0,
+              "y": 0,
+              "width": 384,
+              "height": 480,
+              "hidden": false,
+              "clipped": false
+            },
+            "anchor": {
+              "x": 24,
+              "y": 24,
+              "width": 64,
+              "height": 32,
+              "hidden": false,
+              "clipped": false
+            },
+            "trigger": {
+              "x": 24,
+              "y": 24,
+              "width": 64,
+              "height": 32,
+              "hidden": false,
+              "clipped": false
+            },
+            "popup": {
+              "x": 24,
+              "y": 60,
+              "width": 160,
+              "height": 381,
+              "hidden": false,
+              "clipped": false
+            },
+            "first": {
+              "x": 29,
+              "y": 89,
+              "width": 150,
+              "height": 32,
+              "hidden": false,
+              "clipped": false
+            },
+            "last": {
+              "x": 29,
+              "y": 404,
+              "width": 150,
+              "height": 32,
+              "hidden": false,
+              "clipped": false
+            }
+          },
+          "scale": {
+            "x": 1.0,
+            "y": 1.0
+          },
+          "image": "dark-window.png"
+        },
+        {
+          "theme": "light",
+          "presentation": "anchored-below",
+          "reference": "anchored-reference-candidate",
+          "raw": "light-window.png",
+          "geometry": {
+            "theme": "light",
+            "presentation": "anchored",
+            "viewport": {
+              "x": 0,
+              "y": 0,
+              "width": 384,
+              "height": 480,
+              "hidden": false,
+              "clipped": false
+            },
+            "canvas": {
+              "x": 0,
+              "y": 0,
+              "width": 384,
+              "height": 480,
+              "hidden": false,
+              "clipped": false
+            },
+            "anchor": {
+              "x": 24,
+              "y": 24,
+              "width": 64,
+              "height": 32,
+              "hidden": false,
+              "clipped": false
+            },
+            "trigger": {
+              "x": 24,
+              "y": 24,
+              "width": 64,
+              "height": 32,
+              "hidden": false,
+              "clipped": false
+            },
+            "popup": {
+              "x": 24,
+              "y": 60,
+              "width": 160,
+              "height": 381,
+              "hidden": false,
+              "clipped": false
+            },
+            "first": {
+              "x": 29,
+              "y": 89,
+              "width": 150,
+              "height": 32,
+              "hidden": false,
+              "clipped": false
+            },
+            "last": {
+              "x": 29,
+              "y": 404,
+              "width": 150,
+              "height": 32,
+              "hidden": false,
+              "clipped": false
+            }
+          },
+          "scale": {
+            "x": 1.0,
+            "y": 1.0
+          },
+          "image": "light-window.png"
+        }
+      ]
+    },
+    "windows": {
+      "schema_version": 1,
+      "case": "dropdown-menu-default-open",
+      "canvas": {
+        "width": 384,
+        "height": 480
+      },
+      "source": "b0946ee073ceb9ea08889f2c8ae9f7dfcd0fd8ea",
+      "platform": "windows",
+      "device": null,
+      "renderer": "nsh 0.7.0 (3f8ecd8)",
+      "runner": "Windows-2025Server-10.0.26100-SP0",
+      "locale": "en-US",
+      "reduced_motion": true,
+      "shadcn": {
+        "revision": "0e5b2e621a9ee4cf6a604bbe6c5c0d5b70561eb4",
+        "path": "/examples/base/dropdown-menu-demo"
+      },
+      "captures": [
+        {
+          "theme": "dark",
+          "presentation": "anchored-below",
+          "reference": "anchored-reference-candidate",
+          "raw": "dark-window.png",
+          "geometry": {
+            "theme": "dark",
+            "presentation": "anchored",
+            "viewport": {
+              "x": 0,
+              "y": 0,
+              "width": 384,
+              "height": 480,
+              "hidden": false,
+              "clipped": false
+            },
+            "canvas": {
+              "x": 0,
+              "y": 0,
+              "width": 384,
+              "height": 480,
+              "hidden": false,
+              "clipped": false
+            },
+            "anchor": {
+              "x": 24,
+              "y": 24,
+              "width": 61,
+              "height": 32,
+              "hidden": false,
+              "clipped": false
+            },
+            "trigger": {
+              "x": 24,
+              "y": 24,
+              "width": 61,
+              "height": 32,
+              "hidden": false,
+              "clipped": false
+            },
+            "popup": {
+              "x": 24,
+              "y": 60,
+              "width": 160,
+              "height": 381,
+              "hidden": false,
+              "clipped": false
+            },
+            "first": {
+              "x": 29,
+              "y": 89,
+              "width": 150,
+              "height": 32,
+              "hidden": false,
+              "clipped": false
+            },
+            "last": {
+              "x": 29,
+              "y": 404,
+              "width": 150,
+              "height": 32,
+              "hidden": false,
+              "clipped": false
+            }
+          },
+          "scale": {
+            "x": 1.0,
+            "y": 1.0
+          },
+          "image": "dark-window.png"
+        },
+        {
+          "theme": "light",
+          "presentation": "anchored-below",
+          "reference": "anchored-reference-candidate",
+          "raw": "light-window.png",
+          "geometry": {
+            "theme": "light",
+            "presentation": "anchored",
+            "viewport": {
+              "x": 0,
+              "y": 0,
+              "width": 384,
+              "height": 480,
+              "hidden": false,
+              "clipped": false
+            },
+            "canvas": {
+              "x": 0,
+              "y": 0,
+              "width": 384,
+              "height": 480,
+              "hidden": false,
+              "clipped": false
+            },
+            "anchor": {
+              "x": 24,
+              "y": 24,
+              "width": 61,
+              "height": 32,
+              "hidden": false,
+              "clipped": false
+            },
+            "trigger": {
+              "x": 24,
+              "y": 24,
+              "width": 61,
+              "height": 32,
+              "hidden": false,
+              "clipped": false
+            },
+            "popup": {
+              "x": 24,
+              "y": 60,
+              "width": 160,
+              "height": 381,
+              "hidden": false,
+              "clipped": false
+            },
+            "first": {
+              "x": 29,
+              "y": 89,
+              "width": 150,
+              "height": 32,
+              "hidden": false,
+              "clipped": false
+            },
+            "last": {
+              "x": 29,
+              "y": 404,
+              "width": 150,
+              "height": 32,
+              "hidden": false,
+              "clipped": false
+            }
+          },
+          "scale": {
+            "x": 1.0,
+            "y": 1.0
+          },
+          "image": "light-window.png"
+        }
+      ]
+    },
+    "android": {
+      "schema_version": 1,
+      "case": "dropdown-menu-default-open",
+      "canvas": {
+        "width": 384,
+        "height": 480
+      },
+      "source": "b0946ee073ceb9ea08889f2c8ae9f7dfcd0fd8ea",
+      "platform": "android",
+      "device": "emulator-5554",
+      "renderer": "nsh 0.7.0 (3f8ecd8)",
+      "runner": "Linux-7.0.0-1020-azure-x86_64-with-glibc2.39",
+      "locale": "en-US",
+      "reduced_motion": true,
+      "shadcn": {
+        "revision": "0e5b2e621a9ee4cf6a604bbe6c5c0d5b70561eb4",
+        "path": "/examples/base/dropdown-menu-demo"
+      },
+      "captures": [
+        {
+          "theme": "dark",
+          "presentation": "touch-sheet",
+          "reference": "unavailable",
+          "raw": "dark-window.png",
+          "geometry": {
+            "theme": "dark",
+            "presentation": "touch-sheet",
+            "viewport": {
+              "x": 0,
+              "y": 0,
+              "width": 411.4285583496094,
+              "height": 914.2857055664062,
+              "hidden": false,
+              "clipped": false
+            },
+            "canvas": {
+              "x": 13.714285850524902,
+              "y": 217.14285278320312,
+              "width": 384,
+              "height": 480,
+              "hidden": false,
+              "clipped": false
+            },
+            "anchor": {
+              "x": 37.71428680419922,
+              "y": 241.14285278320312,
+              "width": 59.0476188659668,
+              "height": 32,
+              "hidden": false,
+              "clipped": false
+            },
+            "trigger": {
+              "x": 37.71428680419922,
+              "y": 241.14285278320312,
+              "width": 59.0476188659668,
+              "height": 32,
+              "hidden": false,
+              "clipped": false
+            },
+            "popup": {
+              "x": 0,
+              "y": 533.3333129882812,
+              "width": 411.4285583496094,
+              "height": 380.952392578125,
+              "hidden": false,
+              "clipped": false
+            },
+            "first": {
+              "x": 4.952381134033203,
+              "y": 562.2857055664062,
+              "width": 401.5238037109375,
+              "height": 32,
+              "hidden": false,
+              "clipped": false
+            },
+            "last": {
+              "x": 4.952381134033203,
+              "y": 877.3333129882812,
+              "width": 401.5238037109375,
+              "height": 32,
+              "hidden": false,
+              "clipped": false
+            }
+          },
+          "scale": {
+            "x": 2.6250000834465053,
+            "y": 2.625000025033951
+          },
+          "image": "dark-window.png",
+          "reason": "This device uses a touch sheet. The pinned shadcn open state is an anchored menu."
+        },
+        {
+          "theme": "light",
+          "presentation": "touch-sheet",
+          "reference": "unavailable",
+          "raw": "light-window.png",
+          "geometry": {
+            "theme": "light",
+            "presentation": "touch-sheet",
+            "viewport": {
+              "x": 0,
+              "y": 0,
+              "width": 411.4285583496094,
+              "height": 914.2857055664062,
+              "hidden": false,
+              "clipped": false
+            },
+            "canvas": {
+              "x": 13.714285850524902,
+              "y": 217.14285278320312,
+              "width": 384,
+              "height": 480,
+              "hidden": false,
+              "clipped": false
+            },
+            "anchor": {
+              "x": 37.71428680419922,
+              "y": 241.14285278320312,
+              "width": 59.0476188659668,
+              "height": 32,
+              "hidden": false,
+              "clipped": false
+            },
+            "trigger": {
+              "x": 37.71428680419922,
+              "y": 241.14285278320312,
+              "width": 59.0476188659668,
+              "height": 32,
+              "hidden": false,
+              "clipped": false
+            },
+            "popup": {
+              "x": 0,
+              "y": 533.3333129882812,
+              "width": 411.4285583496094,
+              "height": 380.952392578125,
+              "hidden": false,
+              "clipped": false
+            },
+            "first": {
+              "x": 4.952381134033203,
+              "y": 562.2857055664062,
+              "width": 401.5238037109375,
+              "height": 32,
+              "hidden": false,
+              "clipped": false
+            },
+            "last": {
+              "x": 4.952381134033203,
+              "y": 877.3333129882812,
+              "width": 401.5238037109375,
+              "height": 32,
+              "hidden": false,
+              "clipped": false
+            }
+          },
+          "scale": {
+            "x": 2.6250000834465053,
+            "y": 2.625000025033951
+          },
+          "image": "light-window.png",
+          "reason": "This device uses a touch sheet. The pinned shadcn open state is an anchored menu."
+        }
+      ]
+    },
+    "ios": {
+      "schema_version": 1,
+      "case": "dropdown-menu-default-open",
+      "canvas": {
+        "width": 384,
+        "height": 480
+      },
+      "source": "b0946ee073ceb9ea08889f2c8ae9f7dfcd0fd8ea",
+      "platform": "ios",
+      "device": "iPhone 16 Pro Max",
+      "renderer": "nsh 0.7.0 (3f8ecd8)",
+      "runner": "macOS-15.8.2-arm64-arm-64bit",
+      "locale": "en-US",
+      "reduced_motion": true,
+      "shadcn": {
+        "revision": "0e5b2e621a9ee4cf6a604bbe6c5c0d5b70561eb4",
+        "path": "/examples/base/dropdown-menu-demo"
+      },
+      "captures": [
+        {
+          "theme": "dark",
+          "presentation": "touch-sheet",
+          "reference": "unavailable",
+          "raw": "dark-window.png",
+          "geometry": {
+            "theme": "dark",
+            "presentation": "touch-sheet",
+            "viewport": {
+              "x": 0,
+              "y": 0,
+              "width": 440,
+              "height": 956,
+              "hidden": false,
+              "clipped": false
+            },
+            "canvas": {
+              "x": 28,
+              "y": 238,
+              "width": 384,
+              "height": 480,
+              "hidden": false,
+              "clipped": false
+            },
+            "anchor": {
+              "x": 52,
+              "y": 262,
+              "width": 61.66666793823242,
+              "height": 32,
+              "hidden": false,
+              "clipped": false
+            },
+            "trigger": {
+              "x": 52,
+              "y": 262,
+              "width": 61.66666793823242,
+              "height": 32,
+              "hidden": false,
+              "clipped": false
+            },
+            "popup": {
+              "x": 0,
+              "y": 575,
+              "width": 440,
+              "height": 381,
+              "hidden": false,
+              "clipped": false
+            },
+            "first": {
+              "x": 5,
+              "y": 604,
+              "width": 430,
+              "height": 32,
+              "hidden": false,
+              "clipped": false
+            },
+            "last": {
+              "x": 5,
+              "y": 919,
+              "width": 430,
+              "height": 32,
+              "hidden": false,
+              "clipped": false
+            }
+          },
+          "scale": {
+            "x": 3.0,
+            "y": 3.0
+          },
+          "image": "dark-window.png",
+          "reason": "This device uses a touch sheet. The pinned shadcn open state is an anchored menu."
+        },
+        {
+          "theme": "light",
+          "presentation": "touch-sheet",
+          "reference": "unavailable",
+          "raw": "light-window.png",
+          "geometry": {
+            "theme": "light",
+            "presentation": "touch-sheet",
+            "viewport": {
+              "x": 0,
+              "y": 0,
+              "width": 440,
+              "height": 956,
+              "hidden": false,
+              "clipped": false
+            },
+            "canvas": {
+              "x": 28,
+              "y": 238,
+              "width": 384,
+              "height": 480,
+              "hidden": false,
+              "clipped": false
+            },
+            "anchor": {
+              "x": 52,
+              "y": 262,
+              "width": 61.66666793823242,
+              "height": 32,
+              "hidden": false,
+              "clipped": false
+            },
+            "trigger": {
+              "x": 52,
+              "y": 262,
+              "width": 61.66666793823242,
+              "height": 32,
+              "hidden": false,
+              "clipped": false
+            },
+            "popup": {
+              "x": 0,
+              "y": 575,
+              "width": 440,
+              "height": 381,
+              "hidden": false,
+              "clipped": false
+            },
+            "first": {
+              "x": 5,
+              "y": 604,
+              "width": 430,
+              "height": 32,
+              "hidden": false,
+              "clipped": false
+            },
+            "last": {
+              "x": 5,
+              "y": 919,
+              "width": 430,
+              "height": 32,
+              "hidden": false,
+              "clipped": false
+            }
+          },
+          "scale": {
+            "x": 3.0,
+            "y": 3.0
+          },
+          "image": "light-window.png",
+          "reason": "This device uses a touch sheet. The pinned shadcn open state is an anchored menu."
+        }
+      ]
+    },
+    "shadcn": {
+      "fixture": "dropdown-menu-default-open",
+      "fixtureSha256": "da4b0c32c5faf780e588f23ea7783d06bc2b301b828f17a347b0ab4cec90016e",
+      "sourceRevision": "0e5b2e621a9ee4cf6a604bbe6c5c0d5b70561eb4",
+      "example": "https://github.com/shadcn-ui/ui/blob/0e5b2e621a9ee4cf6a604bbe6c5c0d5b70561eb4/apps/v4/examples/base/dropdown-menu-demo.tsx",
+      "sourceSha256": {
+        "apps/v4/examples/base/dropdown-menu-demo.tsx": "1c06196af05a7e0a05b78d4fdec221b0f36ba24dfc570628b93303f8c0a4d4d1",
+        "apps/v4/registry/bases/base/ui/button.tsx": "74f982d7ad7a764e3c95a519fc063a671e66ad758ea31dc89d747838e20c2487",
+        "apps/v4/registry/bases/base/ui/dropdown-menu.tsx": "18c1829679694a9b9850afcabf1158a80ec3624fb5e03d0d4b13339b729e0503",
+        "apps/v4/app/(app)/(create)/components/icon-placeholder.tsx": "85ce07b817cdb006db9c9f580ade10fafa6e9e87c5a61c57a289c412ccae66b2",
+        "apps/v4/registry/config.ts": "4b93e49cdb39c146a548396511da2c493fcd322acb63140b2f3fe34e27fd0c43",
+        "apps/v4/app/globals.css": "c5e271374236f23bcfd559ce64aaf6b8641ee7276156c0f803dd9cb24277af12",
+        "apps/v4/app/legacy-themes.css": "b53f086328b730f0330d1d0eee6301564811511fa38cdbd3832db55ee3e32f85",
+        "apps/v4/registry/styles/style-nova.css": "fd9803ec398290c306b377a46a769cad0c7ff024bf6a626993c113cacc20f16e",
+        "packages/shadcn/src/tailwind.css": "4c371f7a1ff5d219ae2f7ff28bd256b4346fd546fe46fbae22092e57db2f0fae"
+      },
+      "capture": "Pinned upstream Base Nova example in a standalone React wrapper",
+      "iconLibrary": "lucide",
+      "iconRendering": "Pinned upstream selector with the Base Nova preset and Lucide SVG imports",
+      "dependencies": {
+        "react": "19.2.3",
+        "react-dom": "19.2.3",
+        "@base-ui/react": "1.6.0",
+        "class-variance-authority": "0.7.1",
+        "cn": "0.2.4",
+        "lucide-react": "0.474.0",
+        "tailwindcss": "4.3.0",
+        "@tailwindcss/cli": "4.3.0",
+        "tw-animate-css": "1.4.0",
+        "geist": "1.9.2",
+        "esbuild": "0.25.12",
+        "playwright-core": "1.62.0"
+      },
+      "packageLockSha256": "72226e8d51b97e69f9ace05eefbf31dc24fec94104b02274ab911b4c985bd000",
+      "fontSha256": "3626eba547294501c8a4d662c7d9ea3b49734409a4c5a1ccf12fa86429b1687e",
+      "runnerSha256": "d2b21f42cdb1c8b3e365b2ca190744e0dbe4bb7d61adf0e61ce021eaebc91343",
+      "browser": "151.0.7922.34",
+      "node": "v22.23.5",
+      "platform": "linux",
+      "architecture": "x64",
+      "viewport": {
+        "width": 384,
+        "height": 480
+      },
+      "deviceScaleFactor": 1,
+      "locale": "en-US",
+      "reducedMotion": "reduce",
+      "measurements": {
+        "light": {
+          "trigger": {
+            "x": 24,
+            "y": 24,
+            "width": 58,
+            "height": 32
+          },
+          "openPanel": {
+            "x": 24,
+            "y": 60,
+            "width": 160,
+            "height": 339
+          }
+        },
+        "dark": {
+          "trigger": {
+            "x": 24,
+            "y": 24,
+            "width": 58,
+            "height": 32
+          },
+          "openPanel": {
+            "x": 24,
+            "y": 60,
+            "width": 160,
+            "height": 339
+          }
+        }
+      }
+    }
+  },
+  "46814007751": {
+    "web": {
+      "case": "dropdown-menu-default-open",
+      "platform": "web",
+      "canvas": {
+        "width": 384,
+        "height": 480
+      },
+      "scale": 1,
+      "source": "b0946ee073ceb9ea08889f2c8ae9f7dfcd0fd8ea",
+      "shadcn": {
+        "revision": "0e5b2e621a9ee4cf6a604bbe6c5c0d5b70561eb4",
+        "path": "/examples/base/dropdown-menu-demo"
+      },
+      "captures": [
+        {
+          "theme": "dark",
+          "image": "nsh-dropdown-menu-default-open-dark.png",
+          "trigger": {
+            "x": 24,
+            "y": 24,
+            "width": 61,
+            "height": 32
+          },
+          "menu": {
+            "x": 24,
+            "y": 60,
+            "width": 160,
+            "height": 381
+          }
+        },
+        {
+          "theme": "light",
+          "image": "nsh-dropdown-menu-default-open-light.png",
+          "trigger": {
+            "x": 24,
+            "y": 24,
+            "width": 61,
+            "height": 32
+          },
+          "menu": {
+            "x": 24,
+            "y": 60,
+            "width": 160,
+            "height": 381
+          }
+        }
+      ],
+      "renderer": "Chromium 151.0.7922.34"
+    },
+    "linux": {
+      "schema_version": 1,
+      "case": "dropdown-menu-default-open",
+      "canvas": {
+        "width": 384,
+        "height": 480
+      },
+      "source": "b0946ee073ceb9ea08889f2c8ae9f7dfcd0fd8ea",
+      "platform": "linux",
+      "device": null,
+      "renderer": "nsh 0.7.0 (3f8ecd8)",
+      "runner": "Linux-7.0.0-1018-aws-x86_64-with-glibc2.41",
+      "locale": "en-US",
+      "reduced_motion": true,
+      "shadcn": {
+        "revision": "0e5b2e621a9ee4cf6a604bbe6c5c0d5b70561eb4",
+        "path": "/examples/base/dropdown-menu-demo"
+      },
+      "captures": [
+        {
+          "theme": "dark",
+          "presentation": "anchored-below",
+          "reference": "anchored-reference-candidate",
+          "raw": "dark-window.png",
+          "geometry": {
+            "theme": "dark",
+            "presentation": "anchored",
+            "viewport": {
+              "x": 0,
+              "y": 0,
+              "width": 384,
+              "height": 480,
+              "hidden": false,
+              "clipped": false
+            },
+            "canvas": {
+              "x": 0,
+              "y": 0,
+              "width": 384,
+              "height": 480,
+              "hidden": false,
+              "clipped": false
+            },
+            "anchor": {
+              "x": 24,
+              "y": 24,
+              "width": 64,
+              "height": 32,
+              "hidden": false,
+              "clipped": false
+            },
+            "trigger": {
+              "x": 24,
+              "y": 24,
+              "width": 64,
+              "height": 32,
+              "hidden": false,
+              "clipped": false
+            },
+            "popup": {
+              "x": 24,
+              "y": 60,
+              "width": 160,
+              "height": 381,
+              "hidden": false,
+              "clipped": false
+            },
+            "first": {
+              "x": 29,
+              "y": 89,
+              "width": 150,
+              "height": 32,
+              "hidden": false,
+              "clipped": false
+            },
+            "last": {
+              "x": 29,
+              "y": 404,
+              "width": 150,
+              "height": 32,
+              "hidden": false,
+              "clipped": false
+            }
+          },
+          "scale": {
+            "x": 1.0,
+            "y": 1.0
+          },
+          "image": "dark-window.png"
+        },
+        {
+          "theme": "light",
+          "presentation": "anchored-below",
+          "reference": "anchored-reference-candidate",
+          "raw": "light-window.png",
+          "geometry": {
+            "theme": "light",
+            "presentation": "anchored",
+            "viewport": {
+              "x": 0,
+              "y": 0,
+              "width": 384,
+              "height": 480,
+              "hidden": false,
+              "clipped": false
+            },
+            "canvas": {
+              "x": 0,
+              "y": 0,
+              "width": 384,
+              "height": 480,
+              "hidden": false,
+              "clipped": false
+            },
+            "anchor": {
+              "x": 24,
+              "y": 24,
+              "width": 64,
+              "height": 32,
+              "hidden": false,
+              "clipped": false
+            },
+            "trigger": {
+              "x": 24,
+              "y": 24,
+              "width": 64,
+              "height": 32,
+              "hidden": false,
+              "clipped": false
+            },
+            "popup": {
+              "x": 24,
+              "y": 60,
+              "width": 160,
+              "height": 381,
+              "hidden": false,
+              "clipped": false
+            },
+            "first": {
+              "x": 29,
+              "y": 89,
+              "width": 150,
+              "height": 32,
+              "hidden": false,
+              "clipped": false
+            },
+            "last": {
+              "x": 29,
+              "y": 404,
+              "width": 150,
+              "height": 32,
+              "hidden": false,
+              "clipped": false
+            }
+          },
+          "scale": {
+            "x": 1.0,
+            "y": 1.0
+          },
+          "image": "light-window.png"
+        }
+      ]
+    },
+    "windows": {
+      "schema_version": 1,
+      "case": "dropdown-menu-default-open",
+      "canvas": {
+        "width": 384,
+        "height": 480
+      },
+      "source": "b0946ee073ceb9ea08889f2c8ae9f7dfcd0fd8ea",
+      "platform": "windows",
+      "device": null,
+      "renderer": "nsh 0.7.0 (3f8ecd8)",
+      "runner": "Windows-2025Server-10.0.26100-SP0",
+      "locale": "en-US",
+      "reduced_motion": true,
+      "shadcn": {
+        "revision": "0e5b2e621a9ee4cf6a604bbe6c5c0d5b70561eb4",
+        "path": "/examples/base/dropdown-menu-demo"
+      },
+      "captures": [
+        {
+          "theme": "dark",
+          "presentation": "anchored-below",
+          "reference": "anchored-reference-candidate",
+          "raw": "dark-window.png",
+          "geometry": {
+            "theme": "dark",
+            "presentation": "anchored",
+            "viewport": {
+              "x": 0,
+              "y": 0,
+              "width": 384,
+              "height": 480,
+              "hidden": false,
+              "clipped": false
+            },
+            "canvas": {
+              "x": 0,
+              "y": 0,
+              "width": 384,
+              "height": 480,
+              "hidden": false,
+              "clipped": false
+            },
+            "anchor": {
+              "x": 24,
+              "y": 24,
+              "width": 61,
+              "height": 32,
+              "hidden": false,
+              "clipped": false
+            },
+            "trigger": {
+              "x": 24,
+              "y": 24,
+              "width": 61,
+              "height": 32,
+              "hidden": false,
+              "clipped": false
+            },
+            "popup": {
+              "x": 24,
+              "y": 60,
+              "width": 160,
+              "height": 381,
+              "hidden": false,
+              "clipped": false
+            },
+            "first": {
+              "x": 29,
+              "y": 89,
+              "width": 150,
+              "height": 32,
+              "hidden": false,
+              "clipped": false
+            },
+            "last": {
+              "x": 29,
+              "y": 404,
+              "width": 150,
+              "height": 32,
+              "hidden": false,
+              "clipped": false
+            }
+          },
+          "scale": {
+            "x": 1.0,
+            "y": 1.0
+          },
+          "image": "dark-window.png"
+        },
+        {
+          "theme": "light",
+          "presentation": "anchored-below",
+          "reference": "anchored-reference-candidate",
+          "raw": "light-window.png",
+          "geometry": {
+            "theme": "light",
+            "presentation": "anchored",
+            "viewport": {
+              "x": 0,
+              "y": 0,
+              "width": 384,
+              "height": 480,
+              "hidden": false,
+              "clipped": false
+            },
+            "canvas": {
+              "x": 0,
+              "y": 0,
+              "width": 384,
+              "height": 480,
+              "hidden": false,
+              "clipped": false
+            },
+            "anchor": {
+              "x": 24,
+              "y": 24,
+              "width": 61,
+              "height": 32,
+              "hidden": false,
+              "clipped": false
+            },
+            "trigger": {
+              "x": 24,
+              "y": 24,
+              "width": 61,
+              "height": 32,
+              "hidden": false,
+              "clipped": false
+            },
+            "popup": {
+              "x": 24,
+              "y": 60,
+              "width": 160,
+              "height": 381,
+              "hidden": false,
+              "clipped": false
+            },
+            "first": {
+              "x": 29,
+              "y": 89,
+              "width": 150,
+              "height": 32,
+              "hidden": false,
+              "clipped": false
+            },
+            "last": {
+              "x": 29,
+              "y": 404,
+              "width": 150,
+              "height": 32,
+              "hidden": false,
+              "clipped": false
+            }
+          },
+          "scale": {
+            "x": 1.0,
+            "y": 1.0
+          },
+          "image": "light-window.png"
+        }
+      ]
+    },
+    "android": {
+      "schema_version": 1,
+      "case": "dropdown-menu-default-open",
+      "canvas": {
+        "width": 384,
+        "height": 480
+      },
+      "source": "b0946ee073ceb9ea08889f2c8ae9f7dfcd0fd8ea",
+      "platform": "android",
+      "device": "emulator-5554",
+      "renderer": "nsh 0.7.0 (3f8ecd8)",
+      "runner": "Linux-7.0.0-1018-aws-x86_64-with-glibc2.39",
+      "locale": "en-US",
+      "reduced_motion": true,
+      "shadcn": {
+        "revision": "0e5b2e621a9ee4cf6a604bbe6c5c0d5b70561eb4",
+        "path": "/examples/base/dropdown-menu-demo"
+      },
+      "captures": [
+        {
+          "theme": "dark",
+          "presentation": "touch-sheet",
+          "reference": "unavailable",
+          "raw": "dark-window.png",
+          "geometry": {
+            "theme": "dark",
+            "presentation": "touch-sheet",
+            "viewport": {
+              "x": 0,
+              "y": 0,
+              "width": 411.4285583496094,
+              "height": 914.2857055664062,
+              "hidden": false,
+              "clipped": false
+            },
+            "canvas": {
+              "x": 13.714285850524902,
+              "y": 217.14285278320312,
+              "width": 384,
+              "height": 480,
+              "hidden": false,
+              "clipped": false
+            },
+            "anchor": {
+              "x": 37.71428680419922,
+              "y": 241.14285278320312,
+              "width": 59.0476188659668,
+              "height": 32,
+              "hidden": false,
+              "clipped": false
+            },
+            "trigger": {
+              "x": 37.71428680419922,
+              "y": 241.14285278320312,
+              "width": 59.0476188659668,
+              "height": 32,
+              "hidden": false,
+              "clipped": false
+            },
+            "popup": {
+              "x": 0,
+              "y": 533.3333129882812,
+              "width": 411.4285583496094,
+              "height": 380.952392578125,
+              "hidden": false,
+              "clipped": false
+            },
+            "first": {
+              "x": 4.952381134033203,
+              "y": 562.2857055664062,
+              "width": 401.5238037109375,
+              "height": 32,
+              "hidden": false,
+              "clipped": false
+            },
+            "last": {
+              "x": 4.952381134033203,
+              "y": 877.3333129882812,
+              "width": 401.5238037109375,
+              "height": 32,
+              "hidden": false,
+              "clipped": false
+            }
+          },
+          "scale": {
+            "x": 2.6250000834465053,
+            "y": 2.625000025033951
+          },
+          "image": "dark-window.png",
+          "reason": "This device uses a touch sheet. The pinned shadcn open state is an anchored menu."
+        },
+        {
+          "theme": "light",
+          "presentation": "touch-sheet",
+          "reference": "unavailable",
+          "raw": "light-window.png",
+          "geometry": {
+            "theme": "light",
+            "presentation": "touch-sheet",
+            "viewport": {
+              "x": 0,
+              "y": 0,
+              "width": 411.4285583496094,
+              "height": 914.2857055664062,
+              "hidden": false,
+              "clipped": false
+            },
+            "canvas": {
+              "x": 13.714285850524902,
+              "y": 217.14285278320312,
+              "width": 384,
+              "height": 480,
+              "hidden": false,
+              "clipped": false
+            },
+            "anchor": {
+              "x": 37.71428680419922,
+              "y": 241.14285278320312,
+              "width": 59.0476188659668,
+              "height": 32,
+              "hidden": false,
+              "clipped": false
+            },
+            "trigger": {
+              "x": 37.71428680419922,
+              "y": 241.14285278320312,
+              "width": 59.0476188659668,
+              "height": 32,
+              "hidden": false,
+              "clipped": false
+            },
+            "popup": {
+              "x": 0,
+              "y": 533.3333129882812,
+              "width": 411.4285583496094,
+              "height": 380.952392578125,
+              "hidden": false,
+              "clipped": false
+            },
+            "first": {
+              "x": 4.952381134033203,
+              "y": 562.2857055664062,
+              "width": 401.5238037109375,
+              "height": 32,
+              "hidden": false,
+              "clipped": false
+            },
+            "last": {
+              "x": 4.952381134033203,
+              "y": 877.3333129882812,
+              "width": 401.5238037109375,
+              "height": 32,
+              "hidden": false,
+              "clipped": false
+            }
+          },
+          "scale": {
+            "x": 2.6250000834465053,
+            "y": 2.625000025033951
+          },
+          "image": "light-window.png",
+          "reason": "This device uses a touch sheet. The pinned shadcn open state is an anchored menu."
+        }
+      ]
+    },
+    "ios": {
+      "schema_version": 1,
+      "case": "dropdown-menu-default-open",
+      "canvas": {
+        "width": 384,
+        "height": 480
+      },
+      "source": "b0946ee073ceb9ea08889f2c8ae9f7dfcd0fd8ea",
+      "platform": "ios",
+      "device": "iPhone 16 Pro Max",
+      "renderer": "nsh 0.7.0 (3f8ecd8)",
+      "runner": "macOS-15.8.2-arm64-arm-64bit",
+      "locale": "en-US",
+      "reduced_motion": true,
+      "shadcn": {
+        "revision": "0e5b2e621a9ee4cf6a604bbe6c5c0d5b70561eb4",
+        "path": "/examples/base/dropdown-menu-demo"
+      },
+      "captures": [
+        {
+          "theme": "dark",
+          "presentation": "touch-sheet",
+          "reference": "unavailable",
+          "raw": "dark-window.png",
+          "geometry": {
+            "theme": "dark",
+            "presentation": "touch-sheet",
+            "viewport": {
+              "x": 0,
+              "y": 0,
+              "width": 440,
+              "height": 956,
+              "hidden": false,
+              "clipped": false
+            },
+            "canvas": {
+              "x": 28,
+              "y": 238,
+              "width": 384,
+              "height": 480,
+              "hidden": false,
+              "clipped": false
+            },
+            "anchor": {
+              "x": 52,
+              "y": 262,
+              "width": 61.66666793823242,
+              "height": 32,
+              "hidden": false,
+              "clipped": false
+            },
+            "trigger": {
+              "x": 52,
+              "y": 262,
+              "width": 61.66666793823242,
+              "height": 32,
+              "hidden": false,
+              "clipped": false
+            },
+            "popup": {
+              "x": 0,
+              "y": 575,
+              "width": 440,
+              "height": 381,
+              "hidden": false,
+              "clipped": false
+            },
+            "first": {
+              "x": 5,
+              "y": 604,
+              "width": 430,
+              "height": 32,
+              "hidden": false,
+              "clipped": false
+            },
+            "last": {
+              "x": 5,
+              "y": 919,
+              "width": 430,
+              "height": 32,
+              "hidden": false,
+              "clipped": false
+            }
+          },
+          "scale": {
+            "x": 3.0,
+            "y": 3.0
+          },
+          "image": "dark-window.png",
+          "reason": "This device uses a touch sheet. The pinned shadcn open state is an anchored menu."
+        },
+        {
+          "theme": "light",
+          "presentation": "touch-sheet",
+          "reference": "unavailable",
+          "raw": "light-window.png",
+          "geometry": {
+            "theme": "light",
+            "presentation": "touch-sheet",
+            "viewport": {
+              "x": 0,
+              "y": 0,
+              "width": 440,
+              "height": 956,
+              "hidden": false,
+              "clipped": false
+            },
+            "canvas": {
+              "x": 28,
+              "y": 238,
+              "width": 384,
+              "height": 480,
+              "hidden": false,
+              "clipped": false
+            },
+            "anchor": {
+              "x": 52,
+              "y": 262,
+              "width": 61.66666793823242,
+              "height": 32,
+              "hidden": false,
+              "clipped": false
+            },
+            "trigger": {
+              "x": 52,
+              "y": 262,
+              "width": 61.66666793823242,
+              "height": 32,
+              "hidden": false,
+              "clipped": false
+            },
+            "popup": {
+              "x": 0,
+              "y": 575,
+              "width": 440,
+              "height": 381,
+              "hidden": false,
+              "clipped": false
+            },
+            "first": {
+              "x": 5,
+              "y": 604,
+              "width": 430,
+              "height": 32,
+              "hidden": false,
+              "clipped": false
+            },
+            "last": {
+              "x": 5,
+              "y": 919,
+              "width": 430,
+              "height": 32,
+              "hidden": false,
+              "clipped": false
+            }
+          },
+          "scale": {
+            "x": 3.0,
+            "y": 3.0
+          },
+          "image": "light-window.png",
+          "reason": "This device uses a touch sheet. The pinned shadcn open state is an anchored menu."
+        }
+      ]
+    },
+    "shadcn": {
+      "fixture": "dropdown-menu-default-open",
+      "fixtureSha256": "da4b0c32c5faf780e588f23ea7783d06bc2b301b828f17a347b0ab4cec90016e",
+      "sourceRevision": "0e5b2e621a9ee4cf6a604bbe6c5c0d5b70561eb4",
+      "example": "https://github.com/shadcn-ui/ui/blob/0e5b2e621a9ee4cf6a604bbe6c5c0d5b70561eb4/apps/v4/examples/base/dropdown-menu-demo.tsx",
+      "sourceSha256": {
+        "apps/v4/examples/base/dropdown-menu-demo.tsx": "1c06196af05a7e0a05b78d4fdec221b0f36ba24dfc570628b93303f8c0a4d4d1",
+        "apps/v4/registry/bases/base/ui/button.tsx": "74f982d7ad7a764e3c95a519fc063a671e66ad758ea31dc89d747838e20c2487",
+        "apps/v4/registry/bases/base/ui/dropdown-menu.tsx": "18c1829679694a9b9850afcabf1158a80ec3624fb5e03d0d4b13339b729e0503",
+        "apps/v4/app/(app)/(create)/components/icon-placeholder.tsx": "85ce07b817cdb006db9c9f580ade10fafa6e9e87c5a61c57a289c412ccae66b2",
+        "apps/v4/registry/config.ts": "4b93e49cdb39c146a548396511da2c493fcd322acb63140b2f3fe34e27fd0c43",
+        "apps/v4/app/globals.css": "c5e271374236f23bcfd559ce64aaf6b8641ee7276156c0f803dd9cb24277af12",
+        "apps/v4/app/legacy-themes.css": "b53f086328b730f0330d1d0eee6301564811511fa38cdbd3832db55ee3e32f85",
+        "apps/v4/registry/styles/style-nova.css": "fd9803ec398290c306b377a46a769cad0c7ff024bf6a626993c113cacc20f16e",
+        "packages/shadcn/src/tailwind.css": "4c371f7a1ff5d219ae2f7ff28bd256b4346fd546fe46fbae22092e57db2f0fae"
+      },
+      "capture": "Pinned upstream Base Nova example in a standalone React wrapper",
+      "iconLibrary": "lucide",
+      "iconRendering": "Pinned upstream selector with the Base Nova preset and Lucide SVG imports",
+      "dependencies": {
+        "react": "19.2.3",
+        "react-dom": "19.2.3",
+        "@base-ui/react": "1.6.0",
+        "class-variance-authority": "0.7.1",
+        "cn": "0.2.4",
+        "lucide-react": "0.474.0",
+        "tailwindcss": "4.3.0",
+        "@tailwindcss/cli": "4.3.0",
+        "tw-animate-css": "1.4.0",
+        "geist": "1.9.2",
+        "esbuild": "0.25.12",
+        "playwright-core": "1.62.0"
+      },
+      "packageLockSha256": "72226e8d51b97e69f9ace05eefbf31dc24fec94104b02274ab911b4c985bd000",
+      "fontSha256": "3626eba547294501c8a4d662c7d9ea3b49734409a4c5a1ccf12fa86429b1687e",
+      "runnerSha256": "d2b21f42cdb1c8b3e365b2ca190744e0dbe4bb7d61adf0e61ce021eaebc91343",
+      "browser": "151.0.7922.34",
+      "node": "v22.23.5",
+      "platform": "linux",
+      "architecture": "x64",
+      "viewport": {
+        "width": 384,
+        "height": 480
+      },
+      "deviceScaleFactor": 1,
+      "locale": "en-US",
+      "reducedMotion": "reduce",
+      "measurements": {
+        "light": {
+          "trigger": {
+            "x": 24,
+            "y": 24,
+            "width": 58,
+            "height": 32
+          },
+          "openPanel": {
+            "x": 24,
+            "y": 60,
+            "width": 160,
+            "height": 339
+          }
+        },
+        "dark": {
+          "trigger": {
+            "x": 24,
+            "y": 24,
+            "width": 58,
+            "height": 32
+          },
+          "openPanel": {
+            "x": 24,
+            "y": 60,
+            "width": 160,
+            "height": 339
+          }
+        }
+      }
+    }
+  }
+}
