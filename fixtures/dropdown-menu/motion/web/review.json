@@ -1,0 +1,303 @@
+{
+  "schema_version": 1,
+  "fixture": "dropdown-menu-default-open",
+  "scope": {
+    "platform": "web",
+    "coverage": "standalone fixture normal CSS opacity motion",
+    "trigger": "explicit visual-fixture workflow",
+    "default_ci_gate": false,
+    "reduced_motion": false
+  },
+  "source": {
+    "production_revision": "8ec23e6f1be06f5d0c05014714ea2e69af53336b",
+    "diagnostic_revision": "096cf0211dd46a00ac9df03d4abccde0b4f1d92f",
+    "capture_script": {
+      "path": "scripts/ui-baseline/visual_fixture_dropdown_motion.py",
+      "sha256": "1bc7bff2f42e15ebaad61ff864ce3ba29c50f5ec80408c0ce30ddebc1f67b153"
+    }
+  },
+  "artifact": {
+    "repository": "csdog/nsh-foundation",
+    "run_id": 46880682197,
+    "job_id": 143458720049,
+    "artifact_id": 15604270822,
+    "sha256": "b8aa32313ecc7d3f9ae5bfca547e9ec7c726246d5350a0109b0013a89b572e0e",
+    "first_manifest_sha256": "4148485b3e02410d103cd5ff7a5f55ef36ed2f6103da6aced1bd332a18cf63e4",
+    "repeat_manifest_sha256": "4148485b3e02410d103cd5ff7a5f55ef36ed2f6103da6aced1bd332a18cf63e4",
+    "comparison_report_sha256": "3f47ff80c42f47ecbb62bde37235bb7a5ba1041bca170a5db2045527493e82ae",
+    "published_frame_archive_prefix": "motion/first/"
+  },
+  "profile": {
+    "renderer": "Chromium 151.0.7922.34",
+    "canvas": {
+      "width": 384,
+      "height": 480
+    },
+    "scale": 1,
+    "package": {
+      "format": "nsh-web-package-v1",
+      "sha256": "05fb7c2c21f9146947398ed63461606f4b4004b4b340f8b55a3bc61d17794827",
+      "files": 135
+    },
+    "package_stable": true,
+    "evidence": "two independent browser capture sessions on one hosted build",
+    "sample_clock": "browser CSS transition currentTime in ms"
+  },
+  "repeatability": {
+    "motion_png_pairs": 24,
+    "static_png_pairs": 2,
+    "byte_identical_pairs": 26,
+    "rgb_identical_pairs": 26,
+    "rgb_difference_threshold_exclusive": 8,
+    "motion_difference_ratio_limit": 0.005,
+    "max_difference_ratio": 0.0
+  },
+  "approved_static": {
+    "repository": "csdog/nsh-foundation-baselines",
+    "revision": "53afeaeea6c15aa9f9c68f91bdf31cf80458bbbf",
+    "images": {
+      "light": {
+        "path": "fixtures/dropdown-menu/default-open/web/light.png",
+        "sha256": "5beea1b548751801b7266f1c2165a869c98ff97d0317365992f741a92c56120b",
+        "matches_artifact_root_and_repeat_bytes": true,
+        "matches_artifact_root_and_repeat_rgb": true
+      },
+      "dark": {
+        "path": "fixtures/dropdown-menu/default-open/web/dark.png",
+        "sha256": "8e7f9cc37a42b34c75478824ad58d97b17701083963c115b7515d84a0e7e47dd",
+        "matches_artifact_root_and_repeat_bytes": true,
+        "matches_artifact_root_and_repeat_rgb": true
+      }
+    }
+  },
+  "captures": [
+    {
+      "theme": "light",
+      "frames": [
+        {
+          "phase": "before",
+          "transition_ms": null,
+          "opacity": null,
+          "image": "light-before.png",
+          "sha256": "26d90a9564b4c08d8a02ff31c1ed2a78574d43c4fab1ab376b1a0b688d62a493"
+        },
+        {
+          "phase": "opening",
+          "transition_ms": 0,
+          "opacity": 0,
+          "image": "light-opening-000.png",
+          "sha256": "b34edc94d8e6046d1d199a921a301e153b4d6a1118c450d3e72c16500b77d3fc"
+        },
+        {
+          "phase": "opening",
+          "transition_ms": 25,
+          "opacity": 0.236587,
+          "image": "light-opening-025.png",
+          "sha256": "77b4609bb2ac432659a241c5435bbc441913d5a0299b329b43661ba6ed39a831"
+        },
+        {
+          "phase": "opening",
+          "transition_ms": 50,
+          "opacity": 0.775561,
+          "image": "light-opening-050.png",
+          "sha256": "ffb2a82f6a5d78e9eb96992b62a26caeff0c99d75d4262d124b922467eeedf47"
+        },
+        {
+          "phase": "opening",
+          "transition_ms": 75,
+          "opacity": 0.959368,
+          "image": "light-opening-075.png",
+          "sha256": "3a4e2acc0b286944dffaa93eb1015f6874b2119b604687a7beb6bc9766d26e52"
+        },
+        {
+          "phase": "opening",
+          "transition_ms": 100,
+          "opacity": 1,
+          "image": "light-opening-100.png",
+          "sha256": "0420908911cb9fb4858e8b11281d920928cb25b5e148af6a91215acc7520effb"
+        },
+        {
+          "phase": "closing",
+          "transition_ms": 0,
+          "opacity": 1,
+          "image": "light-closing-000.png",
+          "sha256": "bcb9418550d5fcc58288ffb55b8573235b04d3d278906169d3e3e574aa527589"
+        },
+        {
+          "phase": "closing",
+          "transition_ms": 25,
+          "opacity": 0.763413,
+          "image": "light-closing-025.png",
+          "sha256": "49dab8b1bc79ac3a18ce618a52c8a24dee4793d45cd3134e068927681acc9f58"
+        },
+        {
+          "phase": "closing",
+          "transition_ms": 50,
+          "opacity": 0.224439,
+          "image": "light-closing-050.png",
+          "sha256": "8b8693dc8b6c95f56348075974656e48b7c695711a9e73eb11f8fef990343e8b"
+        },
+        {
+          "phase": "closing",
+          "transition_ms": 75,
+          "opacity": 0.0406323,
+          "image": "light-closing-075.png",
+          "sha256": "81d123a9ca62f8f8cf4fefe14cb9932b581e2970113651cb82a0a48799e11f5a"
+        },
+        {
+          "phase": "closing",
+          "transition_ms": 100,
+          "opacity": 0,
+          "image": "light-closing-100.png",
+          "sha256": "5428b49a2af875d6e26c2d5d1f9d0596e9c1665d417b9049278a2f180f403521"
+        },
+        {
+          "phase": "closed",
+          "transition_ms": null,
+          "opacity": null,
+          "image": "light-closed.png",
+          "sha256": "5428b49a2af875d6e26c2d5d1f9d0596e9c1665d417b9049278a2f180f403521"
+        }
+      ],
+      "trigger": {
+        "x": 24,
+        "y": 24,
+        "width": 61,
+        "height": 32
+      },
+      "menu": {
+        "x": 24,
+        "y": 60,
+        "width": 160,
+        "height": 381
+      },
+      "focused_menu_before_escape": true,
+      "focus_restored_after_escape": true,
+      "status": "passed"
+    },
+    {
+      "theme": "dark",
+      "frames": [
+        {
+          "phase": "before",
+          "transition_ms": null,
+          "opacity": null,
+          "image": "dark-before.png",
+          "sha256": "abfdcf26583789ad0a7275a11d829000fae81f040960cb8d8a047380adb5ca5d"
+        },
+        {
+          "phase": "opening",
+          "transition_ms": 0,
+          "opacity": 0,
+          "image": "dark-opening-000.png",
+          "sha256": "023762b942963e7f964c801b5ecdde83366d145037808b72eb023f0f6ca2a647"
+        },
+        {
+          "phase": "opening",
+          "transition_ms": 25,
+          "opacity": 0.236587,
+          "image": "dark-opening-025.png",
+          "sha256": "8698d260d2603cb77a45bdbd42eda879f1ba9bcfa36f517ec187e49547e503ea"
+        },
+        {
+          "phase": "opening",
+          "transition_ms": 50,
+          "opacity": 0.775561,
+          "image": "dark-opening-050.png",
+          "sha256": "04fb459154e88930bc9d2d35c30b2481da2de4a3622e9bd4831a2f033012d35b"
+        },
+        {
+          "phase": "opening",
+          "transition_ms": 75,
+          "opacity": 0.959368,
+          "image": "dark-opening-075.png",
+          "sha256": "aa43cdc3969d7fad646450eef620bb87105caef3af5a100bd9b4b82dcce23cce"
+        },
+        {
+          "phase": "opening",
+          "transition_ms": 100,
+          "opacity": 1,
+          "image": "dark-opening-100.png",
+          "sha256": "bb1797eb1e9c03e5eb0df14d7b7cad2647fc8679b243fedf34210547279981e2"
+        },
+        {
+          "phase": "closing",
+          "transition_ms": 0,
+          "opacity": 1,
+          "image": "dark-closing-000.png",
+          "sha256": "ae4098a2c92a947665c94c19d158dcf673b7724a74321efb9f05638ad3b99eee"
+        },
+        {
+          "phase": "closing",
+          "transition_ms": 25,
+          "opacity": 0.763413,
+          "image": "dark-closing-025.png",
+          "sha256": "f9f0d9a076a3c4ed3587059c7ad766caa755c2cbc907fb2a8f8ee73b0907c337"
+        },
+        {
+          "phase": "closing",
+          "transition_ms": 50,
+          "opacity": 0.224439,
+          "image": "dark-closing-050.png",
+          "sha256": "fa409d5a122acaa6328b16a0a3d4953a494f3747650ecd05a229fe4a2362db98"
+        },
+        {
+          "phase": "closing",
+          "transition_ms": 75,
+          "opacity": 0.0406323,
+          "image": "dark-closing-075.png",
+          "sha256": "3da07970040f60af063052fa9883a0c2bfcfa22e7fde0e4a6634db9fec1cd9bb"
+        },
+        {
+          "phase": "closing",
+          "transition_ms": 100,
+          "opacity": 0,
+          "image": "dark-closing-100.png",
+          "sha256": "61c5ce714c8a180fb8a31f916e9d0f2e876e1ca90107e10e1244afac7bdfede2"
+        },
+        {
+          "phase": "closed",
+          "transition_ms": null,
+          "opacity": null,
+          "image": "dark-closed.png",
+          "sha256": "61c5ce714c8a180fb8a31f916e9d0f2e876e1ca90107e10e1244afac7bdfede2"
+        }
+      ],
+      "trigger": {
+        "x": 24,
+        "y": 24,
+        "width": 61,
+        "height": 32
+      },
+      "menu": {
+        "x": 24,
+        "y": 60,
+        "width": 160,
+        "height": 381
+      },
+      "focused_menu_before_escape": true,
+      "focus_restored_after_escape": true,
+      "status": "passed"
+    }
+  ],
+  "production_route_recheck": {
+    "checkout_revision": "d5345927ebb33a3a9bf8d5287a25923a7daea612",
+    "workflow_run": 46889978498,
+    "capture_job": 143491322181,
+    "artifact_id": 15610505765,
+    "artifact_sha256": "3e2ee0321f30921f177c4794d69be3d8e9e7882ead5fa2f4aef5281e0e5c0491",
+    "package_sha256": "c64fc0295d42c1229d1aac6cca4c04a6125c4c608a6374b640a5604ba71f6bdc",
+    "package_files": 135,
+    "original_png_pairs": 24,
+    "same_png_bytes": 24,
+    "identical_to_staged_pngs": 24,
+    "published_baseline_verified": false
+  },
+  "release": {
+    "source_pull_request": "https://github.com/csdog/nsh-foundation/pull/12",
+    "reviewed_source": "1df801c17ea481bab89b63ce14bd7b278858a2b5",
+    "merged_source": "4ec6f683d4854eb0d7ae424c96e150740f45dee6",
+    "tested_tree": "aa1df0fa54711e35e6f965101b2322bfc206b379",
+    "archive_parent": "b36cf702a384928736fe2357d57ec634dc8870cb"
+  }
+}

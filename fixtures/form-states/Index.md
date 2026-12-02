@@ -21,9 +21,30 @@ Android 和 iOS 分别保留 1080×2400 和 1320×2868 的原始应用画布。�
 
 | 平台 | 用例 | 浅色 | 深色 | 采集证据 |
 | --- | --- | --- | --- | --- |
-| Android | Input 禁用 | [原图](../../android/input-disabled-phone-light.png) | [原图](../../android/input-disabled-phone-dark.png) | [两轮采集](https://github.com/csdog/nsh-foundation/actions/runs/46838873997/artifacts/15583713676) |
+| Android | Input 禁用 | [原图](../../android/input-disabled-phone-light.png) | [原图](../../android/input-disabled-phone-dark.png) | [浅色采集](https://github.com/csdog/nsh-foundation/actions/runs/46838873997/artifacts/15583713676) · [深色修订](https://github.com/csdog/nsh-foundation/actions/runs/46885707595/artifacts/15608174701) |
 | Android | Select 触屏展开 | [原图](../../android/select-touch-open-phone-light.png) | [原图](../../android/select-touch-open-phone-dark.png) | [两轮采集](https://github.com/csdog/nsh-foundation/actions/runs/46841918150/artifacts/15585969122) |
-| iOS | Input 禁用 | [原图](../../ios/input-disabled-phone-light.png) | [原图](../../ios/input-disabled-phone-dark.png) | [两轮采集](https://github.com/csdog/nsh-foundation/actions/runs/46841925233/artifacts/15589868117) |
+| iOS | Input 禁用 | [原图](../../ios/input-disabled-phone-light.png) | [原图](../../ios/input-disabled-phone-dark.png) | [占位色修订](https://github.com/csdog/nsh-foundation/actions/runs/46889918828/artifacts/15615275239) |
 | iOS | Select 触屏展开 | [原图](../../ios/select-touch-open-phone-light.png) | [原图](../../ios/select-touch-open-phone-dark.png) | [两轮采集](https://github.com/csdog/nsh-foundation/actions/runs/46841925233/artifacts/15589868117) |
 
 [原图与来源记录](./review.json)
+
+## Input 空值、键盘焦点与 Select 占位态
+
+四个原生端补齐独立 Input 空值和收起的 Select 占位态。Input 截图后用原生输入验证焦点和实际值。Select 通过真实键盘或触屏选择后核对收起和选中值。
+
+Linux 空值焦点图显示真实插入光标。Windows 用 Home 收起原生选区后拍摄空值焦点轮廓，再用原生输入验证后续可见光标。所有展示的首拍原图与各自的独立复拍逐字节一致。
+
+| 平台 | 用例 | 浅色 | 深色 | 证据 |
+| --- | --- | --- | --- | --- |
+| Linux | Input 空值 | [原图](../../linux/input-empty-desktop-light.png) | [原图](../../linux/input-empty-desktop-dark.png) | [复拍](https://github.com/csdog/nsh-foundation/actions/runs/46884383018/artifacts/15606741871) |
+| Linux | Input 键盘焦点 | [原图](../../linux/input-focused-desktop-light.png) | [原图](../../linux/input-focused-desktop-dark.png) | [复拍](https://github.com/csdog/nsh-foundation/actions/runs/46884383018/artifacts/15606741871) |
+| Linux | Select 收起占位 | [原图](../../linux/select-placeholder-desktop-light.png) | [原图](../../linux/select-placeholder-desktop-dark.png) | [复拍](https://github.com/csdog/nsh-foundation/actions/runs/46879987631/artifacts/15604585431) |
+| Windows | Input 空值 | [原图](../../windows/input-empty-desktop-light.png) | [原图](../../windows/input-empty-desktop-dark.png) | [复拍](https://github.com/csdog/nsh-foundation/actions/runs/46879987543/artifacts/15603922327) |
+| Windows | Input 键盘焦点 | [原图](../../windows/input-focused-desktop-light.png) | [原图](../../windows/input-focused-desktop-dark.png) | [复拍](https://github.com/csdog/nsh-foundation/actions/runs/46891899417/artifacts/15611569965) |
+| Windows | Select 收起占位 | [原图](../../windows/select-placeholder-desktop-light.png) | [原图](../../windows/select-placeholder-desktop-dark.png) | [复拍](https://github.com/csdog/nsh-foundation/actions/runs/46879987543/artifacts/15603922327) |
+| Android | Input 空值 | [原图](../../android/input-empty-phone-light.png) | [原图](../../android/input-empty-phone-dark.png) | [复拍](https://github.com/csdog/nsh-foundation/actions/runs/46885707595/artifacts/15608174701) |
+| Android | Select 收起占位 | [原图](../../android/select-placeholder-phone-light.png) | [原图](../../android/select-placeholder-phone-dark.png) | [复拍](https://github.com/csdog/nsh-foundation/actions/runs/46879987756/artifacts/15603744382) |
+| iOS | Input 空值 | [原图](../../ios/input-empty-phone-light.png) | [原图](../../ios/input-empty-phone-dark.png) | [复拍](https://github.com/csdog/nsh-foundation/actions/runs/46889918828/artifacts/15615275239) |
+| iOS | Select 收起占位 | [原图](../../ios/select-placeholder-phone-light.png) | [原图](../../ios/select-placeholder-phone-dark.png) | [复拍](https://github.com/csdog/nsh-foundation/actions/runs/46879987334/artifacts/15607848697) |
+
+Android 深色及 iOS 深浅色 Input 的占位文字沿用组件主题色。既有移动基准中的修订仅涉及占位字形。 [完整原图与修订记录](./neutral-and-focus-review.json)
