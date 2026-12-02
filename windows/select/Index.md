@@ -8,3 +8,5 @@
 | 2 | default / selected | desktop / dark | ![Select dark](../select-selected-desktop-dark.png) | — |
 | 3 | align-item-with-trigger / aligned | desktop / light | ![Select light](../select-aligned-desktop-light.png) | — |
 | 4 | align-item-with-trigger / aligned | desktop / dark | ![Select dark](../select-aligned-desktop-dark.png) | — |
+| 5 | default / keyboard-focused | desktop / light | ![Select light](../select-focused-desktop-light.png) | ![shadcn light](https://github.com/csdog/shadcn-baselines/raw/3d48a3317291a3d33ae3102542b3120973aad043/select/select-default-keyboard-focused-light.png) |
+| 6 | default / keyboard-focused | desktop / dark | ![Select dark](../select-focused-desktop-dark.png) | ![shadcn dark](https://github.com/csdog/shadcn-baselines/raw/3d48a3317291a3d33ae3102542b3120973aad043/select/select-default-keyboard-focused-dark.png) |
