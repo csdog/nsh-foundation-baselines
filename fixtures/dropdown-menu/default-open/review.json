@@ -1,0 +1,116 @@
+{
+  "case": "dropdown-menu-default-open",
+  "source": "b0946ee073ceb9ea08889f2c8ae9f7dfcd0fd8ea",
+  "first": {
+    "run": 46809430638,
+    "url": "https://github.com/csdog/nsh-foundation/actions/runs/46809430638"
+  },
+  "second": {
+    "run": 46814007751,
+    "url": "https://github.com/csdog/nsh-foundation/actions/runs/46814007751"
+  },
+  "images": [
+    {
+      "platform": "web",
+      "theme": "light",
+      "first_sha256": "5beea1b548751801b7266f1c2165a869c98ff97d0317365992f741a92c56120b",
+      "second_sha256": "5beea1b548751801b7266f1c2165a869c98ff97d0317365992f741a92c56120b",
+      "pixels_equal": true
+    },
+    {
+      "platform": "web",
+      "theme": "dark",
+      "first_sha256": "8e7f9cc37a42b34c75478824ad58d97b17701083963c115b7515d84a0e7e47dd",
+      "second_sha256": "8e7f9cc37a42b34c75478824ad58d97b17701083963c115b7515d84a0e7e47dd",
+      "pixels_equal": true
+    },
+    {
+      "platform": "shadcn",
+      "theme": "light",
+      "first_sha256": "8a1c9ba36cda52655db3b6057f216439f05b8bb0185d128b5d0577222e105183",
+      "second_sha256": "0813fa498e1a911b78720aa9a06254d426f52bfa5027e863bea1767699c58a07",
+      "pixels_equal": false
+    },
+    {
+      "platform": "shadcn",
+      "theme": "dark",
+      "first_sha256": "ea02852e383d6a80a6dbfa571ac7dbd974a4a13967e378f51efa89dc342b2d3c",
+      "second_sha256": "ea02852e383d6a80a6dbfa571ac7dbd974a4a13967e378f51efa89dc342b2d3c",
+      "pixels_equal": true
+    },
+    {
+      "platform": "linux",
+      "theme": "light",
+      "first_sha256": "b53b0e1ad3334b1dde01e091a7264facd0322b31dad8b7ae5682e31066de1de7",
+      "second_sha256": "b53b0e1ad3334b1dde01e091a7264facd0322b31dad8b7ae5682e31066de1de7",
+      "pixels_equal": true
+    },
+    {
+      "platform": "linux",
+      "theme": "dark",
+      "first_sha256": "eb00a2bf21463348d792256cd47bfe784616864bbae18e26cf30f2df03a5997a",
+      "second_sha256": "eb00a2bf21463348d792256cd47bfe784616864bbae18e26cf30f2df03a5997a",
+      "pixels_equal": true
+    },
+    {
+      "platform": "windows",
+      "theme": "light",
+      "first_sha256": "2ef8ffa088c4367c0dbc3f005d0c2638df6884645a2e7961d4d62b265bd3ade2",
+      "second_sha256": "2ef8ffa088c4367c0dbc3f005d0c2638df6884645a2e7961d4d62b265bd3ade2",
+      "pixels_equal": true
+    },
+    {
+      "platform": "windows",
+      "theme": "dark",
+      "first_sha256": "ff3403796541045ccbba8569f6e33542bf75a3d3eca4ae9e8ef760c1a3fa8d71",
+      "second_sha256": "ff3403796541045ccbba8569f6e33542bf75a3d3eca4ae9e8ef760c1a3fa8d71",
+      "pixels_equal": true
+    },
+    {
+      "platform": "android",
+      "theme": "light",
+      "first_sha256": "ee6efcf97d138c73f0ec711474f2724096248b3790f4fc772a2a9dd4c4211560",
+      "second_sha256": "ee6efcf97d138c73f0ec711474f2724096248b3790f4fc772a2a9dd4c4211560",
+      "pixels_equal": true
+    },
+    {
+      "platform": "android",
+      "theme": "dark",
+      "first_sha256": "1f740f89c8ab4ef7e1e8d70f8ac20814b9465ae20ae7560de77ab4a26b31edc2",
+      "second_sha256": "1f740f89c8ab4ef7e1e8d70f8ac20814b9465ae20ae7560de77ab4a26b31edc2",
+      "pixels_equal": true
+    },
+    {
+      "platform": "ios",
+      "theme": "light",
+      "first_sha256": "ba517863f769deec6cfbbbe8d492a85a8c75a22f075eec3409d72396f96b2e77",
+      "second_sha256": "ba517863f769deec6cfbbbe8d492a85a8c75a22f075eec3409d72396f96b2e77",
+      "pixels_equal": true
+    },
+    {
+      "platform": "ios",
+      "theme": "dark",
+      "first_sha256": "ef6cab6164894d19c38b125c067eb60ca5c97b322d7dbba27b318322b85b1fca",
+      "second_sha256": "ef6cab6164894d19c38b125c067eb60ca5c97b322d7dbba27b318322b85b1fca",
+      "pixels_equal": true
+    }
+  ],
+  "mismatches": [],
+  "reference_variations": [
+    {
+      "theme": "light",
+      "different_pixels": 22,
+      "max_channel_delta": 1
+    }
+  ],
+  "environment_variations": [
+    {
+      "platform": "android",
+      "field": "runner",
+      "first": "Linux-7.0.0-1020-azure-x86_64-with-glibc2.39",
+      "second": "Linux-7.0.0-1018-aws-x86_64-with-glibc2.39"
+    }
+  ],
+  "comparison_source": "35ef2b1711d9522a42074db15d217ccd11a70f88",
+  "reference_choice": "Frozen shadcn PNGs from the first successful paired capture."
+}

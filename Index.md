@@ -13,3 +13,5 @@
 截图文件名保留用例、视口和深浅色。
 
 [动画基准](./animations/Index.md)
+
+[独立组件夹具 · Dropdown Menu](./fixtures/dropdown-menu/Index.md)
