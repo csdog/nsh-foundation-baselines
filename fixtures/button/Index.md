@@ -2,9 +2,9 @@
 
 [返回组件截图索引](../../Index.md)
 
-持久按压覆盖深浅主题的启用和禁用状态。每组保留按压前、按住和释放原图。
+每张原图都同时显示左侧的启用按钮 `Available`、右侧的禁用按钮 `Unavailable` 和下方的 `Activations` 计数。表中的「操作对象」指该阶段接收触点的按钮。每个主题先按启用按钮，释放后计数从 0 变为 1，再对禁用按钮进行按住和释放。
 
-| 平台 | 原图尺寸 | 主题 | 状态 | 按压前 | 按住 | 释放 |
+| 平台 | 原图尺寸 | 主题 | 操作对象 | 按压前 | 按住 | 释放 |
 | --- | --- | --- | --- | --- | --- | --- |
 | Linux | 384×480 | 浅色 | 启用 | [起点](./default-held/linux/light-before.png) | [按住](./default-held/linux/light-held.png) | [释放](./default-held/linux/light-released.png) |
 | Linux | 384×480 | 浅色 | 禁用 | [起点](./default-held/linux/light-disabled-before.png) | [按住](./default-held/linux/light-disabled-held.png) | [释放](./default-held/linux/light-disabled-released.png) |
@@ -29,4 +29,4 @@ Windows 两轮选择的 12 张原图逐字节一致。鼠标回执与 QPC 确认
 
 Android 两轮的 16 张窗口原图逐字节一致。启用态按住下移 3 物理像素，释放后复位并触发一次。禁用态保持原位。 [两轮原图及触点](https://github.com/csdog/nsh-foundation/actions/runs/46861277367/artifacts/15594363189)
 
-iOS 两轮 12 张原图逐字节一致。原生深浅主题均记录启用按钮按住下移 3 物理像素，释放复位且触发一次。禁用保持原位。 [iOS 同构建两轮实拍](https://github.com/csdog/nsh-foundation/actions/runs/46862039056/artifacts/15597233967)
+iOS 两轮 12 张原图逐字节一致。两种主题中，启用按钮按住下移 3 物理像素，释放后回到起点。按压前与释放图之间只有下方计数区的像素变化。禁用按钮三个阶段均保持两个按钮的位置和计数 `Activations 1`，因此这些整张夹具图与启用按钮释放图逐字节相同。 [iOS 同构建两轮实拍](https://github.com/csdog/nsh-foundation/actions/runs/46862039056/artifacts/15597233967)
