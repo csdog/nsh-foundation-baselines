@@ -1,0 +1,199 @@
+{
+  "baseline_parent": "4cf1c70327a3a8ccb871f9d480197980adafeb87",
+  "source_candidate": "a42d75f09fa65bf097775f5460da11f7e83b25e7",
+  "status": "approved",
+  "native_repeatability": "The approved original PNG for each case matches its independent repeat byte-for-byte.",
+  "capture_groups": {
+    "15606741871": {
+      "run": 46884383018,
+      "source": "5989e4addbd9c705de670c29d2c01f64eaafddee"
+    },
+    "15604585431": {
+      "run": 46879987631,
+      "source": "865ac6110979548680b090cd3cdcd2d4c2e3c655",
+      "scope": "Both Select cases completed in both passes. The unrelated Input cases failed before capture."
+    },
+    "15603922327": {
+      "run": 46879987543,
+      "source": "865ac6110979548680b090cd3cdcd2d4c2e3c655"
+    },
+    "15603744382": {
+      "run": 46879987756,
+      "source": "865ac6110979548680b090cd3cdcd2d4c2e3c655",
+      "scope": "Select only"
+    },
+    "15608174701": {
+      "run": 46885707595,
+      "source": "5506f42ccb99599235bb792285cc47d5511e92f4"
+    },
+    "15607848697": {
+      "run": 46879987334,
+      "source": "865ac6110979548680b090cd3cdcd2d4c2e3c655",
+      "scope": "Select only"
+    },
+    "15615275239": {
+      "run": 46889918828,
+      "source": "c5a90ff03178f92b58c82255d3c456086dc5ced3"
+    },
+    "15611569965": {
+      "run": 46891899417,
+      "source": "57d34a790d8a386fe9bf3ad8db524a08dd1e89b2",
+      "verifier": "ebc74249c9ed2e0e83d28150cded170de59d9036",
+      "scope": "Original focused and delayed PNGs plus native keyboard receipts. The empty state has a true outline. The caret is visible after typing."
+    }
+  },
+  "originals": {
+    "linux/input-empty-desktop-dark.png": {
+      "sha256": "311d2fb4f7a71dbb940008e8a75f6fcf59dc5ebb0737f84583a00321c6b119bf",
+      "artifact_id": 15606741871,
+      "baseline_input_sha256": null
+    },
+    "linux/input-empty-desktop-light.png": {
+      "sha256": "b3f3df64b032dcd04e378fc91568086ef8f801f4bc440365f9115d61371baf30",
+      "artifact_id": 15606741871,
+      "baseline_input_sha256": null
+    },
+    "linux/input-focused-desktop-dark.png": {
+      "sha256": "7142b9eea8520d034533fe291d596ca6e9eebd80499e047e7060a764318411d5",
+      "artifact_id": 15606741871,
+      "baseline_input_sha256": null
+    },
+    "linux/input-focused-desktop-light.png": {
+      "sha256": "bdb731b1098f112956586cbff94d1c7fa61942ae2856d274920c83570d0b8a37",
+      "artifact_id": 15606741871,
+      "baseline_input_sha256": null
+    },
+    "linux/select-placeholder-desktop-dark.png": {
+      "sha256": "1ba9649d8902dde1cf205fdac3231dc889e6b56b7a30f2f093c491569fe1e191",
+      "artifact_id": 15604585431,
+      "baseline_input_sha256": null
+    },
+    "linux/select-placeholder-desktop-light.png": {
+      "sha256": "f017a57b9a99cbc66c761af05af79cdb838b4a076619a84d451de8fe66842397",
+      "artifact_id": 15604585431,
+      "baseline_input_sha256": null
+    },
+    "windows/input-empty-desktop-dark.png": {
+      "sha256": "91a94abe0c6baec6e22ea8497b5564fe1855963b53062d8e27e002ad8e95a329",
+      "artifact_id": 15603922327,
+      "baseline_input_sha256": null
+    },
+    "windows/input-empty-desktop-light.png": {
+      "sha256": "d5cc4e4fca88b6580c40417ec79f11cf5eb707111d0d316a60feadc71ffe0f56",
+      "artifact_id": 15603922327,
+      "baseline_input_sha256": null
+    },
+    "windows/select-placeholder-desktop-dark.png": {
+      "sha256": "5f9afceef8eb00b37c726b518caf6047a5c44dd1fff9445af27bb2144b01ccd0",
+      "artifact_id": 15603922327,
+      "baseline_input_sha256": null
+    },
+    "windows/select-placeholder-desktop-light.png": {
+      "sha256": "f3387e0ff899bc18537d956559aeac62193c133a531b144bfb82592464f0283b",
+      "artifact_id": 15603922327,
+      "baseline_input_sha256": null
+    },
+    "android/select-placeholder-phone-dark.png": {
+      "sha256": "7581a880c102af11be3fb13481cae254945db043afdc962eace6ddc8959d29cd",
+      "artifact_id": 15603744382,
+      "baseline_input_sha256": null
+    },
+    "android/select-placeholder-phone-light.png": {
+      "sha256": "b038a24e0f5257d65de177a8e406aff012cef92b8d9b67b322c8245f440bea32",
+      "artifact_id": 15603744382,
+      "baseline_input_sha256": null
+    },
+    "android/input-disabled-phone-dark.png": {
+      "sha256": "127768e893f31003871e9cce289c229cd5e94702c8d1ed44164da0d252b24f94",
+      "artifact_id": 15608174701,
+      "baseline_input_sha256": "c87c716fe6b9390047108a97099e19d11eafca4d04d5935a90cd24711c64c16b"
+    },
+    "android/input-empty-phone-dark.png": {
+      "sha256": "dafc5464b91a64ab4a36cb710798dfd37325327a59e2d95075e6c63ee452e2aa",
+      "artifact_id": 15608174701,
+      "baseline_input_sha256": null
+    },
+    "android/input-empty-phone-light.png": {
+      "sha256": "105fc86da3a81e1484904e3d0560a8f3b4b3913aa738101acb3cb33cc9acf547",
+      "artifact_id": 15608174701,
+      "baseline_input_sha256": null
+    },
+    "android/input-error-phone-dark.png": {
+      "sha256": "1aafd386f3d35046a057542b41e6a92492415b7f70b8f56223ac50831eff8c2d",
+      "artifact_id": 15608174701,
+      "baseline_input_sha256": "c8610d78040f18422b730cf604e9adade6da9b8b91404df2fbe166309e5ba277"
+    },
+    "android/input-value-phone-dark.png": {
+      "sha256": "3238213638997c0acdcb40a1f1893114ba3901973f2a0a3b1525b689bbb0359c",
+      "artifact_id": 15608174701,
+      "baseline_input_sha256": "11835445c001e1ecdf403602a6ccdd7533b9db9192d1ab56fe21bb0c58f206ce"
+    },
+    "ios/select-placeholder-phone-dark.png": {
+      "sha256": "eda24f093caca07adb9219e911f64fedf87fdbfb66e1213ef4d0c34121a1537e",
+      "artifact_id": 15607848697,
+      "baseline_input_sha256": null
+    },
+    "ios/select-placeholder-phone-light.png": {
+      "sha256": "3510c6693c8664b8e199fdd6113585a71ef8f9fd8966aa3ba05564a9982df5ad",
+      "artifact_id": 15607848697,
+      "baseline_input_sha256": null
+    },
+    "ios/input-disabled-phone-dark.png": {
+      "sha256": "6aad5d83510b3abfc8db249fa9cfdac1b08d44ce1ccc52d8b8ee1ee0b687948f",
+      "artifact_id": 15615275239,
+      "baseline_input_sha256": "d270a49b3ec174d6006eec1b8035684f73f887c92b7ef8d2acd25909bc09f8e6"
+    },
+    "ios/input-disabled-phone-light.png": {
+      "sha256": "3d20f82155edb297b187dc94c91400da9e4bbea10f26ea2c49ed399d9fc2d171",
+      "artifact_id": 15615275239,
+      "baseline_input_sha256": "b738bf028a7446c37f6a80cae9b3ad563d96ee8bf8a65f861e0d7715166115ba"
+    },
+    "ios/input-empty-phone-dark.png": {
+      "sha256": "319e51d6ff6a2a3419733bf69c3464d56c73e21e20c20aa6cf38216d5e6e31e0",
+      "artifact_id": 15615275239,
+      "baseline_input_sha256": null
+    },
+    "ios/input-empty-phone-light.png": {
+      "sha256": "3c69d0196d134e77b3638aea1dd4c07a6abb38927d0d6d08c703b5be935bdf4f",
+      "artifact_id": 15615275239,
+      "baseline_input_sha256": null
+    },
+    "ios/input-error-phone-dark.png": {
+      "sha256": "98da07f03d35e831f09bd2b13e9a57d5e01f0924830911201534481dc18d629f",
+      "artifact_id": 15615275239,
+      "baseline_input_sha256": "3ca1c35c19c98f1d54342966563cb10ee70513b671f43c02bf314dbebe9c685a"
+    },
+    "ios/input-error-phone-light.png": {
+      "sha256": "f41c624a3db72657d73be34a5bd9a067d6a437b9a2a02b948f4ea49a723867ce",
+      "artifact_id": 15615275239,
+      "baseline_input_sha256": "aa9bd4fdc2266fe0db2e03cbfe88a95c714deb049bf67443be7ad5539e9ad82f"
+    },
+    "ios/input-value-phone-dark.png": {
+      "sha256": "c2d3c851fa0eac451297cfff82a0be0ad488b531c23537deb6658861777a6f36",
+      "artifact_id": 15615275239,
+      "baseline_input_sha256": "957a6a8b4c01c5c36475c087923ab5165f1a367c44cf19c5f4d2690628cc1bb9"
+    },
+    "ios/input-value-phone-light.png": {
+      "sha256": "521ce736928d37edc3999aea0d8b65969aea8c26966526c2f7f608e2a791f1a4",
+      "artifact_id": 15615275239,
+      "baseline_input_sha256": "24b70f434ac7826ee3d4ee05e15760856af9ee4741239e4f98a077b65d02bf4e"
+    },
+    "windows/input-focused-desktop-dark.png": {
+      "sha256": "b7ee37391ee75f4a252a62789efe8e70d1d70bae56eefbcfedd76d472f882bbf",
+      "artifact_id": 15611569965,
+      "baseline_input_sha256": null
+    },
+    "windows/input-focused-desktop-light.png": {
+      "sha256": "5748907e8008a19ee3bf4aa79676672e803398d9165c5645b83be72134657e99",
+      "artifact_id": 15611569965,
+      "baseline_input_sha256": null
+    }
+  },
+  "release": {
+    "source_pull_request": "https://github.com/csdog/nsh-foundation/pull/12",
+    "reviewed_source": "1df801c17ea481bab89b63ce14bd7b278858a2b5",
+    "merged_source": "4ec6f683d4854eb0d7ae424c96e150740f45dee6",
+    "tested_tree": "aa1df0fa54711e35e6f965101b2322bfc206b379",
+    "archive_parent": "b36cf702a384928736fe2357d57ec634dc8870cb"
+  }
+}
