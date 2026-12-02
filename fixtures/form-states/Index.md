@@ -48,3 +48,7 @@ Linux 空值焦点图显示真实插入光标。Windows 用 Home 收起原生选
 | iOS | Select 收起占位 | [原图](../../ios/select-placeholder-phone-light.png) | [原图](../../ios/select-placeholder-phone-dark.png) | [复拍](https://github.com/csdog/nsh-foundation/actions/runs/46879987334/artifacts/15607848697) |
 
 Android 深色及 iOS 深浅色 Input 的占位文字沿用组件主题色。既有移动基准中的修订仅涉及占位字形。 [完整原图与修订记录](./neutral-and-focus-review.json)
+
+## Web 表单交互
+
+独立 Web 夹具记录桌面键盘和手机触屏交互，包含双主题的 32 张首轮原图。 [Web 表单原图与验收记录](./web/Index.md)
