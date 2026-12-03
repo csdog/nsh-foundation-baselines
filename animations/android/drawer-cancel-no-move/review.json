@@ -1,0 +1,67 @@
+{
+  "platform": "android",
+  "case": "drawer-cancel-no-move",
+  "source": "53ffeee00dcd846c02253f363d61dfde5ba0e946",
+  "source_tree": "d7e1044937122e94fb0678ab4d5208864024f242",
+  "capture_baseline": "e3af922664e58e4b3c879d4d78145880f94764ad",
+  "fixture": "variant_drawer_swipe_handle",
+  "size": [
+    1080,
+    2400
+  ],
+  "theme": "light",
+  "gesture": {
+    "terminal_event": "CANCEL",
+    "move_events": 0,
+    "held_displacement_px": 0,
+    "outcome": "stayed-open"
+  },
+  "verification": {
+    "result": "verified",
+    "distinct_emulator_boots": true,
+    "original_pngs_byte_identical": true
+  },
+  "first": {
+    "archive": "https://github.com/csdog/nsh-foundation/actions/runs/47182550912/artifacts/15766411579",
+    "archive_sha256": "dee923de721eb445fcddf9ba5456c6d1853040fac4837da1333c3ff9c4643208",
+    "session": "run-c4fd1wr6",
+    "systemui_calibration": "stock",
+    "systemui_restarted": false,
+    "native_junit_passes": 3,
+    "original_mp4_frames": 5,
+    "original_held_frames_in_capture_interval": 0
+  },
+  "repeat": {
+    "archive": "https://github.com/csdog/nsh-foundation/actions/runs/47187437772/artifacts/15767138851",
+    "archive_sha256": "11afd6306934913d8b7853c304b927fa759da94f9092f2e955535e3ec450ead2",
+    "session": "run-7q2d1pf8",
+    "systemui_calibration": "stock",
+    "systemui_restarted": false,
+    "native_junit_passes": 3,
+    "original_mp4_frames": 5,
+    "original_held_frames_in_capture_interval": 0
+  },
+  "stages": {
+    "before": {
+      "file": "before.png",
+      "capture": "native-app-window",
+      "sha256": "71125bc0e80d0042927ac98bf72b2454e02c3f5024f24be0714516aa0731c618",
+      "first_archive_member": "drawer-cancel-probe/run-c4fd1wr6/drawer-cancel-no-move/before.png",
+      "repeat_archive_member": "drawer-cancel-probe/run-7q2d1pf8/drawer-cancel-no-move/before.png"
+    },
+    "held-display": {
+      "file": "held-display.png",
+      "capture": "full-device-display",
+      "sha256": "18990094338e75c9445a9cccb7e8b078e38405b8e7a8bb56221726558eb83ac3",
+      "first_archive_member": "drawer-cancel-probe/run-c4fd1wr6/drawer-cancel-no-move/held-display.png",
+      "repeat_archive_member": "drawer-cancel-probe/run-7q2d1pf8/drawer-cancel-no-move/held-display.png"
+    },
+    "settled": {
+      "file": "settled.png",
+      "capture": "native-app-window",
+      "sha256": "71125bc0e80d0042927ac98bf72b2454e02c3f5024f24be0714516aa0731c618",
+      "first_archive_member": "drawer-cancel-probe/run-c4fd1wr6/drawer-cancel-no-move/settled.png",
+      "repeat_archive_member": "drawer-cancel-probe/run-7q2d1pf8/drawer-cancel-no-move/settled.png"
+    }
+  }
+}

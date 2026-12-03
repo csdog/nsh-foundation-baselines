@@ -20,6 +20,9 @@
 | Windows | [carousel](./windows/carousel/Index.md) | 3 |
 | Windows | [sheet-close](./windows/sheet-close/Index.md) | 3 |
 | Android | [drawer](./android/drawer/Index.md) | 3 |
+| Android | [drawer-cancel](./android/drawer-cancel/Index.md) | 3 |
+| Android | [drawer-cancel-up](./android/drawer-cancel-up/Index.md) | 3 |
+| Android | [drawer-cancel-no-move](./android/drawer-cancel-no-move/Index.md) | 3 |
 | Android | [carousel](./android/carousel/Index.md) | 3 |
 | Android | [carousel-last-edge](./android/carousel-last-edge/Index.md) | 2 |
 | Android | [carousel-nested](./android/carousel-nested/Index.md) | 4 |
