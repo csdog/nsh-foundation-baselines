@@ -2,7 +2,7 @@
 
 保留各端独立夹具的完整原图。固定版 shadcn Base Nova 对照的画布为 384×480。
 
-[官方采集原档](https://github.com/csdog/nsh-foundation/actions/runs/47180079522/artifacts/15763205789) · [上游来源](./shadcn/provenance.json) · [依赖锁](./shadcn/package-lock.json)
+[官方采集原档](https://github.com/csdog/nsh-foundation/actions/runs/47180079522/artifacts/15763205789) · [原生采集与逐图校验](../native-layout/review.json) · [上游来源](./shadcn/provenance.json) · [依赖锁](./shadcn/package-lock.json)
 
 | 用例与主题 | Linux | Windows | Android | iOS | shadcn Base Nova |
 | --- | --- | --- | --- | --- | --- |
