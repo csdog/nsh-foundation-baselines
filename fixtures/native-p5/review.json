@@ -1,0 +1,2300 @@
+{
+  "source": "8437b6dcfead338f4ceebc0c45372e80fbab6311",
+  "publication_base": "d34d715546b6204cfe310dc509c94323988b28b7",
+  "capture_bases": [
+    "d34d715546b6204cfe310dc509c94323988b28b7",
+    "ebd30126cd422edcfbf4b9562add170f0818a1af"
+  ],
+  "native_runs": [
+    {
+      "checkout": "03055a346131174173c126cc09e00f2ceacd4836",
+      "id": 15697838950,
+      "run": 47060447149,
+      "platform": "linux",
+      "digest": "593bf71f4a963b13839fad9918fb0ad108eec9ed88f38b59a5428258ed3a90df",
+      "contrast_replaced": true,
+      "url": "https://github.com/csdog/nsh-foundation/actions/runs/47060447149/artifacts/15697838950",
+      "review_matches": 18,
+      "held_for_visual_retake": {
+        "accordion-standalone-expanded-desktop-light": {
+          "actual": {
+            "background": [
+              245,
+              245,
+              245
+            ],
+            "ink": [
+              0,
+              0,
+              0
+            ],
+            "contrast": 19.26197,
+            "ink_pixels": 230,
+            "answer_bounds_pixels": [
+              34,
+              166,
+              350,
+              244
+            ]
+          },
+          "repeat": {
+            "background": [
+              245,
+              245,
+              245
+            ],
+            "ink": [
+              0,
+              0,
+              0
+            ],
+            "contrast": 19.26197,
+            "ink_pixels": 230,
+            "answer_bounds_pixels": [
+              34,
+              166,
+              350,
+              244
+            ]
+          }
+        },
+        "accordion-standalone-expanded-desktop-dark": {
+          "actual": {
+            "background": [
+              38,
+              38,
+              38
+            ],
+            "ink": [
+              0,
+              0,
+              0
+            ],
+            "contrast": 1.38765,
+            "ink_pixels": 415,
+            "answer_bounds_pixels": [
+              34,
+              166,
+              350,
+              244
+            ]
+          },
+          "repeat": {
+            "background": [
+              38,
+              38,
+              38
+            ],
+            "ink": [
+              0,
+              0,
+              0
+            ],
+            "contrast": 1.38765,
+            "ink_pixels": 415,
+            "answer_bounds_pixels": [
+              34,
+              166,
+              350,
+              244
+            ]
+          }
+        },
+        "accordion-standalone-disabled-desktop-light": {
+          "actual": {
+            "background": [
+              245,
+              245,
+              245
+            ],
+            "ink": [
+              0,
+              0,
+              0
+            ],
+            "contrast": 19.26197,
+            "ink_pixels": 284,
+            "answer_bounds_pixels": [
+              34,
+              272,
+              350,
+              350
+            ]
+          },
+          "repeat": {
+            "background": [
+              245,
+              245,
+              245
+            ],
+            "ink": [
+              0,
+              0,
+              0
+            ],
+            "contrast": 19.26197,
+            "ink_pixels": 284,
+            "answer_bounds_pixels": [
+              34,
+              272,
+              350,
+              350
+            ]
+          }
+        },
+        "accordion-standalone-disabled-desktop-dark": {
+          "actual": {
+            "background": [
+              38,
+              38,
+              38
+            ],
+            "ink": [
+              0,
+              0,
+              0
+            ],
+            "contrast": 1.38765,
+            "ink_pixels": 384,
+            "answer_bounds_pixels": [
+              34,
+              272,
+              350,
+              350
+            ]
+          },
+          "repeat": {
+            "background": [
+              38,
+              38,
+              38
+            ],
+            "ink": [
+              0,
+              0,
+              0
+            ],
+            "contrast": 1.38765,
+            "ink_pixels": 384,
+            "answer_bounds_pixels": [
+              34,
+              272,
+              350,
+              350
+            ]
+          }
+        }
+      },
+      "failed": {},
+      "run_metadata": {
+        "platform": "linux",
+        "mode": "review",
+        "checkout": "03055a346131174173c126cc09e00f2ceacd4836",
+        "baseline": "ebd30126cd422edcfbf4b9562add170f0818a1af",
+        "shadcn": "3d48a3317291a3d33ae3102542b3120973aad043",
+        "renderer": "Linux 7.0.0-1020-azure · default device",
+        "build": ""
+      },
+      "issues": []
+    },
+    {
+      "checkout": "03055a346131174173c126cc09e00f2ceacd4836",
+      "id": 15698084444,
+      "run": 47060447620,
+      "platform": "windows",
+      "digest": "70336c5beb192b42cbaa93e0cbf1d69505fbb798aa441ec728b0eb882c32c01e",
+      "contrast_replaced": true,
+      "url": "https://github.com/csdog/nsh-foundation/actions/runs/47060447620/artifacts/15698084444",
+      "review_matches": 17,
+      "held_for_visual_retake": {
+        "accordion-standalone-expanded-desktop-light": {
+          "actual": {
+            "background": [
+              245,
+              245,
+              245
+            ],
+            "ink": [
+              0,
+              0,
+              0
+            ],
+            "contrast": 19.26197,
+            "ink_pixels": 131,
+            "answer_bounds_pixels": [
+              34,
+              166,
+              350,
+              244
+            ]
+          },
+          "repeat": {
+            "background": [
+              245,
+              245,
+              245
+            ],
+            "ink": [
+              0,
+              0,
+              0
+            ],
+            "contrast": 19.26197,
+            "ink_pixels": 131,
+            "answer_bounds_pixels": [
+              34,
+              166,
+              350,
+              244
+            ]
+          }
+        },
+        "accordion-standalone-expanded-desktop-dark": {
+          "actual": {
+            "background": [
+              38,
+              38,
+              38
+            ],
+            "ink": [
+              0,
+              0,
+              0
+            ],
+            "contrast": 1.38765,
+            "ink_pixels": 131,
+            "answer_bounds_pixels": [
+              34,
+              166,
+              350,
+              244
+            ]
+          },
+          "repeat": {
+            "background": [
+              38,
+              38,
+              38
+            ],
+            "ink": [
+              0,
+              0,
+              0
+            ],
+            "contrast": 1.38765,
+            "ink_pixels": 131,
+            "answer_bounds_pixels": [
+              34,
+              166,
+              350,
+              244
+            ]
+          }
+        },
+        "accordion-standalone-disabled-desktop-light": {
+          "actual": {
+            "background": [
+              245,
+              245,
+              245
+            ],
+            "ink": [
+              0,
+              0,
+              0
+            ],
+            "contrast": 19.26197,
+            "ink_pixels": 131,
+            "answer_bounds_pixels": [
+              34,
+              282,
+              350,
+              340
+            ]
+          },
+          "repeat": {
+            "background": [
+              245,
+              245,
+              245
+            ],
+            "ink": [
+              0,
+              0,
+              0
+            ],
+            "contrast": 19.26197,
+            "ink_pixels": 131,
+            "answer_bounds_pixels": [
+              34,
+              282,
+              350,
+              340
+            ]
+          }
+        },
+        "accordion-standalone-disabled-desktop-dark": {
+          "actual": {
+            "background": [
+              38,
+              38,
+              38
+            ],
+            "ink": [
+              0,
+              0,
+              0
+            ],
+            "contrast": 1.38765,
+            "ink_pixels": 131,
+            "answer_bounds_pixels": [
+              34,
+              282,
+              350,
+              340
+            ]
+          },
+          "repeat": {
+            "background": [
+              38,
+              38,
+              38
+            ],
+            "ink": [
+              0,
+              0,
+              0
+            ],
+            "contrast": 1.38765,
+            "ink_pixels": 131,
+            "answer_bounds_pixels": [
+              34,
+              282,
+              350,
+              340
+            ]
+          }
+        }
+      },
+      "failed": {
+        "tooltip-standalone-hover-open-desktop-light": {
+          "status": "failed",
+          "detail": "两次采集不一致 · 0.00% changed pixels",
+          "reason": ""
+        }
+      },
+      "run_metadata": {
+        "platform": "windows",
+        "mode": "review",
+        "checkout": "03055a346131174173c126cc09e00f2ceacd4836",
+        "baseline": "ebd30126cd422edcfbf4b9562add170f0818a1af",
+        "shadcn": "3d48a3317291a3d33ae3102542b3120973aad043",
+        "renderer": "Windows 2025Server · default device",
+        "build": ""
+      },
+      "issues": []
+    },
+    {
+      "checkout": "03055a346131174173c126cc09e00f2ceacd4836",
+      "id": 15698575788,
+      "run": 47060447278,
+      "platform": "android",
+      "digest": "bbb268561fa13310467eb8096a7e3413efaa49fef74e5b833b6d8ffbdf02fff2",
+      "contrast_replaced": true,
+      "url": "https://github.com/csdog/nsh-foundation/actions/runs/47060447278/artifacts/15698575788",
+      "review_matches": 6,
+      "held_for_visual_retake": {},
+      "failed": {
+        "accordion-standalone-expanded-phone-light": {
+          "status": "failed",
+          "detail": "截图读取或比对失败 · Missing passing native Accordion interaction receipt for actual",
+          "reason": ""
+        },
+        "accordion-standalone-expanded-phone-dark": {
+          "status": "failed",
+          "detail": "截图读取或比对失败 · Missing passing native Accordion interaction receipt for actual",
+          "reason": ""
+        },
+        "accordion-standalone-collapsed-phone-light": {
+          "status": "failed",
+          "detail": "截图读取或比对失败 · Missing passing native Accordion interaction receipt for actual",
+          "reason": ""
+        },
+        "accordion-standalone-collapsed-phone-dark": {
+          "status": "failed",
+          "detail": "截图读取或比对失败 · Missing passing native Accordion interaction receipt for actual",
+          "reason": ""
+        },
+        "accordion-standalone-disabled-phone-light": {
+          "status": "failed",
+          "detail": "截图读取或比对失败 · Missing passing native Accordion interaction receipt for actual",
+          "reason": ""
+        },
+        "accordion-standalone-disabled-phone-dark": {
+          "status": "failed",
+          "detail": "截图读取或比对失败 · Missing passing native Accordion interaction receipt for actual",
+          "reason": ""
+        },
+        "slider-touch-dragged-phone-light": {
+          "status": "failed",
+          "detail": "截图读取或比对失败 · Missing passing native Slider interaction receipt for actual",
+          "reason": ""
+        },
+        "slider-touch-dragged-phone-dark": {
+          "status": "failed",
+          "detail": "截图读取或比对失败 · Missing passing native Slider interaction receipt for actual",
+          "reason": ""
+        }
+      },
+      "run_metadata": {
+        "platform": "android",
+        "mode": "review",
+        "checkout": "03055a346131174173c126cc09e00f2ceacd4836",
+        "baseline": "ebd30126cd422edcfbf4b9562add170f0818a1af",
+        "shadcn": "3d48a3317291a3d33ae3102542b3120973aad043",
+        "renderer": "Linux 7.0.0-1018-aws · emulator-5554",
+        "build": ""
+      },
+      "issues": [
+        "采集异常 · actual · Command '['bash', 'scripts/docs-web.sh', 'test', '/home/runner/work/nsh-foundation/nsh-foundation/source/.nsh/ui-baseline-native.test.ts', '--target', 'android', '--device', 'emulator-5554', '--junit', '/home/runner/work/nsh-foundation/nsh-foundation/source/target/ui-baseline/android/native-interactions-actual.xml']' returned non-zero exit status 1.",
+        "采集异常 · repeat · Command '['bash', 'scripts/docs-web.sh', 'test', '/home/runner/work/nsh-foundation/nsh-foundation/source/.nsh/ui-baseline-native.test.ts', '--target', 'android', '--device', 'emulator-5554', '--junit', '/home/runner/work/nsh-foundation/nsh-foundation/source/target/ui-baseline/android/native-interactions-repeat.xml']' returned non-zero exit status 1."
+      ]
+    },
+    {
+      "checkout": "03055a346131174173c126cc09e00f2ceacd4836",
+      "id": 15699183664,
+      "run": 47060447617,
+      "platform": "ios",
+      "digest": "ce20305f78009bf7425855637535196a98ffa307caec0602689a7de8f54dfbcc",
+      "contrast_replaced": true,
+      "url": "https://github.com/csdog/nsh-foundation/actions/runs/47060447617/artifacts/15699183664",
+      "review_matches": 14,
+      "held_for_visual_retake": {
+        "accordion-standalone-expanded-phone-light": {
+          "actual": {
+            "background": [
+              245,
+              245,
+              245
+            ],
+            "ink": [
+              0,
+              0,
+              0
+            ],
+            "contrast": 19.26197,
+            "ink_pixels": 15843,
+            "answer_bounds_pixels": [
+              136,
+              1210,
+              1184,
+              1448
+            ]
+          },
+          "repeat": {
+            "background": [
+              245,
+              245,
+              245
+            ],
+            "ink": [
+              0,
+              0,
+              0
+            ],
+            "contrast": 19.26197,
+            "ink_pixels": 15843,
+            "answer_bounds_pixels": [
+              136,
+              1210,
+              1184,
+              1448
+            ]
+          }
+        },
+        "accordion-standalone-expanded-phone-dark": {
+          "actual": {
+            "background": [
+              38,
+              38,
+              38
+            ],
+            "ink": [
+              0,
+              0,
+              0
+            ],
+            "contrast": 1.38765,
+            "ink_pixels": 16264,
+            "answer_bounds_pixels": [
+              136,
+              1210,
+              1184,
+              1448
+            ]
+          },
+          "repeat": {
+            "background": [
+              38,
+              38,
+              38
+            ],
+            "ink": [
+              0,
+              0,
+              0
+            ],
+            "contrast": 1.38765,
+            "ink_pixels": 16264,
+            "answer_bounds_pixels": [
+              136,
+              1210,
+              1184,
+              1448
+            ]
+          }
+        },
+        "accordion-standalone-disabled-phone-light": {
+          "actual": {
+            "background": [
+              245,
+              245,
+              245
+            ],
+            "ink": [
+              0,
+              0,
+              0
+            ],
+            "contrast": 19.26197,
+            "ink_pixels": 13409,
+            "answer_bounds_pixels": [
+              136,
+              1558,
+              1184,
+              1736
+            ]
+          },
+          "repeat": {
+            "background": [
+              245,
+              245,
+              245
+            ],
+            "ink": [
+              0,
+              0,
+              0
+            ],
+            "contrast": 19.26197,
+            "ink_pixels": 13409,
+            "answer_bounds_pixels": [
+              136,
+              1558,
+              1184,
+              1736
+            ]
+          }
+        },
+        "accordion-standalone-disabled-phone-dark": {
+          "actual": {
+            "background": [
+              38,
+              38,
+              38
+            ],
+            "ink": [
+              0,
+              0,
+              0
+            ],
+            "contrast": 1.38765,
+            "ink_pixels": 13760,
+            "answer_bounds_pixels": [
+              136,
+              1558,
+              1184,
+              1736
+            ]
+          },
+          "repeat": {
+            "background": [
+              38,
+              38,
+              38
+            ],
+            "ink": [
+              0,
+              0,
+              0
+            ],
+            "contrast": 1.38765,
+            "ink_pixels": 13760,
+            "answer_bounds_pixels": [
+              136,
+              1558,
+              1184,
+              1736
+            ]
+          }
+        }
+      },
+      "failed": {},
+      "run_metadata": {
+        "platform": "ios",
+        "mode": "review",
+        "checkout": "03055a346131174173c126cc09e00f2ceacd4836",
+        "baseline": "ebd30126cd422edcfbf4b9562add170f0818a1af",
+        "shadcn": "3d48a3317291a3d33ae3102542b3120973aad043",
+        "renderer": "Darwin 24.6.0 · iPhone 16 Pro Max",
+        "build": ""
+      },
+      "issues": []
+    },
+    {
+      "checkout": "4604e584a693e13edd34683074766734509603d2",
+      "id": 15701389974,
+      "run": 47070876143,
+      "platform": "android",
+      "digest": "2f9acba0b98a9da2e18463251c0db9d62155dd5a685f99240d44b5f226f47237",
+      "contrast_replaced": true,
+      "url": "https://github.com/csdog/nsh-foundation/actions/runs/47070876143/artifacts/15701389974",
+      "review_matches": 6,
+      "held_for_visual_retake": {
+        "accordion-standalone-expanded-phone-light": {
+          "actual": {
+            "background": [
+              245,
+              245,
+              245
+            ],
+            "ink": [
+              0,
+              0,
+              0
+            ],
+            "contrast": 19.26197,
+            "ink_pixels": 12530,
+            "answer_bounds_pixels": [
+              89,
+              1004,
+              992,
+              1213
+            ]
+          },
+          "repeat": {
+            "background": [
+              245,
+              245,
+              245
+            ],
+            "ink": [
+              0,
+              0,
+              0
+            ],
+            "contrast": 19.26197,
+            "ink_pixels": 12530,
+            "answer_bounds_pixels": [
+              89,
+              1004,
+              992,
+              1213
+            ]
+          }
+        },
+        "accordion-standalone-expanded-phone-dark": {
+          "actual": {
+            "background": [
+              38,
+              38,
+              38
+            ],
+            "ink": [
+              0,
+              0,
+              0
+            ],
+            "contrast": 1.38765,
+            "ink_pixels": 12530,
+            "answer_bounds_pixels": [
+              89,
+              1004,
+              992,
+              1213
+            ]
+          },
+          "repeat": {
+            "background": [
+              38,
+              38,
+              38
+            ],
+            "ink": [
+              0,
+              0,
+              0
+            ],
+            "contrast": 1.38765,
+            "ink_pixels": 12530,
+            "answer_bounds_pixels": [
+              89,
+              1004,
+              992,
+              1213
+            ]
+          }
+        },
+        "accordion-standalone-disabled-phone-light": {
+          "actual": {
+            "background": [
+              245,
+              245,
+              245
+            ],
+            "ink": [
+              0,
+              0,
+              0
+            ],
+            "contrast": 19.26197,
+            "ink_pixels": 10664,
+            "answer_bounds_pixels": [
+              89,
+              1309,
+              992,
+              1465
+            ]
+          },
+          "repeat": {
+            "background": [
+              245,
+              245,
+              245
+            ],
+            "ink": [
+              0,
+              0,
+              0
+            ],
+            "contrast": 19.26197,
+            "ink_pixels": 10664,
+            "answer_bounds_pixels": [
+              89,
+              1309,
+              992,
+              1465
+            ]
+          }
+        },
+        "accordion-standalone-disabled-phone-dark": {
+          "actual": {
+            "background": [
+              38,
+              38,
+              38
+            ],
+            "ink": [
+              0,
+              0,
+              0
+            ],
+            "contrast": 1.38765,
+            "ink_pixels": 10664,
+            "answer_bounds_pixels": [
+              89,
+              1309,
+              992,
+              1465
+            ]
+          },
+          "repeat": {
+            "background": [
+              38,
+              38,
+              38
+            ],
+            "ink": [
+              0,
+              0,
+              0
+            ],
+            "contrast": 1.38765,
+            "ink_pixels": 10664,
+            "answer_bounds_pixels": [
+              89,
+              1309,
+              992,
+              1465
+            ]
+          }
+        }
+      },
+      "failed": {
+        "slider-touch-dragged-phone-light": {
+          "status": "failed",
+          "detail": "截图读取或比对失败 · Missing passing native Slider interaction receipt for repeat",
+          "reason": ""
+        },
+        "slider-touch-dragged-phone-dark": {
+          "status": "failed",
+          "detail": "截图读取或比对失败 · Missing passing native Slider interaction receipt for actual",
+          "reason": ""
+        }
+      },
+      "run_metadata": {
+        "platform": "android",
+        "mode": "review",
+        "checkout": "4604e584a693e13edd34683074766734509603d2",
+        "baseline": "ebd30126cd422edcfbf4b9562add170f0818a1af",
+        "shadcn": "3d48a3317291a3d33ae3102542b3120973aad043",
+        "renderer": "Linux 7.0.0-1018-aws · emulator-5554",
+        "build": ""
+      },
+      "issues": [
+        "采集异常 · actual · Command '['bash', 'scripts/docs-web.sh', 'test', '/home/runner/work/nsh-foundation/nsh-foundation/source/.nsh/ui-baseline-native.test.ts', '--target', 'android', '--device', 'emulator-5554', '--junit', '/home/runner/work/nsh-foundation/nsh-foundation/source/target/ui-baseline/android/native-interactions-actual.xml']' returned non-zero exit status 1.",
+        "采集异常 · repeat · Command '['bash', 'scripts/docs-web.sh', 'test', '/home/runner/work/nsh-foundation/nsh-foundation/source/.nsh/ui-baseline-native.test.ts', '--target', 'android', '--device', 'emulator-5554', '--junit', '/home/runner/work/nsh-foundation/nsh-foundation/source/target/ui-baseline/android/native-interactions-repeat.xml']' returned non-zero exit status 1."
+      ]
+    },
+    {
+      "id": 15705443168,
+      "run": 47077854885,
+      "platform": "linux",
+      "checkout": "a180f60a26e29980d4e3002d48565430ba16ff8e",
+      "baseline": "d34d715546b6204cfe310dc509c94323988b28b7",
+      "digest": "78f56e5dee6fea080fe77eb33efb415e6e3e0acc898aa839689f7593f833fe0b",
+      "require_contrast": true,
+      "url": "https://github.com/csdog/nsh-foundation/actions/runs/47077854885/artifacts/15705443168",
+      "review_matches": 4,
+      "held_for_visual_retake": {},
+      "failed": {},
+      "run_metadata": {
+        "platform": "linux",
+        "mode": "review",
+        "checkout": "a180f60a26e29980d4e3002d48565430ba16ff8e",
+        "baseline": "d34d715546b6204cfe310dc509c94323988b28b7",
+        "shadcn": "3d48a3317291a3d33ae3102542b3120973aad043",
+        "renderer": "Linux 7.0.0-1020-azure · default device",
+        "build": ""
+      },
+      "issues": []
+    },
+    {
+      "id": 15705373962,
+      "run": 47078138318,
+      "platform": "android",
+      "checkout": "a180f60a26e29980d4e3002d48565430ba16ff8e",
+      "baseline": "d34d715546b6204cfe310dc509c94323988b28b7",
+      "digest": "2ccf7380c9b00d1d991ef05b0902613a9342d3b67e6ee24d567c5d4e2b90e007",
+      "require_contrast": true,
+      "url": "https://github.com/csdog/nsh-foundation/actions/runs/47078138318/artifacts/15705373962",
+      "review_matches": 4,
+      "held_for_visual_retake": {},
+      "failed": {},
+      "run_metadata": {
+        "platform": "android",
+        "mode": "review",
+        "checkout": "a180f60a26e29980d4e3002d48565430ba16ff8e",
+        "baseline": "d34d715546b6204cfe310dc509c94323988b28b7",
+        "shadcn": "3d48a3317291a3d33ae3102542b3120973aad043",
+        "renderer": "Linux 7.0.0-1020-azure · emulator-5554",
+        "build": ""
+      },
+      "issues": []
+    },
+    {
+      "id": 15706668381,
+      "run": 47077854914,
+      "platform": "ios",
+      "checkout": "a180f60a26e29980d4e3002d48565430ba16ff8e",
+      "baseline": "d34d715546b6204cfe310dc509c94323988b28b7",
+      "digest": "86dcdaa1a394ce06647bd9aad31d4aafbaa84fb5964ccbef629709719e2f320a",
+      "require_contrast": true,
+      "url": "https://github.com/csdog/nsh-foundation/actions/runs/47077854914/artifacts/15706668381",
+      "review_matches": 4,
+      "held_for_visual_retake": {},
+      "failed": {},
+      "run_metadata": {
+        "platform": "ios",
+        "mode": "review",
+        "checkout": "a180f60a26e29980d4e3002d48565430ba16ff8e",
+        "baseline": "d34d715546b6204cfe310dc509c94323988b28b7",
+        "shadcn": "3d48a3317291a3d33ae3102542b3120973aad043",
+        "renderer": "Darwin 24.6.0 · default device",
+        "build": ""
+      },
+      "issues": []
+    },
+    {
+      "id": 15707701773,
+      "run": 47077854985,
+      "platform": "windows",
+      "checkout": "a180f60a26e29980d4e3002d48565430ba16ff8e",
+      "baseline": "d34d715546b6204cfe310dc509c94323988b28b7",
+      "digest": "eac03d62fab438c742a9b5924fdab39ca29090608d5c71130caa03adc2981e4e",
+      "require_contrast": true,
+      "url": "https://github.com/csdog/nsh-foundation/actions/runs/47077854985/artifacts/15707701773",
+      "review_matches": 4,
+      "held_for_visual_retake": {},
+      "failed": {},
+      "run_metadata": {
+        "platform": "windows",
+        "mode": "review",
+        "checkout": "a180f60a26e29980d4e3002d48565430ba16ff8e",
+        "baseline": "d34d715546b6204cfe310dc509c94323988b28b7",
+        "shadcn": "3d48a3317291a3d33ae3102542b3120973aad043",
+        "renderer": "Windows 2025Server · default device",
+        "build": ""
+      },
+      "issues": []
+    }
+  ],
+  "shadcn_run": {
+    "id": 15698157397,
+    "run": 47064173386,
+    "digest": "aca6d265ecf934872182e7c09e0d78d976b344d324eb5c6927ed7e6ab246cc07",
+    "checkout": "a35dbb95ab865e9fe57b231d9c304f088b5987ac",
+    "url": "https://github.com/csdog/nsh-foundation/actions/runs/47064173386/artifacts/15698157397"
+  },
+  "windows_independent_first": [
+    {
+      "checkout": "dffcad4aa6c0346b7cdd0c3fef285a958c5207de",
+      "id": 15703540098,
+      "run": 47068037556,
+      "digest": "7d3857b88bf1515fdbb7f22bcf482553a9f13cc39fd036391dbc78b05f6c6142",
+      "url": "https://github.com/csdog/nsh-foundation/actions/runs/47068037556/artifacts/15703540098"
+    },
+    {
+      "checkout": "dffcad4aa6c0346b7cdd0c3fef285a958c5207de",
+      "id": 15704722839,
+      "run": 47074259859,
+      "digest": "acba718bb8406353cd680eab4e7061f1d5c2d3a5e79d5b594513613757ebcb0d",
+      "url": "https://github.com/csdog/nsh-foundation/actions/runs/47074259859/artifacts/15704722839"
+    }
+  ],
+  "native": [
+    {
+      "state": "accordion-standalone-collapsed",
+      "theme": "dark",
+      "platform": "android",
+      "path": "android/accordion/accordion-standalone-collapsed-phone-dark.png",
+      "sha256": "72ce35c491140893191f940ed701d2710a52c3a2b344a02d67c836573a105591",
+      "artifact": 15701389974,
+      "proof": "byte-identical first, repeat and candidate with both native interaction receipts"
+    },
+    {
+      "state": "accordion-standalone-collapsed",
+      "theme": "dark",
+      "platform": "ios",
+      "path": "ios/accordion/accordion-standalone-collapsed-phone-dark.png",
+      "sha256": "6dac20532abfe0f494cdab171e62a73b3f7eea3a3c5ddd1a22a49ef8d994b475",
+      "artifact": 15699183664,
+      "proof": "byte-identical first, repeat and candidate with both native interaction receipts"
+    },
+    {
+      "state": "accordion-standalone-collapsed",
+      "theme": "dark",
+      "platform": "linux",
+      "path": "linux/accordion/accordion-standalone-collapsed-desktop-dark.png",
+      "sha256": "39725819d4af2b746371adde62757cbd2c6efeea02b65326218d8de31a792946",
+      "artifact": 15697838950,
+      "proof": "byte-identical first, repeat and candidate with both native interaction receipts"
+    },
+    {
+      "state": "accordion-standalone-collapsed",
+      "theme": "dark",
+      "platform": "windows",
+      "path": "windows/accordion/accordion-standalone-collapsed-desktop-dark.png",
+      "sha256": "8c1ab2226f943b7830fb2cd3743f2ed3fe6ce143098f205a170d8424c7710309",
+      "artifact": 15698084444,
+      "proof": "byte-identical first, repeat and candidate with both native interaction receipts"
+    },
+    {
+      "state": "accordion-standalone-collapsed",
+      "theme": "light",
+      "platform": "android",
+      "path": "android/accordion/accordion-standalone-collapsed-phone-light.png",
+      "sha256": "803fe9444527b630d8767174efdd79ce44b01ded321c4df0ccb3b328388cf8bc",
+      "artifact": 15701389974,
+      "proof": "byte-identical first, repeat and candidate with both native interaction receipts"
+    },
+    {
+      "state": "accordion-standalone-collapsed",
+      "theme": "light",
+      "platform": "ios",
+      "path": "ios/accordion/accordion-standalone-collapsed-phone-light.png",
+      "sha256": "cc473a2eefc3aa194522db774bf04434a4a43362c51d1e93312fa9d88c4a773e",
+      "artifact": 15699183664,
+      "proof": "byte-identical first, repeat and candidate with both native interaction receipts"
+    },
+    {
+      "state": "accordion-standalone-collapsed",
+      "theme": "light",
+      "platform": "linux",
+      "path": "linux/accordion/accordion-standalone-collapsed-desktop-light.png",
+      "sha256": "7a495f1bf5725702efbe59a1e2184a6ce1988a7c521714bcc94a023e03ace8cd",
+      "artifact": 15697838950,
+      "proof": "byte-identical first, repeat and candidate with both native interaction receipts"
+    },
+    {
+      "state": "accordion-standalone-collapsed",
+      "theme": "light",
+      "platform": "windows",
+      "path": "windows/accordion/accordion-standalone-collapsed-desktop-light.png",
+      "sha256": "5b833de7fb836fc1100f8f55a108a54fbe1f113fed69761ddefdd7590a219d42",
+      "artifact": 15698084444,
+      "proof": "byte-identical first, repeat and candidate with both native interaction receipts"
+    },
+    {
+      "state": "accordion-standalone-disabled",
+      "theme": "dark",
+      "platform": "android",
+      "path": "android/accordion/accordion-standalone-disabled-phone-dark.png",
+      "sha256": "545a125ea2c3a0f060491daa2b3cee097084cdd89973c609b936c5a60721f17f",
+      "artifact": 15705373962,
+      "proof": "byte-identical first, repeat and candidate with both native interaction receipts",
+      "answer_contrast": {
+        "actual": {
+          "background": [
+            38,
+            38,
+            38
+          ],
+          "ink": [
+            250,
+            250,
+            250
+          ],
+          "contrast": 14.49898,
+          "ink_pixels": 10664,
+          "answer_bounds_pixels": [
+            89,
+            1309,
+            992,
+            1465
+          ]
+        },
+        "repeat": {
+          "background": [
+            38,
+            38,
+            38
+          ],
+          "ink": [
+            250,
+            250,
+            250
+          ],
+          "contrast": 14.49898,
+          "ink_pixels": 10664,
+          "answer_bounds_pixels": [
+            89,
+            1309,
+            992,
+            1465
+          ]
+        }
+      }
+    },
+    {
+      "state": "accordion-standalone-disabled",
+      "theme": "dark",
+      "platform": "ios",
+      "path": "ios/accordion/accordion-standalone-disabled-phone-dark.png",
+      "sha256": "65f00ed326c442e514aee748712fcbf8de6f26bf31a90b44b0cea69b100efb6d",
+      "artifact": 15706668381,
+      "proof": "byte-identical first, repeat and candidate with both native interaction receipts",
+      "answer_contrast": {
+        "actual": {
+          "background": [
+            38,
+            38,
+            38
+          ],
+          "ink": [
+            250,
+            250,
+            250
+          ],
+          "contrast": 14.49898,
+          "ink_pixels": 13409,
+          "answer_bounds_pixels": [
+            136,
+            1558,
+            1184,
+            1736
+          ]
+        },
+        "repeat": {
+          "background": [
+            38,
+            38,
+            38
+          ],
+          "ink": [
+            250,
+            250,
+            250
+          ],
+          "contrast": 14.49898,
+          "ink_pixels": 13409,
+          "answer_bounds_pixels": [
+            136,
+            1558,
+            1184,
+            1736
+          ]
+        }
+      }
+    },
+    {
+      "state": "accordion-standalone-disabled",
+      "theme": "dark",
+      "platform": "linux",
+      "path": "linux/accordion/accordion-standalone-disabled-desktop-dark.png",
+      "sha256": "d56f8402c264053a14fa494e85383f70960d918dd39ec574363064eecdca9032",
+      "artifact": 15705443168,
+      "proof": "byte-identical first, repeat and candidate with both native interaction receipts",
+      "answer_contrast": {
+        "actual": {
+          "background": [
+            38,
+            38,
+            38
+          ],
+          "ink": [
+            250,
+            250,
+            250
+          ],
+          "contrast": 14.49898,
+          "ink_pixels": 284,
+          "answer_bounds_pixels": [
+            34,
+            272,
+            350,
+            350
+          ]
+        },
+        "repeat": {
+          "background": [
+            38,
+            38,
+            38
+          ],
+          "ink": [
+            250,
+            250,
+            250
+          ],
+          "contrast": 14.49898,
+          "ink_pixels": 284,
+          "answer_bounds_pixels": [
+            34,
+            272,
+            350,
+            350
+          ]
+        }
+      }
+    },
+    {
+      "state": "accordion-standalone-disabled",
+      "theme": "dark",
+      "platform": "windows",
+      "path": "windows/accordion/accordion-standalone-disabled-desktop-dark.png",
+      "sha256": "efb643c0c55848762e329d004f73e184fa0cb725706e43db03f7e40986c059ca",
+      "artifact": 15707701773,
+      "proof": "byte-identical first, repeat and candidate with both native interaction receipts",
+      "answer_contrast": {
+        "actual": {
+          "background": [
+            38,
+            38,
+            38
+          ],
+          "ink": [
+            250,
+            250,
+            250
+          ],
+          "contrast": 14.49898,
+          "ink_pixels": 131,
+          "answer_bounds_pixels": [
+            34,
+            282,
+            350,
+            340
+          ]
+        },
+        "repeat": {
+          "background": [
+            38,
+            38,
+            38
+          ],
+          "ink": [
+            250,
+            250,
+            250
+          ],
+          "contrast": 14.49898,
+          "ink_pixels": 131,
+          "answer_bounds_pixels": [
+            34,
+            282,
+            350,
+            340
+          ]
+        }
+      }
+    },
+    {
+      "state": "accordion-standalone-disabled",
+      "theme": "light",
+      "platform": "android",
+      "path": "android/accordion/accordion-standalone-disabled-phone-light.png",
+      "sha256": "b3c4d38fa4157666821ecd54978b23b4294edaea5229de4ca9efab29e1efc32c",
+      "artifact": 15705373962,
+      "proof": "byte-identical first, repeat and candidate with both native interaction receipts",
+      "answer_contrast": {
+        "actual": {
+          "background": [
+            245,
+            245,
+            245
+          ],
+          "ink": [
+            0,
+            0,
+            0
+          ],
+          "contrast": 19.26197,
+          "ink_pixels": 10664,
+          "answer_bounds_pixels": [
+            89,
+            1309,
+            992,
+            1465
+          ]
+        },
+        "repeat": {
+          "background": [
+            245,
+            245,
+            245
+          ],
+          "ink": [
+            0,
+            0,
+            0
+          ],
+          "contrast": 19.26197,
+          "ink_pixels": 10664,
+          "answer_bounds_pixels": [
+            89,
+            1309,
+            992,
+            1465
+          ]
+        }
+      }
+    },
+    {
+      "state": "accordion-standalone-disabled",
+      "theme": "light",
+      "platform": "ios",
+      "path": "ios/accordion/accordion-standalone-disabled-phone-light.png",
+      "sha256": "ec997ac2689b51e513d83ff55ef3b8a8614c390c33f6634bf6cd9d2b657bf6a5",
+      "artifact": 15706668381,
+      "proof": "byte-identical first, repeat and candidate with both native interaction receipts",
+      "answer_contrast": {
+        "actual": {
+          "background": [
+            245,
+            245,
+            245
+          ],
+          "ink": [
+            0,
+            0,
+            0
+          ],
+          "contrast": 19.26197,
+          "ink_pixels": 13409,
+          "answer_bounds_pixels": [
+            136,
+            1558,
+            1184,
+            1736
+          ]
+        },
+        "repeat": {
+          "background": [
+            245,
+            245,
+            245
+          ],
+          "ink": [
+            0,
+            0,
+            0
+          ],
+          "contrast": 19.26197,
+          "ink_pixels": 13409,
+          "answer_bounds_pixels": [
+            136,
+            1558,
+            1184,
+            1736
+          ]
+        }
+      }
+    },
+    {
+      "state": "accordion-standalone-disabled",
+      "theme": "light",
+      "platform": "linux",
+      "path": "linux/accordion/accordion-standalone-disabled-desktop-light.png",
+      "sha256": "cd3ed8e28f5a150e84cdc2507f598e85a1f49ead7629325df813af761384a6cf",
+      "artifact": 15705443168,
+      "proof": "byte-identical first, repeat and candidate with both native interaction receipts",
+      "answer_contrast": {
+        "actual": {
+          "background": [
+            245,
+            245,
+            245
+          ],
+          "ink": [
+            0,
+            0,
+            0
+          ],
+          "contrast": 19.26197,
+          "ink_pixels": 284,
+          "answer_bounds_pixels": [
+            34,
+            272,
+            350,
+            350
+          ]
+        },
+        "repeat": {
+          "background": [
+            245,
+            245,
+            245
+          ],
+          "ink": [
+            0,
+            0,
+            0
+          ],
+          "contrast": 19.26197,
+          "ink_pixels": 284,
+          "answer_bounds_pixels": [
+            34,
+            272,
+            350,
+            350
+          ]
+        }
+      }
+    },
+    {
+      "state": "accordion-standalone-disabled",
+      "theme": "light",
+      "platform": "windows",
+      "path": "windows/accordion/accordion-standalone-disabled-desktop-light.png",
+      "sha256": "e73030ce1a47bd96cff459845e2d39fb62a0d471bcd566e32de2190a45be8cb4",
+      "artifact": 15707701773,
+      "proof": "byte-identical first, repeat and candidate with both native interaction receipts",
+      "answer_contrast": {
+        "actual": {
+          "background": [
+            245,
+            245,
+            245
+          ],
+          "ink": [
+            0,
+            0,
+            0
+          ],
+          "contrast": 19.26197,
+          "ink_pixels": 131,
+          "answer_bounds_pixels": [
+            34,
+            282,
+            350,
+            340
+          ]
+        },
+        "repeat": {
+          "background": [
+            245,
+            245,
+            245
+          ],
+          "ink": [
+            0,
+            0,
+            0
+          ],
+          "contrast": 19.26197,
+          "ink_pixels": 131,
+          "answer_bounds_pixels": [
+            34,
+            282,
+            350,
+            340
+          ]
+        }
+      }
+    },
+    {
+      "state": "accordion-standalone-expanded",
+      "theme": "dark",
+      "platform": "android",
+      "path": "android/accordion/accordion-standalone-expanded-phone-dark.png",
+      "sha256": "2aeec284c199766508e60819cad74a3e7ba6a78f001c9ec51166e372db006d7a",
+      "artifact": 15705373962,
+      "proof": "byte-identical first, repeat and candidate with both native interaction receipts",
+      "answer_contrast": {
+        "actual": {
+          "background": [
+            38,
+            38,
+            38
+          ],
+          "ink": [
+            250,
+            250,
+            250
+          ],
+          "contrast": 14.49898,
+          "ink_pixels": 12530,
+          "answer_bounds_pixels": [
+            89,
+            1004,
+            992,
+            1213
+          ]
+        },
+        "repeat": {
+          "background": [
+            38,
+            38,
+            38
+          ],
+          "ink": [
+            250,
+            250,
+            250
+          ],
+          "contrast": 14.49898,
+          "ink_pixels": 12530,
+          "answer_bounds_pixels": [
+            89,
+            1004,
+            992,
+            1213
+          ]
+        }
+      }
+    },
+    {
+      "state": "accordion-standalone-expanded",
+      "theme": "dark",
+      "platform": "ios",
+      "path": "ios/accordion/accordion-standalone-expanded-phone-dark.png",
+      "sha256": "c7de6c65d6a831df46b27fd8167a92625b908dae84cba529b2e428d4c4434d09",
+      "artifact": 15706668381,
+      "proof": "byte-identical first, repeat and candidate with both native interaction receipts",
+      "answer_contrast": {
+        "actual": {
+          "background": [
+            38,
+            38,
+            38
+          ],
+          "ink": [
+            250,
+            250,
+            250
+          ],
+          "contrast": 14.49898,
+          "ink_pixels": 15843,
+          "answer_bounds_pixels": [
+            136,
+            1210,
+            1184,
+            1448
+          ]
+        },
+        "repeat": {
+          "background": [
+            38,
+            38,
+            38
+          ],
+          "ink": [
+            250,
+            250,
+            250
+          ],
+          "contrast": 14.49898,
+          "ink_pixels": 15843,
+          "answer_bounds_pixels": [
+            136,
+            1210,
+            1184,
+            1448
+          ]
+        }
+      }
+    },
+    {
+      "state": "accordion-standalone-expanded",
+      "theme": "dark",
+      "platform": "linux",
+      "path": "linux/accordion/accordion-standalone-expanded-desktop-dark.png",
+      "sha256": "341d7c09d7e4184eaf00122faf36eec38692e98574d0fe7c9351d602ead455db",
+      "artifact": 15705443168,
+      "proof": "byte-identical first, repeat and candidate with both native interaction receipts",
+      "answer_contrast": {
+        "actual": {
+          "background": [
+            38,
+            38,
+            38
+          ],
+          "ink": [
+            250,
+            250,
+            250
+          ],
+          "contrast": 14.49898,
+          "ink_pixels": 230,
+          "answer_bounds_pixels": [
+            34,
+            166,
+            350,
+            244
+          ]
+        },
+        "repeat": {
+          "background": [
+            38,
+            38,
+            38
+          ],
+          "ink": [
+            250,
+            250,
+            250
+          ],
+          "contrast": 14.49898,
+          "ink_pixels": 230,
+          "answer_bounds_pixels": [
+            34,
+            166,
+            350,
+            244
+          ]
+        }
+      }
+    },
+    {
+      "state": "accordion-standalone-expanded",
+      "theme": "dark",
+      "platform": "windows",
+      "path": "windows/accordion/accordion-standalone-expanded-desktop-dark.png",
+      "sha256": "01683639a49d765910851829d5178be4aed6631699d149c6f730e39e95a4c63a",
+      "artifact": 15707701773,
+      "proof": "byte-identical first, repeat and candidate with both native interaction receipts",
+      "answer_contrast": {
+        "actual": {
+          "background": [
+            38,
+            38,
+            38
+          ],
+          "ink": [
+            250,
+            250,
+            250
+          ],
+          "contrast": 14.49898,
+          "ink_pixels": 131,
+          "answer_bounds_pixels": [
+            34,
+            166,
+            350,
+            244
+          ]
+        },
+        "repeat": {
+          "background": [
+            38,
+            38,
+            38
+          ],
+          "ink": [
+            250,
+            250,
+            250
+          ],
+          "contrast": 14.49898,
+          "ink_pixels": 131,
+          "answer_bounds_pixels": [
+            34,
+            166,
+            350,
+            244
+          ]
+        }
+      }
+    },
+    {
+      "state": "accordion-standalone-expanded",
+      "theme": "light",
+      "platform": "android",
+      "path": "android/accordion/accordion-standalone-expanded-phone-light.png",
+      "sha256": "7047d32e9251a2f9046b2bed897c1a085f81577e26a4629fb74095242729e1af",
+      "artifact": 15705373962,
+      "proof": "byte-identical first, repeat and candidate with both native interaction receipts",
+      "answer_contrast": {
+        "actual": {
+          "background": [
+            245,
+            245,
+            245
+          ],
+          "ink": [
+            0,
+            0,
+            0
+          ],
+          "contrast": 19.26197,
+          "ink_pixels": 12530,
+          "answer_bounds_pixels": [
+            89,
+            1004,
+            992,
+            1213
+          ]
+        },
+        "repeat": {
+          "background": [
+            245,
+            245,
+            245
+          ],
+          "ink": [
+            0,
+            0,
+            0
+          ],
+          "contrast": 19.26197,
+          "ink_pixels": 12530,
+          "answer_bounds_pixels": [
+            89,
+            1004,
+            992,
+            1213
+          ]
+        }
+      }
+    },
+    {
+      "state": "accordion-standalone-expanded",
+      "theme": "light",
+      "platform": "ios",
+      "path": "ios/accordion/accordion-standalone-expanded-phone-light.png",
+      "sha256": "751b3add45e31eb37932b53468c0625aebb56e34770cf8888c13c075a3e97419",
+      "artifact": 15706668381,
+      "proof": "byte-identical first, repeat and candidate with both native interaction receipts",
+      "answer_contrast": {
+        "actual": {
+          "background": [
+            245,
+            245,
+            245
+          ],
+          "ink": [
+            0,
+            0,
+            0
+          ],
+          "contrast": 19.26197,
+          "ink_pixels": 15843,
+          "answer_bounds_pixels": [
+            136,
+            1210,
+            1184,
+            1448
+          ]
+        },
+        "repeat": {
+          "background": [
+            245,
+            245,
+            245
+          ],
+          "ink": [
+            0,
+            0,
+            0
+          ],
+          "contrast": 19.26197,
+          "ink_pixels": 15843,
+          "answer_bounds_pixels": [
+            136,
+            1210,
+            1184,
+            1448
+          ]
+        }
+      }
+    },
+    {
+      "state": "accordion-standalone-expanded",
+      "theme": "light",
+      "platform": "linux",
+      "path": "linux/accordion/accordion-standalone-expanded-desktop-light.png",
+      "sha256": "13f2776665d95360f6b5d4dcb4ca988317b9c25827b02486a288dd09730d923a",
+      "artifact": 15705443168,
+      "proof": "byte-identical first, repeat and candidate with both native interaction receipts",
+      "answer_contrast": {
+        "actual": {
+          "background": [
+            245,
+            245,
+            245
+          ],
+          "ink": [
+            0,
+            0,
+            0
+          ],
+          "contrast": 19.26197,
+          "ink_pixels": 230,
+          "answer_bounds_pixels": [
+            34,
+            166,
+            350,
+            244
+          ]
+        },
+        "repeat": {
+          "background": [
+            245,
+            245,
+            245
+          ],
+          "ink": [
+            0,
+            0,
+            0
+          ],
+          "contrast": 19.26197,
+          "ink_pixels": 230,
+          "answer_bounds_pixels": [
+            34,
+            166,
+            350,
+            244
+          ]
+        }
+      }
+    },
+    {
+      "state": "accordion-standalone-expanded",
+      "theme": "light",
+      "platform": "windows",
+      "path": "windows/accordion/accordion-standalone-expanded-desktop-light.png",
+      "sha256": "faa84c1031125c45359598fbe158f7336f61aedaf5073c4b10f40686cd2d852c",
+      "artifact": 15707701773,
+      "proof": "byte-identical first, repeat and candidate with both native interaction receipts",
+      "answer_contrast": {
+        "actual": {
+          "background": [
+            245,
+            245,
+            245
+          ],
+          "ink": [
+            0,
+            0,
+            0
+          ],
+          "contrast": 19.26197,
+          "ink_pixels": 131,
+          "answer_bounds_pixels": [
+            34,
+            166,
+            350,
+            244
+          ]
+        },
+        "repeat": {
+          "background": [
+            245,
+            245,
+            245
+          ],
+          "ink": [
+            0,
+            0,
+            0
+          ],
+          "contrast": 19.26197,
+          "ink_pixels": 131,
+          "answer_bounds_pixels": [
+            34,
+            166,
+            350,
+            244
+          ]
+        }
+      }
+    },
+    {
+      "state": "radio-group-compact",
+      "theme": "dark",
+      "platform": "android",
+      "path": "android/radio-group/radio-group-compact-phone-dark.png",
+      "sha256": "09b54c93a64842b065e09c2782f5a28d44a3cc8bb8eff54c7737e8bad60af4e4",
+      "artifact": 15698575788,
+      "proof": "byte-identical first, repeat and candidate with both native interaction receipts"
+    },
+    {
+      "state": "radio-group-compact",
+      "theme": "dark",
+      "platform": "ios",
+      "path": "ios/radio-group/radio-group-compact-phone-dark.png",
+      "sha256": "906ae9e2c7f118b14183b6106594f612aae662384c6125d15ef6abb177a67d36",
+      "artifact": 15699183664,
+      "proof": "byte-identical first, repeat and candidate with both native interaction receipts"
+    },
+    {
+      "state": "radio-group-compact",
+      "theme": "dark",
+      "platform": "linux",
+      "path": "linux/radio-group/radio-group-compact-desktop-dark.png",
+      "sha256": "9ba1424c905b8f4b9412445eb1cf193d09a4f29293d2b23d984267d77b46c264",
+      "artifact": 15697838950,
+      "proof": "byte-identical first, repeat and candidate with both native interaction receipts"
+    },
+    {
+      "state": "radio-group-compact",
+      "theme": "dark",
+      "platform": "windows",
+      "path": "windows/radio-group/radio-group-compact-desktop-dark.png",
+      "sha256": "a97f6d7066f8205a95471de214e18beae1c881da8674a5964b3c6ba5772c05fc",
+      "artifact": 15698084444,
+      "proof": "byte-identical first, repeat and candidate with both native interaction receipts"
+    },
+    {
+      "state": "radio-group-compact",
+      "theme": "light",
+      "platform": "android",
+      "path": "android/radio-group/radio-group-compact-phone-light.png",
+      "sha256": "6e3dbd5366c62bda111ce440e424d82d27c1cb2a3e93c07d708a7a651cc74c8e",
+      "artifact": 15698575788,
+      "proof": "byte-identical first, repeat and candidate with both native interaction receipts"
+    },
+    {
+      "state": "radio-group-compact",
+      "theme": "light",
+      "platform": "ios",
+      "path": "ios/radio-group/radio-group-compact-phone-light.png",
+      "sha256": "4074c87180607fd937fea7a1600e4dbb73da63560d2f634032d8e12a6e777b08",
+      "artifact": 15699183664,
+      "proof": "byte-identical first, repeat and candidate with both native interaction receipts"
+    },
+    {
+      "state": "radio-group-compact",
+      "theme": "light",
+      "platform": "linux",
+      "path": "linux/radio-group/radio-group-compact-desktop-light.png",
+      "sha256": "5209f1b6a9c2ed40613f478aaaeafc3acab4f0f6b15c6f26bd2ef942d649b05e",
+      "artifact": 15697838950,
+      "proof": "byte-identical first, repeat and candidate with both native interaction receipts"
+    },
+    {
+      "state": "radio-group-compact",
+      "theme": "light",
+      "platform": "windows",
+      "path": "windows/radio-group/radio-group-compact-desktop-light.png",
+      "sha256": "59d3563c51ba426cb6cd6cc830c050e9b651d717a5fa6f176bd56babd1398c09",
+      "artifact": 15698084444,
+      "proof": "byte-identical first, repeat and candidate with both native interaction receipts"
+    },
+    {
+      "state": "radio-group-disabled",
+      "theme": "dark",
+      "platform": "android",
+      "path": "android/radio-group/radio-group-disabled-phone-dark.png",
+      "sha256": "97e19fa41d661a29eaaf67329d587c4c7fb84a99515f52a85a34ec545b233669",
+      "artifact": 15698575788,
+      "proof": "byte-identical first, repeat and candidate with both native interaction receipts"
+    },
+    {
+      "state": "radio-group-disabled",
+      "theme": "dark",
+      "platform": "ios",
+      "path": "ios/radio-group/radio-group-disabled-phone-dark.png",
+      "sha256": "60d344ba0b4966d1978fc079979b3b68dc7e9302eca6605aeae1fa78f79caabb",
+      "artifact": 15699183664,
+      "proof": "byte-identical first, repeat and candidate with both native interaction receipts"
+    },
+    {
+      "state": "radio-group-disabled",
+      "theme": "dark",
+      "platform": "linux",
+      "path": "linux/radio-group/radio-group-disabled-desktop-dark.png",
+      "sha256": "8d46d2bf362996eb506dd0b059a25f3ac888d388493672d5ea61761698604023",
+      "artifact": 15697838950,
+      "proof": "byte-identical first, repeat and candidate with both native interaction receipts"
+    },
+    {
+      "state": "radio-group-disabled",
+      "theme": "dark",
+      "platform": "windows",
+      "path": "windows/radio-group/radio-group-disabled-desktop-dark.png",
+      "sha256": "9cb2699ed86a6bd1a792014c2e69c1fae022a0068379a1adb6f20d4a100ecece",
+      "artifact": 15698084444,
+      "proof": "byte-identical first, repeat and candidate with both native interaction receipts"
+    },
+    {
+      "state": "radio-group-disabled",
+      "theme": "light",
+      "platform": "android",
+      "path": "android/radio-group/radio-group-disabled-phone-light.png",
+      "sha256": "7468884bea70d5e870cc47005826f630e1df0dd1599425ffa9aecd23217a7f44",
+      "artifact": 15698575788,
+      "proof": "byte-identical first, repeat and candidate with both native interaction receipts"
+    },
+    {
+      "state": "radio-group-disabled",
+      "theme": "light",
+      "platform": "ios",
+      "path": "ios/radio-group/radio-group-disabled-phone-light.png",
+      "sha256": "5bd1f3588780236a26fca6bce8a1313c5db234a2c6dc521c0358d1d9b2685656",
+      "artifact": 15699183664,
+      "proof": "byte-identical first, repeat and candidate with both native interaction receipts"
+    },
+    {
+      "state": "radio-group-disabled",
+      "theme": "light",
+      "platform": "linux",
+      "path": "linux/radio-group/radio-group-disabled-desktop-light.png",
+      "sha256": "371231378bf4a33a8135c66d1f2bdcd7772a1e1812495aeb7808cca532fa7ff8",
+      "artifact": 15697838950,
+      "proof": "byte-identical first, repeat and candidate with both native interaction receipts"
+    },
+    {
+      "state": "radio-group-disabled",
+      "theme": "light",
+      "platform": "windows",
+      "path": "windows/radio-group/radio-group-disabled-desktop-light.png",
+      "sha256": "ef974792dd55167045b781e3fa10f1210bd863c6e0490b4d28ea85985dde3fa0",
+      "artifact": 15698084444,
+      "proof": "byte-identical first, repeat and candidate with both native interaction receipts"
+    },
+    {
+      "state": "slider-disabled",
+      "theme": "dark",
+      "platform": "android",
+      "path": "android/slider/slider-disabled-phone-dark.png",
+      "sha256": "31fd3894a6988b7d5e0f6ff8e8068e44fd9d80edffd9ddcdb878eaac23a4609c",
+      "artifact": 15698575788,
+      "proof": "byte-identical first, repeat and candidate with both native interaction receipts"
+    },
+    {
+      "state": "slider-disabled",
+      "theme": "dark",
+      "platform": "ios",
+      "path": "ios/slider/slider-disabled-phone-dark.png",
+      "sha256": "6d10b48314f1db896da6ae6c6e83bb225c05a15651bbd3ef98f6d4cffeb79cb1",
+      "artifact": 15699183664,
+      "proof": "byte-identical first, repeat and candidate with both native interaction receipts"
+    },
+    {
+      "state": "slider-disabled",
+      "theme": "dark",
+      "platform": "linux",
+      "path": "linux/slider/slider-disabled-desktop-dark.png",
+      "sha256": "ef99b6e2bfd0f8f42d08f05ef27e51ec1dce5c82ec0045c26a866220c876045a",
+      "artifact": 15697838950,
+      "proof": "byte-identical first, repeat and candidate with both native interaction receipts"
+    },
+    {
+      "state": "slider-disabled",
+      "theme": "dark",
+      "platform": "windows",
+      "path": "windows/slider/slider-disabled-desktop-dark.png",
+      "sha256": "6ddd1b376a521a864bc56b359b6259e8d4e163cdb31b47ca91e2b6b7eb599036",
+      "artifact": 15698084444,
+      "proof": "byte-identical first, repeat and candidate with both native interaction receipts"
+    },
+    {
+      "state": "slider-disabled",
+      "theme": "light",
+      "platform": "android",
+      "path": "android/slider/slider-disabled-phone-light.png",
+      "sha256": "1fecb14c3158ae87c0928686e65b30a5be6c78197c62450b53ebb0c70a2a5c84",
+      "artifact": 15698575788,
+      "proof": "byte-identical first, repeat and candidate with both native interaction receipts"
+    },
+    {
+      "state": "slider-disabled",
+      "theme": "light",
+      "platform": "ios",
+      "path": "ios/slider/slider-disabled-phone-light.png",
+      "sha256": "5e87bba5c80661fc42fae9ee1ec02f98edbe3c20ab66113913cb86f25b8d7434",
+      "artifact": 15699183664,
+      "proof": "byte-identical first, repeat and candidate with both native interaction receipts"
+    },
+    {
+      "state": "slider-disabled",
+      "theme": "light",
+      "platform": "linux",
+      "path": "linux/slider/slider-disabled-desktop-light.png",
+      "sha256": "a733289eb5b9f86d48b72bbd96178889be2dea9a83291a925c8ebb1c820552b5",
+      "artifact": 15697838950,
+      "proof": "byte-identical first, repeat and candidate with both native interaction receipts"
+    },
+    {
+      "state": "slider-disabled",
+      "theme": "light",
+      "platform": "windows",
+      "path": "windows/slider/slider-disabled-desktop-light.png",
+      "sha256": "f0225bb685a576dcb8f3d1cee46123442e794d38b4f78cad0b6e4cb523dfbcbb",
+      "artifact": 15698084444,
+      "proof": "byte-identical first, repeat and candidate with both native interaction receipts"
+    },
+    {
+      "state": "slider-keyboard-value-changed",
+      "theme": "dark",
+      "platform": "linux",
+      "path": "linux/slider/slider-keyboard-value-changed-desktop-dark.png",
+      "sha256": "44d596f9497a48a41423f57823c59cf197069cb673dc4bc08652af41f74c2ae9",
+      "artifact": 15697838950,
+      "proof": "byte-identical first, repeat and candidate with both native interaction receipts"
+    },
+    {
+      "state": "slider-keyboard-value-changed",
+      "theme": "dark",
+      "platform": "windows",
+      "path": "windows/slider/slider-keyboard-value-changed-desktop-dark.png",
+      "sha256": "68e464dcc1a86d6bc4026bbe5f6a37654c22ddcafaed4f6511e465f1d4433db5",
+      "artifact": 15698084444,
+      "proof": "byte-identical first, repeat and candidate with both native interaction receipts"
+    },
+    {
+      "state": "slider-keyboard-value-changed",
+      "theme": "light",
+      "platform": "linux",
+      "path": "linux/slider/slider-keyboard-value-changed-desktop-light.png",
+      "sha256": "ffb300fa40bd349d01b9b5e4157fb7ce6cd89f259d8c1b4e17708a8d74d4eef4",
+      "artifact": 15697838950,
+      "proof": "byte-identical first, repeat and candidate with both native interaction receipts"
+    },
+    {
+      "state": "slider-keyboard-value-changed",
+      "theme": "light",
+      "platform": "windows",
+      "path": "windows/slider/slider-keyboard-value-changed-desktop-light.png",
+      "sha256": "3f22bac6c4ba25697c6518a3ab2ce2591222d960e2cea6832f5850888e16aff5",
+      "artifact": 15698084444,
+      "proof": "byte-identical first, repeat and candidate with both native interaction receipts"
+    },
+    {
+      "state": "slider-touch-dragged",
+      "theme": "dark",
+      "platform": "ios",
+      "path": "ios/slider/slider-touch-dragged-phone-dark.png",
+      "sha256": "5d05954d64f84b419d08499141c7a476ea9c281a53e2a9048f5350a8ab7dee5e",
+      "artifact": 15699183664,
+      "proof": "byte-identical first, repeat and candidate with both native interaction receipts"
+    },
+    {
+      "state": "slider-touch-dragged",
+      "theme": "light",
+      "platform": "ios",
+      "path": "ios/slider/slider-touch-dragged-phone-light.png",
+      "sha256": "cd24aca95a186c7e1bed6a0c9baebc11e3028509459047c93998391c26ae7d9a",
+      "artifact": 15699183664,
+      "proof": "byte-identical first, repeat and candidate with both native interaction receipts"
+    },
+    {
+      "state": "tooltip-standalone-hover-open",
+      "theme": "dark",
+      "platform": "linux",
+      "path": "linux/tooltip/tooltip-standalone-hover-open-desktop-dark.png",
+      "sha256": "0a8ab611bf001fca3698cccdb6c2f8eeb40b0d5ab742abbc940bffaa988d11df",
+      "artifact": 15697838950,
+      "proof": "byte-identical first, repeat and candidate with both native interaction receipts"
+    },
+    {
+      "state": "tooltip-standalone-hover-open",
+      "theme": "dark",
+      "platform": "windows",
+      "path": "windows/tooltip/tooltip-standalone-hover-open-desktop-dark.png",
+      "sha256": "e4e3b0ebf5e704f531a9c6afd6e7f472ee9281fb60e0c5b6641b65f9b6f5859e",
+      "artifact": 15698084444,
+      "proof": "byte-identical first, repeat and candidate with both native interaction receipts"
+    },
+    {
+      "state": "tooltip-standalone-hover-open",
+      "theme": "light",
+      "platform": "linux",
+      "path": "linux/tooltip/tooltip-standalone-hover-open-desktop-light.png",
+      "sha256": "d096c2f17dbb29eac37988ab1e0d98bce80f605d1c2e69b89d2b2f7557628246",
+      "artifact": 15697838950,
+      "proof": "byte-identical first, repeat and candidate with both native interaction receipts"
+    },
+    {
+      "state": "tooltip-standalone-hover-open",
+      "theme": "light",
+      "platform": "windows",
+      "path": "windows/tooltip/tooltip-standalone-hover-open-desktop-light.png",
+      "sha256": "f5f3d38c59598962b694f4bbebf9ed9fa01ceb33abca210ba44c8a522069fb76",
+      "artifacts": [
+        15703540098,
+        15704722839
+      ],
+      "same_job_repeat_sha256": [
+        "c943b1a01f77f61007f1c6e321debad7ae80a025e5d52ee00d75dd6e26cb897e",
+        "c943b1a01f77f61007f1c6e321debad7ae80a025e5d52ee00d75dd6e26cb897e"
+      ],
+      "proof": "byte-identical first captures from independent jobs at identical source and baseline SHAs"
+    },
+    {
+      "state": "tooltip-standalone-keyboard-open",
+      "theme": "dark",
+      "platform": "linux",
+      "path": "linux/tooltip/tooltip-standalone-keyboard-open-desktop-dark.png",
+      "sha256": "b31ecd28cb2ab395140c1eb4c06b9312174aab7f1a452c54b353281fc9b93c85",
+      "artifact": 15697838950,
+      "proof": "byte-identical first, repeat and candidate with both native interaction receipts"
+    },
+    {
+      "state": "tooltip-standalone-keyboard-open",
+      "theme": "dark",
+      "platform": "windows",
+      "path": "windows/tooltip/tooltip-standalone-keyboard-open-desktop-dark.png",
+      "sha256": "4bfe1703235e0c9e15ee6dcc5212d641259e0319f2bb77015f3f026a9712f85c",
+      "artifact": 15698084444,
+      "proof": "byte-identical first, repeat and candidate with both native interaction receipts"
+    },
+    {
+      "state": "tooltip-standalone-keyboard-open",
+      "theme": "light",
+      "platform": "linux",
+      "path": "linux/tooltip/tooltip-standalone-keyboard-open-desktop-light.png",
+      "sha256": "fbc3de480ebe4cfebbd5f3147e1a60aeea78ce0f920420b3a9a26865c240c46e",
+      "artifact": 15697838950,
+      "proof": "byte-identical first, repeat and candidate with both native interaction receipts"
+    },
+    {
+      "state": "tooltip-standalone-keyboard-open",
+      "theme": "light",
+      "platform": "windows",
+      "path": "windows/tooltip/tooltip-standalone-keyboard-open-desktop-light.png",
+      "sha256": "dc0c047886e8652c463c9ce24888a03794cb8c80077a3d827c251cb935d66b16",
+      "artifact": 15698084444,
+      "proof": "byte-identical first, repeat and candidate with both native interaction receipts"
+    }
+  ],
+  "upstream": [
+    {
+      "state": "accordion-standalone-disabled",
+      "theme": "dark",
+      "path": "fixtures/native-p5/shadcn/accordion-standalone-disabled-dark.png",
+      "sha256": "7c8b4f15d7dcf6aeaca4004d3045e6a239ba5ef07fa2f611221de88d21358534"
+    },
+    {
+      "state": "accordion-standalone-disabled",
+      "theme": "light",
+      "path": "fixtures/native-p5/shadcn/accordion-standalone-disabled-light.png",
+      "sha256": "b95b7ffb720bee293ef54e06fcca25b1d525806c8b7682aba0c7e7667cc3275d"
+    },
+    {
+      "state": "radio-group-compact",
+      "theme": "dark",
+      "path": "fixtures/native-p5/shadcn/radio-group-compact-dark.png",
+      "sha256": "5d83547879f6b13e53ca607bce09ba8a8a84a10d0dd189dc1bf8f645f144ebe4"
+    },
+    {
+      "state": "radio-group-compact",
+      "theme": "light",
+      "path": "fixtures/native-p5/shadcn/radio-group-compact-light.png",
+      "sha256": "78fa9a8802d00f6b1689a4eef8c9b8512894e6ef162021be2eafeaaaa5c3cecd"
+    },
+    {
+      "state": "radio-group-disabled",
+      "theme": "dark",
+      "path": "fixtures/native-p5/shadcn/radio-group-disabled-dark.png",
+      "sha256": "8f3b1cccf41d4b32798ee9014857ec98621eb7ca6f5e64a0f8d8cccaea042a74"
+    },
+    {
+      "state": "radio-group-disabled",
+      "theme": "light",
+      "path": "fixtures/native-p5/shadcn/radio-group-disabled-light.png",
+      "sha256": "ba308fc3b6edd7188dafadef8fbdf7a514c0ada4872b56fb3e4a160408e20e82"
+    },
+    {
+      "state": "slider-disabled",
+      "theme": "dark",
+      "path": "fixtures/native-p5/shadcn/slider-disabled-dark.png",
+      "sha256": "bdc985a46ede66ed6c803ceb8646ccf0dc166f77c715adbeb61f2d47c7c40bd1"
+    },
+    {
+      "state": "slider-disabled",
+      "theme": "light",
+      "path": "fixtures/native-p5/shadcn/slider-disabled-light.png",
+      "sha256": "df6be4b2b722f54adcbc6bdbab8bddd3837fb7cca6cb2a45f5bb2f043a898b0b"
+    },
+    {
+      "state": "slider-keyboard-value-changed",
+      "theme": "dark",
+      "path": "fixtures/native-p5/shadcn/slider-keyboard-value-changed-dark.png",
+      "sha256": "f6855bf9ead496ee93d4761b805a8aad0dc8b170ce8e867fd635090f33d86592"
+    },
+    {
+      "state": "slider-keyboard-value-changed",
+      "theme": "light",
+      "path": "fixtures/native-p5/shadcn/slider-keyboard-value-changed-light.png",
+      "sha256": "498b7a97cae4e25557b6cf3500eed44029cdcd0e32530b2b7e14b670330bf786"
+    },
+    {
+      "state": "tooltip-standalone-hover-open",
+      "theme": "dark",
+      "path": "fixtures/native-p5/shadcn/tooltip-standalone-hover-open-dark.png",
+      "sha256": "2a17cc9f83757532b31a62cb41a2850d8934566d64222dae64443ae747c0c2e6"
+    },
+    {
+      "state": "tooltip-standalone-hover-open",
+      "theme": "light",
+      "path": "fixtures/native-p5/shadcn/tooltip-standalone-hover-open-light.png",
+      "sha256": "8069498c2ee834c8d63d948854375853fe6fc6a27837e16d2bb2877762b10aee"
+    },
+    {
+      "state": "tooltip-standalone-keyboard-open",
+      "theme": "dark",
+      "path": "fixtures/native-p5/shadcn/tooltip-standalone-keyboard-open-dark.png",
+      "sha256": "d418ba9eab5bfbe352875013252899d497a32895b8cd25c6340ce5b50a4fee68"
+    },
+    {
+      "state": "tooltip-standalone-keyboard-open",
+      "theme": "light",
+      "path": "fixtures/native-p5/shadcn/tooltip-standalone-keyboard-open-light.png",
+      "sha256": "ad391fbd8c1b66d07a2f763c1f2c481fdcddb8b611960be5b4a54588ce8217a6"
+    }
+  ]
+}
