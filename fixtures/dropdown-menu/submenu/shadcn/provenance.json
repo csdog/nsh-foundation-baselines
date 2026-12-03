@@ -1,0 +1,98 @@
+{
+  "fixture": "dropdown-menu-submenu-child-open",
+  "fixtureSha256": "da4b0c32c5faf780e588f23ea7783d06bc2b301b828f17a347b0ab4cec90016e",
+  "sourceRevision": "0e5b2e621a9ee4cf6a604bbe6c5c0d5b70561eb4",
+  "example": "https://github.com/shadcn-ui/ui/blob/0e5b2e621a9ee4cf6a604bbe6c5c0d5b70561eb4/apps/v4/examples/base/dropdown-menu-submenu.tsx",
+  "sourceSha256": {
+    "apps/v4/examples/base/dropdown-menu-submenu.tsx": "0b9d631d545863f8342232a4b87f85a9fd076bc1351f33529eb4e958b6515ddc",
+    "apps/v4/registry/bases/base/ui/button.tsx": "74f982d7ad7a764e3c95a519fc063a671e66ad758ea31dc89d747838e20c2487",
+    "apps/v4/registry/bases/base/ui/dropdown-menu.tsx": "18c1829679694a9b9850afcabf1158a80ec3624fb5e03d0d4b13339b729e0503",
+    "apps/v4/app/(app)/(create)/components/icon-placeholder.tsx": "85ce07b817cdb006db9c9f580ade10fafa6e9e87c5a61c57a289c412ccae66b2",
+    "apps/v4/registry/config.ts": "4b93e49cdb39c146a548396511da2c493fcd322acb63140b2f3fe34e27fd0c43",
+    "apps/v4/app/globals.css": "c5e271374236f23bcfd559ce64aaf6b8641ee7276156c0f803dd9cb24277af12",
+    "apps/v4/app/legacy-themes.css": "b53f086328b730f0330d1d0eee6301564811511fa38cdbd3832db55ee3e32f85",
+    "apps/v4/registry/styles/style-nova.css": "fd9803ec398290c306b377a46a769cad0c7ff024bf6a626993c113cacc20f16e",
+    "packages/shadcn/src/tailwind.css": "4c371f7a1ff5d219ae2f7ff28bd256b4346fd546fe46fbae22092e57db2f0fae"
+  },
+  "capture": "Pinned upstream Base Nova example in a standalone React wrapper",
+  "iconLibrary": "lucide",
+  "iconRendering": "Pinned upstream selector with the Base Nova preset and Lucide SVG imports",
+  "dependencies": {
+    "react": "19.2.3",
+    "react-dom": "19.2.3",
+    "@base-ui/react": "1.6.0",
+    "class-variance-authority": "0.7.1",
+    "cn": "0.2.4",
+    "lucide-react": "0.474.0",
+    "tailwindcss": "4.3.0",
+    "@tailwindcss/cli": "4.3.0",
+    "tw-animate-css": "1.4.0",
+    "geist": "1.9.2",
+    "esbuild": "0.25.12",
+    "playwright-core": "1.62.0"
+  },
+  "packageLockSha256": "72226e8d51b97e69f9ace05eefbf31dc24fec94104b02274ab911b4c985bd000",
+  "fontSha256": "3626eba547294501c8a4d662c7d9ea3b49734409a4c5a1ccf12fa86429b1687e",
+  "runnerSha256": "cbc727e470441a8bccabbc7230b50e01a36912290dfdb9bf35e640e918b49e72",
+  "browser": "151.0.7922.34",
+  "node": "v24.22.3",
+  "platform": "linux",
+  "architecture": "x64",
+  "viewport": {
+    "width": 384,
+    "height": 480
+  },
+  "deviceScaleFactor": 1,
+  "locale": "en-US",
+  "reducedMotion": "reduce",
+  "measurements": {
+    "light": {
+      "trigger": {
+        "x": 48,
+        "y": 224,
+        "width": 58,
+        "height": 32
+      },
+      "parentPanel": {
+        "x": 48,
+        "y": 260,
+        "width": 128,
+        "height": 92
+      },
+      "childPanel": {
+        "x": 172,
+        "y": 289,
+        "width": 125,
+        "height": 129
+      },
+      "capturedFocus": "Email",
+      "restoredFocus": "Invite users"
+    },
+    "dark": {
+      "trigger": {
+        "x": 48,
+        "y": 224,
+        "width": 58,
+        "height": 32
+      },
+      "parentPanel": {
+        "x": 48,
+        "y": 260,
+        "width": 128,
+        "height": 92
+      },
+      "childPanel": {
+        "x": 172,
+        "y": 289,
+        "width": 125,
+        "height": 129
+      },
+      "capturedFocus": "Email",
+      "restoredFocus": "Invite users"
+    }
+  },
+  "images": {
+    "dropdown-menu-submenu-child-open-light.png": "93c232b682d23ddb2c68ea0df30217d2585ecb7d8962cf18a3e7840cb7d10055",
+    "dropdown-menu-submenu-child-open-dark.png": "161d5296b444e5800add13a6eade90f1cb830094c6a7d02bccfed107b9f3d0cd"
+  }
+}

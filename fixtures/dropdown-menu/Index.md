@@ -31,3 +31,21 @@ Web 和 shadcn 参考使用相同的 Chromium 151.0.7922.34、画布、菜单状
 [完整帧清单与复核记录](./motion/web/review.json) · [采集运行](https://github.com/csdog/nsh-foundation/actions/runs/46880682197) · [原始产物](https://github.com/csdog/nsh-foundation/actions/runs/46880682197/artifacts/15604270822)
 
 正式可选入口在另一份独立构建中复拍，24 张动画原图仍逐字节匹配本次归档。 [入口复验](https://github.com/csdog/nsh-foundation/actions/runs/46889978498/artifacts/15610505765)
+
+## 原生子菜单展开
+
+桌面用键盘进入子菜单并验证返回父菜单后的焦点。移动端用触摸打开，点 Back 返回，再次打开并选择 Email。各端均保留完整原图。
+
+| 平台 | 原图尺寸 | 浅色 | 深色 |
+| --- | --- | --- | --- |
+| Linux | 384×480 | [浅色](../../linux/dropdown-menu-standalone-submenu-desktop-light.png) | [深色](../../linux/dropdown-menu-standalone-submenu-desktop-dark.png) |
+| Windows | 384×480 | [浅色](../../windows/dropdown-menu-standalone-submenu-desktop-light.png) | [深色](../../windows/dropdown-menu-standalone-submenu-desktop-dark.png) |
+| Android | 1080×2400 | [浅色](../../android/dropdown-menu-standalone-submenu-phone-light.png) | [深色](../../android/dropdown-menu-standalone-submenu-phone-dark.png) |
+| iOS | 1320×2868 | [浅色](../../ios/dropdown-menu-standalone-submenu-phone-light.png) | [深色](../../ios/dropdown-menu-standalone-submenu-phone-dark.png) |
+| shadcn Base Nova | 384×480 | [浅色](./submenu/shadcn/dropdown-menu-submenu-child-open-light.png) | [深色](./submenu/shadcn/dropdown-menu-submenu-child-open-dark.png) |
+
+桌面 NSH 与 shadcn 使用相同的 384×480 画布、(48, 224) 触发器原点和已展开的 Email 子菜单。Linux 的子菜单边界为 (188, 292) 130×147，Windows 为 (180, 292) 128×147，shadcn 为 (172, 289) 125×129。手机原图供触摸路径验收。
+
+[shadcn 采集来源](./submenu/shadcn/provenance.json) · [依赖锁](./submenu/shadcn/package-lock.json)
+
+[原生复拍回执](../dialog/dropdown-menu-and-dialog-review.json)
