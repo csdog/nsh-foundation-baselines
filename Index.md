@@ -25,3 +25,5 @@
 [独立组件夹具 · Switch](./fixtures/switch/Index.md)
 
 [独立组件夹具 · Checkbox](./fixtures/checkbox/Index.md)
+
+[独立组件夹具 · Dialog](./fixtures/dialog/Index.md)
