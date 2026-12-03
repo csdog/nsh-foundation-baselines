@@ -39,3 +39,7 @@
 [独立组件夹具 · 原生搜索与验证码](./fixtures/native-search/Index.md)
 
 [独立组件夹具 · 原生组件细节](./fixtures/native-details/Index.md)
+
+[独立组件夹具 · 原生内容组件](./fixtures/native-content/Index.md)
+
+[独立组件夹具 · 原生布局组件](./fixtures/native-layout/Index.md)

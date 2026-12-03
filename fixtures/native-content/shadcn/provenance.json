@@ -1,0 +1,1296 @@
+{
+  "schemaVersion": 1,
+  "fixtureGroup": "native-content",
+  "sourceRevision": "0e5b2e621a9ee4cf6a604bbe6c5c0d5b70561eb4",
+  "sourceSha256": {
+    "apps/v4/examples/base/button-group-demo.tsx": "432deb944856e33e73d9e880b7e81532f4ccc8a339f55b8891f38f1b3aa34abd",
+    "apps/v4/examples/base/item-demo.tsx": "7b46012ea81012bdfa2c62fe9a33dfc44a04e8c178055de7e9305cc6f0cf2bbb",
+    "apps/v4/examples/base/label-demo.tsx": "10b1d4ad4e9af1f8f16905dc4f2e50ecf87b0da1829fe9225e16025f334c8c37",
+    "apps/v4/examples/base/native-select-demo.tsx": "e0c8a7178b4bcbab9069e84bacc71cfee0109458ca2fabde0587cd5e4f0a45e8",
+    "apps/v4/examples/base/pagination-demo.tsx": "83d56ff42774402c843e1c9209c266ce366a5321c0912b20c6c560dec697ce12",
+    "apps/v4/examples/base/skeleton-demo.tsx": "fa5eeeb6df4fe7b82785d3919f32d5c28eab357f7818f61ea18045392f9362af",
+    "apps/v4/registry/bases/base/ui/button.tsx": "74f982d7ad7a764e3c95a519fc063a671e66ad758ea31dc89d747838e20c2487",
+    "apps/v4/registry/bases/base/ui/button-group.tsx": "23c66d61df078fb1604fa7ba3ad8d16550adbb2243af36584bb94d62f014914f",
+    "apps/v4/registry/bases/base/ui/checkbox.tsx": "67d7935d6fd74b026cd464acd0c4f60dd8519667364b4ca2c584c0c486c72f3a",
+    "apps/v4/registry/bases/base/ui/dropdown-menu.tsx": "18c1829679694a9b9850afcabf1158a80ec3624fb5e03d0d4b13339b729e0503",
+    "apps/v4/registry/bases/base/ui/item.tsx": "dcc8a3fbb7d58d32413b31b51d5ec636b9573c5ad3ebe258a3b4a03ec23670cc",
+    "apps/v4/registry/bases/base/ui/label.tsx": "d11f6ddea1304473d829329f36238c164dbee9fe04c038fd169d70d352b75704",
+    "apps/v4/registry/bases/base/ui/native-select.tsx": "a96068a0bf403eac169f8b1e605f314dd268dde7ee2841ed72ff2b41cd944875",
+    "apps/v4/registry/bases/base/ui/pagination.tsx": "71bc2c0a87e62898ddb261af9b9f66959dbd806dd231704c4b54c7452fc725c7",
+    "apps/v4/registry/bases/base/ui/separator.tsx": "9a80ff8c110e0c55489509f4f82ebcc929c0174b59544047147b7134f86a54e7",
+    "apps/v4/registry/bases/base/ui/skeleton.tsx": "8fcbad84e494a75484a0975221fb40f54c4a7d68f79cfc305cb158d1feb1badf",
+    "apps/v4/app/(app)/(create)/components/icon-placeholder.tsx": "85ce07b817cdb006db9c9f580ade10fafa6e9e87c5a61c57a289c412ccae66b2",
+    "apps/v4/registry/config.ts": "4b93e49cdb39c146a548396511da2c493fcd322acb63140b2f3fe34e27fd0c43",
+    "apps/v4/app/globals.css": "c5e271374236f23bcfd559ce64aaf6b8641ee7276156c0f803dd9cb24277af12",
+    "apps/v4/app/legacy-themes.css": "b53f086328b730f0330d1d0eee6301564811511fa38cdbd3832db55ee3e32f85",
+    "apps/v4/registry/styles/style-nova.css": "fd9803ec398290c306b377a46a769cad0c7ff024bf6a626993c113cacc20f16e",
+    "packages/shadcn/src/tailwind.css": "4c371f7a1ff5d219ae2f7ff28bd256b4346fd546fe46fbae22092e57db2f0fae"
+  },
+  "browser": "151.0.7922.34",
+  "node": "v24.22.3",
+  "style": "base-nova",
+  "iconLibrary": "lucide",
+  "viewport": {
+    "width": 384,
+    "height": 480
+  },
+  "deviceScaleFactor": 1,
+  "locale": "en-US",
+  "reducedMotion": "reduce",
+  "comparison": "upstream visual reference",
+  "dependencies": {
+    "react": "19.2.3",
+    "react-dom": "19.2.3",
+    "@base-ui/react": "1.6.0",
+    "class-variance-authority": "0.7.1",
+    "cn": "0.2.4",
+    "lucide-react": "0.474.0",
+    "tailwindcss": "4.3.0",
+    "@tailwindcss/cli": "4.3.0",
+    "tw-animate-css": "1.4.0",
+    "geist": "1.9.2",
+    "esbuild": "0.25.12",
+    "playwright-core": "1.62.0"
+  },
+  "packageLockSha256": "72226e8d51b97e69f9ace05eefbf31dc24fec94104b02274ab911b4c985bd000",
+  "fontSha256": "3626eba547294501c8a4d662c7d9ea3b49734409a4c5a1ccf12fa86429b1687e",
+  "runnerSha256": "8dc0f08390620626830fabc65cc8f4e4f8b3e1a98f93c3664e55aef3c5ea386b",
+  "captures": [
+    {
+      "case": "button-group-compact",
+      "theme": "light",
+      "variant": "default",
+      "state": "initial",
+      "example": "https://github.com/shadcn-ui/ui/blob/0e5b2e621a9ee4cf6a604bbe6c5c0d5b70561eb4/apps/v4/examples/base/button-group-demo.tsx",
+      "image": "button-group-compact-light.png",
+      "sha256": "4010f4df7e390860b60eb4a771b30bfd690efd7bfbc8457e551d0fa47fcf3ab4",
+      "repeatImage": "button-group-compact-light-repeat.png",
+      "repeatSha256": "4010f4df7e390860b60eb4a771b30bfd690efd7bfbc8457e551d0fa47fcf3ab4",
+      "repeatMatches": true,
+      "bounds": {
+        "target1": {
+          "x": 66,
+          "y": 224,
+          "width": 73,
+          "height": 32
+        },
+        "target2": {
+          "x": 139,
+          "y": 224,
+          "width": 68,
+          "height": 32
+        },
+        "target3": {
+          "x": 215,
+          "y": 224,
+          "width": 71,
+          "height": 32
+        },
+        "target4": {
+          "x": 286,
+          "y": 224,
+          "width": 32,
+          "height": 32
+        },
+        "target5": {
+          "x": 294,
+          "y": 232,
+          "width": 16,
+          "height": 16
+        }
+      },
+      "wrapper": {
+        "x": 16,
+        "y": 224,
+        "width": 352,
+        "height": 32
+      },
+      "repeatBounds": {
+        "target1": {
+          "x": 66,
+          "y": 224,
+          "width": 73,
+          "height": 32
+        },
+        "target2": {
+          "x": 139,
+          "y": 224,
+          "width": 68,
+          "height": 32
+        },
+        "target3": {
+          "x": 215,
+          "y": 224,
+          "width": 71,
+          "height": 32
+        },
+        "target4": {
+          "x": 286,
+          "y": 224,
+          "width": 32,
+          "height": 32
+        },
+        "target5": {
+          "x": 294,
+          "y": 232,
+          "width": 16,
+          "height": 16
+        }
+      },
+      "repeatWrapper": {
+        "x": 16,
+        "y": 224,
+        "width": 352,
+        "height": 32
+      },
+      "verification": [
+        {
+          "theme": "light",
+          "neutralFocus": true,
+          "reducedMotion": true,
+          "scrollX": 0,
+          "scrollY": 0,
+          "state": "compact-menu-closed",
+          "afterCapture": "initial-state-retained"
+        },
+        {
+          "theme": "light",
+          "neutralFocus": true,
+          "reducedMotion": true,
+          "scrollX": 0,
+          "scrollY": 0,
+          "state": "compact-menu-closed",
+          "afterCapture": "initial-state-retained"
+        }
+      ]
+    },
+    {
+      "case": "button-group-compact",
+      "theme": "dark",
+      "variant": "default",
+      "state": "initial",
+      "example": "https://github.com/shadcn-ui/ui/blob/0e5b2e621a9ee4cf6a604bbe6c5c0d5b70561eb4/apps/v4/examples/base/button-group-demo.tsx",
+      "image": "button-group-compact-dark.png",
+      "sha256": "05be6c591dd986bca9e5aa3ec9070fc6516670418972e8a83f1738a673455e0f",
+      "repeatImage": "button-group-compact-dark-repeat.png",
+      "repeatSha256": "05be6c591dd986bca9e5aa3ec9070fc6516670418972e8a83f1738a673455e0f",
+      "repeatMatches": true,
+      "bounds": {
+        "target1": {
+          "x": 66,
+          "y": 224,
+          "width": 73,
+          "height": 32
+        },
+        "target2": {
+          "x": 139,
+          "y": 224,
+          "width": 68,
+          "height": 32
+        },
+        "target3": {
+          "x": 215,
+          "y": 224,
+          "width": 71,
+          "height": 32
+        },
+        "target4": {
+          "x": 286,
+          "y": 224,
+          "width": 32,
+          "height": 32
+        },
+        "target5": {
+          "x": 294,
+          "y": 232,
+          "width": 16,
+          "height": 16
+        }
+      },
+      "wrapper": {
+        "x": 16,
+        "y": 224,
+        "width": 352,
+        "height": 32
+      },
+      "repeatBounds": {
+        "target1": {
+          "x": 66,
+          "y": 224,
+          "width": 73,
+          "height": 32
+        },
+        "target2": {
+          "x": 139,
+          "y": 224,
+          "width": 68,
+          "height": 32
+        },
+        "target3": {
+          "x": 215,
+          "y": 224,
+          "width": 71,
+          "height": 32
+        },
+        "target4": {
+          "x": 286,
+          "y": 224,
+          "width": 32,
+          "height": 32
+        },
+        "target5": {
+          "x": 294,
+          "y": 232,
+          "width": 16,
+          "height": 16
+        }
+      },
+      "repeatWrapper": {
+        "x": 16,
+        "y": 224,
+        "width": 352,
+        "height": 32
+      },
+      "verification": [
+        {
+          "theme": "dark",
+          "neutralFocus": true,
+          "reducedMotion": true,
+          "scrollX": 0,
+          "scrollY": 0,
+          "state": "compact-menu-closed",
+          "afterCapture": "initial-state-retained"
+        },
+        {
+          "theme": "dark",
+          "neutralFocus": true,
+          "reducedMotion": true,
+          "scrollX": 0,
+          "scrollY": 0,
+          "state": "compact-menu-closed",
+          "afterCapture": "initial-state-retained"
+        }
+      ]
+    },
+    {
+      "case": "item-outline-initial",
+      "theme": "light",
+      "variant": "default",
+      "state": "initial",
+      "example": "https://github.com/shadcn-ui/ui/blob/0e5b2e621a9ee4cf6a604bbe6c5c0d5b70561eb4/apps/v4/examples/base/item-demo.tsx",
+      "image": "item-outline-initial-light.png",
+      "sha256": "475d88ef0c8c0b1f0ec4a7409acd4563e33eae88b071e811f0838fd7b374ab5a",
+      "repeatImage": "item-outline-initial-light-repeat.png",
+      "repeatSha256": "475d88ef0c8c0b1f0ec4a7409acd4563e33eae88b071e811f0838fd7b374ab5a",
+      "repeatMatches": true,
+      "bounds": {
+        "target1": {
+          "x": 16,
+          "y": 173.875,
+          "width": 352,
+          "height": 66.25
+        },
+        "target2": {
+          "x": 29,
+          "y": 184.875,
+          "width": 70,
+          "height": 19.25
+        },
+        "target3": {
+          "x": 29,
+          "y": 208.125,
+          "width": 254,
+          "height": 21
+        },
+        "target4": {
+          "x": 293,
+          "y": 193,
+          "width": 62,
+          "height": 28
+        },
+        "target5": {
+          "x": 16,
+          "y": 264.125,
+          "width": 352,
+          "height": 42
+        },
+        "target6": {
+          "x": 29,
+          "y": 275.125,
+          "width": 20,
+          "height": 20
+        },
+        "target7": {
+          "x": 339,
+          "y": 277.125,
+          "width": 16,
+          "height": 16
+        }
+      },
+      "wrapper": {
+        "x": 16,
+        "y": 173.875,
+        "width": 352,
+        "height": 132.25
+      },
+      "repeatBounds": {
+        "target1": {
+          "x": 16,
+          "y": 173.875,
+          "width": 352,
+          "height": 66.25
+        },
+        "target2": {
+          "x": 29,
+          "y": 184.875,
+          "width": 70,
+          "height": 19.25
+        },
+        "target3": {
+          "x": 29,
+          "y": 208.125,
+          "width": 254,
+          "height": 21
+        },
+        "target4": {
+          "x": 293,
+          "y": 193,
+          "width": 62,
+          "height": 28
+        },
+        "target5": {
+          "x": 16,
+          "y": 264.125,
+          "width": 352,
+          "height": 42
+        },
+        "target6": {
+          "x": 29,
+          "y": 275.125,
+          "width": 20,
+          "height": 20
+        },
+        "target7": {
+          "x": 339,
+          "y": 277.125,
+          "width": 16,
+          "height": 16
+        }
+      },
+      "repeatWrapper": {
+        "x": 16,
+        "y": 173.875,
+        "width": 352,
+        "height": 132.25
+      },
+      "verification": [
+        {
+          "theme": "light",
+          "neutralFocus": true,
+          "reducedMotion": true,
+          "scrollX": 0,
+          "scrollY": 0,
+          "state": "outline-and-small-linked-outline",
+          "afterCapture": "initial-state-retained"
+        },
+        {
+          "theme": "light",
+          "neutralFocus": true,
+          "reducedMotion": true,
+          "scrollX": 0,
+          "scrollY": 0,
+          "state": "outline-and-small-linked-outline",
+          "afterCapture": "initial-state-retained"
+        }
+      ]
+    },
+    {
+      "case": "item-outline-initial",
+      "theme": "dark",
+      "variant": "default",
+      "state": "initial",
+      "example": "https://github.com/shadcn-ui/ui/blob/0e5b2e621a9ee4cf6a604bbe6c5c0d5b70561eb4/apps/v4/examples/base/item-demo.tsx",
+      "image": "item-outline-initial-dark.png",
+      "sha256": "20288bbb997885d721d12bd0ef0f9085d0c683ead5fa3a9dbb671dfccda615e7",
+      "repeatImage": "item-outline-initial-dark-repeat.png",
+      "repeatSha256": "20288bbb997885d721d12bd0ef0f9085d0c683ead5fa3a9dbb671dfccda615e7",
+      "repeatMatches": true,
+      "bounds": {
+        "target1": {
+          "x": 16,
+          "y": 173.875,
+          "width": 352,
+          "height": 66.25
+        },
+        "target2": {
+          "x": 29,
+          "y": 184.875,
+          "width": 70,
+          "height": 19.25
+        },
+        "target3": {
+          "x": 29,
+          "y": 208.125,
+          "width": 254,
+          "height": 21
+        },
+        "target4": {
+          "x": 293,
+          "y": 193,
+          "width": 62,
+          "height": 28
+        },
+        "target5": {
+          "x": 16,
+          "y": 264.125,
+          "width": 352,
+          "height": 42
+        },
+        "target6": {
+          "x": 29,
+          "y": 275.125,
+          "width": 20,
+          "height": 20
+        },
+        "target7": {
+          "x": 339,
+          "y": 277.125,
+          "width": 16,
+          "height": 16
+        }
+      },
+      "wrapper": {
+        "x": 16,
+        "y": 173.875,
+        "width": 352,
+        "height": 132.25
+      },
+      "repeatBounds": {
+        "target1": {
+          "x": 16,
+          "y": 173.875,
+          "width": 352,
+          "height": 66.25
+        },
+        "target2": {
+          "x": 29,
+          "y": 184.875,
+          "width": 70,
+          "height": 19.25
+        },
+        "target3": {
+          "x": 29,
+          "y": 208.125,
+          "width": 254,
+          "height": 21
+        },
+        "target4": {
+          "x": 293,
+          "y": 193,
+          "width": 62,
+          "height": 28
+        },
+        "target5": {
+          "x": 16,
+          "y": 264.125,
+          "width": 352,
+          "height": 42
+        },
+        "target6": {
+          "x": 29,
+          "y": 275.125,
+          "width": 20,
+          "height": 20
+        },
+        "target7": {
+          "x": 339,
+          "y": 277.125,
+          "width": 16,
+          "height": 16
+        }
+      },
+      "repeatWrapper": {
+        "x": 16,
+        "y": 173.875,
+        "width": 352,
+        "height": 132.25
+      },
+      "verification": [
+        {
+          "theme": "dark",
+          "neutralFocus": true,
+          "reducedMotion": true,
+          "scrollX": 0,
+          "scrollY": 0,
+          "state": "outline-and-small-linked-outline",
+          "afterCapture": "initial-state-retained"
+        },
+        {
+          "theme": "dark",
+          "neutralFocus": true,
+          "reducedMotion": true,
+          "scrollX": 0,
+          "scrollY": 0,
+          "state": "outline-and-small-linked-outline",
+          "afterCapture": "initial-state-retained"
+        }
+      ]
+    },
+    {
+      "case": "label-terms-unchecked",
+      "theme": "light",
+      "variant": "default",
+      "state": "initial",
+      "example": "https://github.com/shadcn-ui/ui/blob/0e5b2e621a9ee4cf6a604bbe6c5c0d5b70561eb4/apps/v4/examples/base/label-demo.tsx",
+      "image": "label-terms-unchecked-light.png",
+      "sha256": "72842298ad184f54df19cf97933ce1a3a6f90ed6fbb01b755a43b0a03cbdfc57",
+      "repeatImage": "label-terms-unchecked-light-repeat.png",
+      "repeatSha256": "72842298ad184f54df19cf97933ce1a3a6f90ed6fbb01b755a43b0a03cbdfc57",
+      "repeatMatches": true,
+      "bounds": {
+        "target1": {
+          "x": 84,
+          "y": 232,
+          "width": 16,
+          "height": 16
+        },
+        "target2": {
+          "x": 108,
+          "y": 232,
+          "width": 192,
+          "height": 16
+        }
+      },
+      "wrapper": {
+        "x": 16,
+        "y": 232,
+        "width": 352,
+        "height": 16
+      },
+      "repeatBounds": {
+        "target1": {
+          "x": 84,
+          "y": 232,
+          "width": 16,
+          "height": 16
+        },
+        "target2": {
+          "x": 108,
+          "y": 232,
+          "width": 192,
+          "height": 16
+        }
+      },
+      "repeatWrapper": {
+        "x": 16,
+        "y": 232,
+        "width": 352,
+        "height": 16
+      },
+      "verification": [
+        {
+          "theme": "light",
+          "neutralFocus": true,
+          "reducedMotion": true,
+          "scrollX": 0,
+          "scrollY": 0,
+          "state": "terms-label-bound-and-unchecked",
+          "afterCapture": "initial-state-retained"
+        },
+        {
+          "theme": "light",
+          "neutralFocus": true,
+          "reducedMotion": true,
+          "scrollX": 0,
+          "scrollY": 0,
+          "state": "terms-label-bound-and-unchecked",
+          "afterCapture": "initial-state-retained"
+        }
+      ]
+    },
+    {
+      "case": "label-terms-unchecked",
+      "theme": "dark",
+      "variant": "default",
+      "state": "initial",
+      "example": "https://github.com/shadcn-ui/ui/blob/0e5b2e621a9ee4cf6a604bbe6c5c0d5b70561eb4/apps/v4/examples/base/label-demo.tsx",
+      "image": "label-terms-unchecked-dark.png",
+      "sha256": "608e3252e56782474fb7593fa315018db74d7c72676f65f3f6183553448601b6",
+      "repeatImage": "label-terms-unchecked-dark-repeat.png",
+      "repeatSha256": "608e3252e56782474fb7593fa315018db74d7c72676f65f3f6183553448601b6",
+      "repeatMatches": true,
+      "bounds": {
+        "target1": {
+          "x": 84,
+          "y": 232,
+          "width": 16,
+          "height": 16
+        },
+        "target2": {
+          "x": 108,
+          "y": 232,
+          "width": 192,
+          "height": 16
+        }
+      },
+      "wrapper": {
+        "x": 16,
+        "y": 232,
+        "width": 352,
+        "height": 16
+      },
+      "repeatBounds": {
+        "target1": {
+          "x": 84,
+          "y": 232,
+          "width": 16,
+          "height": 16
+        },
+        "target2": {
+          "x": 108,
+          "y": 232,
+          "width": 192,
+          "height": 16
+        }
+      },
+      "repeatWrapper": {
+        "x": 16,
+        "y": 232,
+        "width": 352,
+        "height": 16
+      },
+      "verification": [
+        {
+          "theme": "dark",
+          "neutralFocus": true,
+          "reducedMotion": true,
+          "scrollX": 0,
+          "scrollY": 0,
+          "state": "terms-label-bound-and-unchecked",
+          "afterCapture": "initial-state-retained"
+        },
+        {
+          "theme": "dark",
+          "neutralFocus": true,
+          "reducedMotion": true,
+          "scrollX": 0,
+          "scrollY": 0,
+          "state": "terms-label-bound-and-unchecked",
+          "afterCapture": "initial-state-retained"
+        }
+      ]
+    },
+    {
+      "case": "native-select-status-placeholder",
+      "theme": "light",
+      "variant": "default",
+      "state": "initial",
+      "example": "https://github.com/shadcn-ui/ui/blob/0e5b2e621a9ee4cf6a604bbe6c5c0d5b70561eb4/apps/v4/examples/base/native-select-demo.tsx",
+      "image": "native-select-status-placeholder-light.png",
+      "sha256": "f1497bb4f4cba0dc0fab161362e66b497d008012f2918624456f05c0b0a365ae",
+      "repeatImage": "native-select-status-placeholder-light-repeat.png",
+      "repeatSha256": "f1497bb4f4cba0dc0fab161362e66b497d008012f2918624456f05c0b0a365ae",
+      "repeatMatches": true,
+      "bounds": {
+        "target1": {
+          "x": 127.5,
+          "y": 224,
+          "width": 129,
+          "height": 32
+        },
+        "target2": {
+          "x": 230.5,
+          "y": 232,
+          "width": 16,
+          "height": 16
+        }
+      },
+      "wrapper": {
+        "x": 112,
+        "y": 224,
+        "width": 160,
+        "height": 32
+      },
+      "repeatBounds": {
+        "target1": {
+          "x": 127.5,
+          "y": 224,
+          "width": 129,
+          "height": 32
+        },
+        "target2": {
+          "x": 230.5,
+          "y": 232,
+          "width": 16,
+          "height": 16
+        }
+      },
+      "repeatWrapper": {
+        "x": 112,
+        "y": 224,
+        "width": 160,
+        "height": 32
+      },
+      "verification": [
+        {
+          "theme": "light",
+          "neutralFocus": true,
+          "reducedMotion": true,
+          "scrollX": 0,
+          "scrollY": 0,
+          "state": {
+            "value": "",
+            "open": false,
+            "disabled": false,
+            "options": [
+              "Select status",
+              "Todo",
+              "In Progress",
+              "Done",
+              "Cancelled"
+            ]
+          },
+          "afterCapture": "initial-state-retained"
+        },
+        {
+          "theme": "light",
+          "neutralFocus": true,
+          "reducedMotion": true,
+          "scrollX": 0,
+          "scrollY": 0,
+          "state": {
+            "value": "",
+            "open": false,
+            "disabled": false,
+            "options": [
+              "Select status",
+              "Todo",
+              "In Progress",
+              "Done",
+              "Cancelled"
+            ]
+          },
+          "afterCapture": "initial-state-retained"
+        }
+      ]
+    },
+    {
+      "case": "native-select-status-placeholder",
+      "theme": "dark",
+      "variant": "default",
+      "state": "initial",
+      "example": "https://github.com/shadcn-ui/ui/blob/0e5b2e621a9ee4cf6a604bbe6c5c0d5b70561eb4/apps/v4/examples/base/native-select-demo.tsx",
+      "image": "native-select-status-placeholder-dark.png",
+      "sha256": "b67f897ec917f39e30196b7f182c22b10d5ebae15d33a339fe83b21e4c154518",
+      "repeatImage": "native-select-status-placeholder-dark-repeat.png",
+      "repeatSha256": "b67f897ec917f39e30196b7f182c22b10d5ebae15d33a339fe83b21e4c154518",
+      "repeatMatches": true,
+      "bounds": {
+        "target1": {
+          "x": 127.5,
+          "y": 224,
+          "width": 129,
+          "height": 32
+        },
+        "target2": {
+          "x": 230.5,
+          "y": 232,
+          "width": 16,
+          "height": 16
+        }
+      },
+      "wrapper": {
+        "x": 112,
+        "y": 224,
+        "width": 160,
+        "height": 32
+      },
+      "repeatBounds": {
+        "target1": {
+          "x": 127.5,
+          "y": 224,
+          "width": 129,
+          "height": 32
+        },
+        "target2": {
+          "x": 230.5,
+          "y": 232,
+          "width": 16,
+          "height": 16
+        }
+      },
+      "repeatWrapper": {
+        "x": 112,
+        "y": 224,
+        "width": 160,
+        "height": 32
+      },
+      "verification": [
+        {
+          "theme": "dark",
+          "neutralFocus": true,
+          "reducedMotion": true,
+          "scrollX": 0,
+          "scrollY": 0,
+          "state": {
+            "value": "",
+            "open": false,
+            "disabled": false,
+            "options": [
+              "Select status",
+              "Todo",
+              "In Progress",
+              "Done",
+              "Cancelled"
+            ]
+          },
+          "afterCapture": "initial-state-retained"
+        },
+        {
+          "theme": "dark",
+          "neutralFocus": true,
+          "reducedMotion": true,
+          "scrollX": 0,
+          "scrollY": 0,
+          "state": {
+            "value": "",
+            "open": false,
+            "disabled": false,
+            "options": [
+              "Select status",
+              "Todo",
+              "In Progress",
+              "Done",
+              "Cancelled"
+            ]
+          },
+          "afterCapture": "initial-state-retained"
+        }
+      ]
+    },
+    {
+      "case": "pagination-page-two",
+      "theme": "light",
+      "variant": "default",
+      "state": "initial",
+      "example": "https://github.com/shadcn-ui/ui/blob/0e5b2e621a9ee4cf6a604bbe6c5c0d5b70561eb4/apps/v4/examples/base/pagination-demo.tsx",
+      "image": "pagination-page-two-light.png",
+      "sha256": "b8382f98ae9565232a9d8f0c54349979918fd9620d6f64d2e4100a19525f0a38",
+      "repeatImage": "pagination-page-two-light-repeat.png",
+      "repeatSha256": "b8382f98ae9565232a9d8f0c54349979918fd9620d6f64d2e4100a19525f0a38",
+      "repeatMatches": true,
+      "bounds": {
+        "target1": {
+          "x": 96,
+          "y": 232,
+          "width": 16,
+          "height": 16
+        },
+        "target2": {
+          "x": 125,
+          "y": 224,
+          "width": 32,
+          "height": 32
+        },
+        "target3": {
+          "x": 159,
+          "y": 224,
+          "width": 32,
+          "height": 32
+        },
+        "target4": {
+          "x": 193,
+          "y": 224,
+          "width": 32,
+          "height": 32
+        },
+        "target5": {
+          "x": 235,
+          "y": 232,
+          "width": 16,
+          "height": 16
+        },
+        "target6": {
+          "x": 272,
+          "y": 232,
+          "width": 16,
+          "height": 16
+        }
+      },
+      "wrapper": {
+        "x": 16,
+        "y": 224,
+        "width": 352,
+        "height": 32
+      },
+      "repeatBounds": {
+        "target1": {
+          "x": 96,
+          "y": 232,
+          "width": 16,
+          "height": 16
+        },
+        "target2": {
+          "x": 125,
+          "y": 224,
+          "width": 32,
+          "height": 32
+        },
+        "target3": {
+          "x": 159,
+          "y": 224,
+          "width": 32,
+          "height": 32
+        },
+        "target4": {
+          "x": 193,
+          "y": 224,
+          "width": 32,
+          "height": 32
+        },
+        "target5": {
+          "x": 235,
+          "y": 232,
+          "width": 16,
+          "height": 16
+        },
+        "target6": {
+          "x": 272,
+          "y": 232,
+          "width": 16,
+          "height": 16
+        }
+      },
+      "repeatWrapper": {
+        "x": 16,
+        "y": 224,
+        "width": 352,
+        "height": 32
+      },
+      "verification": [
+        {
+          "theme": "light",
+          "neutralFocus": true,
+          "reducedMotion": true,
+          "scrollX": 0,
+          "scrollY": 0,
+          "state": "compact-current-page-two",
+          "afterCapture": "initial-state-retained"
+        },
+        {
+          "theme": "light",
+          "neutralFocus": true,
+          "reducedMotion": true,
+          "scrollX": 0,
+          "scrollY": 0,
+          "state": "compact-current-page-two",
+          "afterCapture": "initial-state-retained"
+        }
+      ]
+    },
+    {
+      "case": "pagination-page-two",
+      "theme": "dark",
+      "variant": "default",
+      "state": "initial",
+      "example": "https://github.com/shadcn-ui/ui/blob/0e5b2e621a9ee4cf6a604bbe6c5c0d5b70561eb4/apps/v4/examples/base/pagination-demo.tsx",
+      "image": "pagination-page-two-dark.png",
+      "sha256": "6a7eefbf6130df5fc4f8b1bd481b63d34a41663d5cb99586e22ad7fc25533c29",
+      "repeatImage": "pagination-page-two-dark-repeat.png",
+      "repeatSha256": "6a7eefbf6130df5fc4f8b1bd481b63d34a41663d5cb99586e22ad7fc25533c29",
+      "repeatMatches": true,
+      "bounds": {
+        "target1": {
+          "x": 96,
+          "y": 232,
+          "width": 16,
+          "height": 16
+        },
+        "target2": {
+          "x": 125,
+          "y": 224,
+          "width": 32,
+          "height": 32
+        },
+        "target3": {
+          "x": 159,
+          "y": 224,
+          "width": 32,
+          "height": 32
+        },
+        "target4": {
+          "x": 193,
+          "y": 224,
+          "width": 32,
+          "height": 32
+        },
+        "target5": {
+          "x": 235,
+          "y": 232,
+          "width": 16,
+          "height": 16
+        },
+        "target6": {
+          "x": 272,
+          "y": 232,
+          "width": 16,
+          "height": 16
+        }
+      },
+      "wrapper": {
+        "x": 16,
+        "y": 224,
+        "width": 352,
+        "height": 32
+      },
+      "repeatBounds": {
+        "target1": {
+          "x": 96,
+          "y": 232,
+          "width": 16,
+          "height": 16
+        },
+        "target2": {
+          "x": 125,
+          "y": 224,
+          "width": 32,
+          "height": 32
+        },
+        "target3": {
+          "x": 159,
+          "y": 224,
+          "width": 32,
+          "height": 32
+        },
+        "target4": {
+          "x": 193,
+          "y": 224,
+          "width": 32,
+          "height": 32
+        },
+        "target5": {
+          "x": 235,
+          "y": 232,
+          "width": 16,
+          "height": 16
+        },
+        "target6": {
+          "x": 272,
+          "y": 232,
+          "width": 16,
+          "height": 16
+        }
+      },
+      "repeatWrapper": {
+        "x": 16,
+        "y": 224,
+        "width": 352,
+        "height": 32
+      },
+      "verification": [
+        {
+          "theme": "dark",
+          "neutralFocus": true,
+          "reducedMotion": true,
+          "scrollX": 0,
+          "scrollY": 0,
+          "state": "compact-current-page-two",
+          "afterCapture": "initial-state-retained"
+        },
+        {
+          "theme": "dark",
+          "neutralFocus": true,
+          "reducedMotion": true,
+          "scrollX": 0,
+          "scrollY": 0,
+          "state": "compact-current-page-two",
+          "afterCapture": "initial-state-retained"
+        }
+      ]
+    },
+    {
+      "case": "skeleton-person-static",
+      "theme": "light",
+      "variant": "default",
+      "state": "initial",
+      "example": "https://github.com/shadcn-ui/ui/blob/0e5b2e621a9ee4cf6a604bbe6c5c0d5b70561eb4/apps/v4/examples/base/skeleton-demo.tsx",
+      "image": "skeleton-person-static-light.png",
+      "sha256": "bc31dbb23d0f055e128d037912c487589b4b5c163f75298fedce4a40fff78782",
+      "repeatImage": "skeleton-person-static-light-repeat.png",
+      "repeatSha256": "bc31dbb23d0f055e128d037912c487589b4b5c163f75298fedce4a40fff78782",
+      "repeatMatches": true,
+      "bounds": {
+        "target1": {
+          "x": 35,
+          "y": 216,
+          "width": 48,
+          "height": 48
+        },
+        "target2": {
+          "x": 99,
+          "y": 220,
+          "width": 250,
+          "height": 16
+        },
+        "target3": {
+          "x": 99,
+          "y": 244,
+          "width": 200,
+          "height": 16
+        }
+      },
+      "wrapper": {
+        "x": 35,
+        "y": 216,
+        "width": 314,
+        "height": 48
+      },
+      "repeatBounds": {
+        "target1": {
+          "x": 35,
+          "y": 216,
+          "width": 48,
+          "height": 48
+        },
+        "target2": {
+          "x": 99,
+          "y": 220,
+          "width": 250,
+          "height": 16
+        },
+        "target3": {
+          "x": 99,
+          "y": 244,
+          "width": 200,
+          "height": 16
+        }
+      },
+      "repeatWrapper": {
+        "x": 35,
+        "y": 216,
+        "width": 314,
+        "height": 48
+      },
+      "verification": [
+        {
+          "theme": "light",
+          "neutralFocus": true,
+          "reducedMotion": true,
+          "scrollX": 0,
+          "scrollY": 0,
+          "state": {
+            "capture": "static-screenshot-with-infinite-animations-disabled",
+            "avatarRadius": "3.35544e+07px",
+            "generatedModuleSha256": "144c2ce403e0099393a7b80a1b384de04e0b4e0c3cb01fd300c44b6761c27df1"
+          },
+          "afterCapture": "initial-state-retained"
+        },
+        {
+          "theme": "light",
+          "neutralFocus": true,
+          "reducedMotion": true,
+          "scrollX": 0,
+          "scrollY": 0,
+          "state": {
+            "capture": "static-screenshot-with-infinite-animations-disabled",
+            "avatarRadius": "3.35544e+07px",
+            "generatedModuleSha256": "144c2ce403e0099393a7b80a1b384de04e0b4e0c3cb01fd300c44b6761c27df1"
+          },
+          "afterCapture": "initial-state-retained"
+        }
+      ]
+    },
+    {
+      "case": "skeleton-person-static",
+      "theme": "dark",
+      "variant": "default",
+      "state": "initial",
+      "example": "https://github.com/shadcn-ui/ui/blob/0e5b2e621a9ee4cf6a604bbe6c5c0d5b70561eb4/apps/v4/examples/base/skeleton-demo.tsx",
+      "image": "skeleton-person-static-dark.png",
+      "sha256": "21e9f56df0302016b3ced28ddff600abe7980deb7f1544b3a0cfda9d3eb4fac8",
+      "repeatImage": "skeleton-person-static-dark-repeat.png",
+      "repeatSha256": "21e9f56df0302016b3ced28ddff600abe7980deb7f1544b3a0cfda9d3eb4fac8",
+      "repeatMatches": true,
+      "bounds": {
+        "target1": {
+          "x": 35,
+          "y": 216,
+          "width": 48,
+          "height": 48
+        },
+        "target2": {
+          "x": 99,
+          "y": 220,
+          "width": 250,
+          "height": 16
+        },
+        "target3": {
+          "x": 99,
+          "y": 244,
+          "width": 200,
+          "height": 16
+        }
+      },
+      "wrapper": {
+        "x": 35,
+        "y": 216,
+        "width": 314,
+        "height": 48
+      },
+      "repeatBounds": {
+        "target1": {
+          "x": 35,
+          "y": 216,
+          "width": 48,
+          "height": 48
+        },
+        "target2": {
+          "x": 99,
+          "y": 220,
+          "width": 250,
+          "height": 16
+        },
+        "target3": {
+          "x": 99,
+          "y": 244,
+          "width": 200,
+          "height": 16
+        }
+      },
+      "repeatWrapper": {
+        "x": 35,
+        "y": 216,
+        "width": 314,
+        "height": 48
+      },
+      "verification": [
+        {
+          "theme": "dark",
+          "neutralFocus": true,
+          "reducedMotion": true,
+          "scrollX": 0,
+          "scrollY": 0,
+          "state": {
+            "capture": "static-screenshot-with-infinite-animations-disabled",
+            "avatarRadius": "3.35544e+07px",
+            "generatedModuleSha256": "144c2ce403e0099393a7b80a1b384de04e0b4e0c3cb01fd300c44b6761c27df1"
+          },
+          "afterCapture": "initial-state-retained"
+        },
+        {
+          "theme": "dark",
+          "neutralFocus": true,
+          "reducedMotion": true,
+          "scrollX": 0,
+          "scrollY": 0,
+          "state": {
+            "capture": "static-screenshot-with-infinite-animations-disabled",
+            "avatarRadius": "3.35544e+07px",
+            "generatedModuleSha256": "144c2ce403e0099393a7b80a1b384de04e0b4e0c3cb01fd300c44b6761c27df1"
+          },
+          "afterCapture": "initial-state-retained"
+        }
+      ]
+    }
+  ]
+}
