@@ -1,0 +1,79 @@
+{
+  "platform": "windows",
+  "case": "sheet-close",
+  "source": "bdf52b4aa19db9eb6371a6b90dace58e308ce4c4",
+  "archive": "https://github.com/csdog/nsh-foundation/actions/runs/47086147649/artifacts/15709664787",
+  "archive_sha256": "46d36b9a7a157eaead493acfbd36cad5ccc4f39c0bcb3e5670d814a44260ca4c",
+  "client_size": [
+    1028,
+    749
+  ],
+  "display": {
+    "width": 1440,
+    "height": 900,
+    "dpi": 96,
+    "refresh_hz": 64
+  },
+  "original_storage_crop": [
+    1,
+    31,
+    1028,
+    749
+  ],
+  "renderer": "hardware Windows Graphics Capture",
+  "cycles": [
+    {
+      "phase": "first",
+      "pid": 2924,
+      "hwnd": 917668
+    },
+    {
+      "phase": "repeat",
+      "pid": 7100,
+      "hwnd": 459102
+    }
+  ],
+  "closing": {
+    "raw_frame_indexes_zero_based": [
+      3,
+      3
+    ],
+    "changed_pixels_over_channel_delta_8": 1176,
+    "client_pixels": 769972,
+    "changed_percent": 0.15273282664824175,
+    "max_percent": 0.5
+  },
+  "report_exit": "The hosted Windows step summary write failed on the localized text after persisting the comparison report.",
+  "stages": {
+    "open": {
+      "first": {
+        "path": "sheet-close-wgc/first/sheet-close/open.png",
+        "sha256": "73fa8e25274710021651815a0317dc930674485c6edc739eb996d67929f8e24d"
+      },
+      "repeat": {
+        "path": "sheet-close-wgc/repeat/sheet-close/open.png",
+        "sha256": "73fa8e25274710021651815a0317dc930674485c6edc739eb996d67929f8e24d"
+      }
+    },
+    "closing": {
+      "first": {
+        "path": "sheet-close-wgc/first/sheet-close/closing.png",
+        "sha256": "5476e7a9989db0c77814483adcc767a4b271165784d86b7893f1734a715a6874"
+      },
+      "repeat": {
+        "path": "sheet-close-wgc/repeat/sheet-close/closing.png",
+        "sha256": "f60842a13d463ca6fc63103146477f2f0611317358a179b62940fb6c42186077"
+      }
+    },
+    "settled": {
+      "first": {
+        "path": "sheet-close-wgc/first/sheet-close/settled.png",
+        "sha256": "bc8298f0363c0e99ba56738d187b3f9ebe6e1a9deb795ad6efb0bae71507a14f"
+      },
+      "repeat": {
+        "path": "sheet-close-wgc/repeat/sheet-close/settled.png",
+        "sha256": "bc8298f0363c0e99ba56738d187b3f9ebe6e1a9deb795ad6efb0bae71507a14f"
+      }
+    }
+  }
+}
