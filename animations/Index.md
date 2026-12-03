@@ -18,6 +18,7 @@
 | Windows | [drawer](./windows/drawer/Index.md) | 5 |
 | Windows | [switch](./windows/switch/Index.md) | 5 |
 | Windows | [carousel](./windows/carousel/Index.md) | 3 |
+| Windows | [sheet-close](./windows/sheet-close/Index.md) | 3 |
 | Android | [drawer](./android/drawer/Index.md) | 3 |
 | Android | [carousel](./android/carousel/Index.md) | 3 |
 | Android | [carousel-last-edge](./android/carousel-last-edge/Index.md) | 2 |
