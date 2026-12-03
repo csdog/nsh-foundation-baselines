@@ -29,3 +29,5 @@
 [独立组件夹具 · Dialog](./fixtures/dialog/Index.md)
 
 [独立组件夹具 · Native P5](./fixtures/native-p5/Index.md)
+
+[独立组件夹具 · Textarea 与 Toggle](./fixtures/textarea-toggle/Index.md)
