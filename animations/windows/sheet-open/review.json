@@ -1,0 +1,81 @@
+{
+  "platform": "windows",
+  "case": "sheet-open",
+  "capture_tree": "fa089e51a94776e3b8d0e267bffe44e251b5a93e",
+  "first": {
+    "source": "c0216df003e45f152fadc12116968ff3d98bdeda",
+    "archive": "https://github.com/csdog/nsh-foundation/actions/runs/47113200089/artifacts/15725779107",
+    "archive_sha256": "e9734ee514a228fff2605bec1bb950f1c2dfa5e1c160de3b6b4ae431bd418208",
+    "window_pid": 8472,
+    "window_hwnd": 262306,
+    "opening_raw_index_zero_based": 3,
+    "opening_frame_100ns": 22131406250
+  },
+  "repeat": {
+    "source": "3f9378c3bf547ef3384776c9a6b8ce7a2eabc347",
+    "archive": "https://github.com/csdog/nsh-foundation/actions/runs/47178123947/artifacts/15765298925",
+    "archive_sha256": "377e28fa7fdabd83184a5a052585c13e76a9c36105b41cb96fb4f0c8dc8ffe71",
+    "window_pid": 2796,
+    "window_hwnd": 393236,
+    "opening_raw_index_zero_based": 3,
+    "opening_frame_100ns": 23578281250
+  },
+  "client_size": [
+    1028,
+    749
+  ],
+  "display": {
+    "width": 1440,
+    "height": 900,
+    "dpi": 96,
+    "refresh_hz": 64
+  },
+  "renderer": "hardware Windows Graphics Capture",
+  "comparison": {
+    "max_channel_delta": 8,
+    "client_pixels": 769972,
+    "max_changed_percent": 0.5,
+    "changed_pixels": {
+      "before": 0,
+      "opening": 1364,
+      "open": 0
+    },
+    "opening_changed_percent": 0.1771492989355457
+  },
+  "stages": {
+    "before": {
+      "first": {
+        "sha256": "774d7551a26e45b2eff940953e68aec6c1a270ed5c5f734c468612600f6cbcd4",
+        "archive_path": "sheet-close/before-captured-client.png"
+      },
+      "repeat": {
+        "sha256": "774d7551a26e45b2eff940953e68aec6c1a270ed5c5f734c468612600f6cbcd4",
+        "archive_path": "sheet-close/before-captured-client.png"
+      }
+    },
+    "opening": {
+      "first": {
+        "sha256": "ac0ab974f27ad034526dca9caf13f0d5c15913edd16356124d231b2205db596b",
+        "raw_frames_archive_path": "sheet-close/opening-frames.bgra.gz",
+        "timestamps_archive_path": "sheet-close/opening-pts.csv",
+        "representation": "full client PNG decoded from the selected original WGC frame"
+      },
+      "repeat": {
+        "sha256": "a94e00a25751f99a69a6e4367920bd6fc7aae7adb977de78c7eff745e9a7c6e2",
+        "raw_frames_archive_path": "sheet-close/opening-frames.bgra.gz",
+        "timestamps_archive_path": "sheet-close/opening-pts.csv",
+        "representation": "full client PNG decoded from the selected original WGC frame"
+      }
+    },
+    "open": {
+      "first": {
+        "sha256": "29c564798cdab6aee7280dfb8a27e354d12212c05821fd01037006aad983c753",
+        "archive_path": "sheet-close/open-captured-client.png"
+      },
+      "repeat": {
+        "sha256": "29c564798cdab6aee7280dfb8a27e354d12212c05821fd01037006aad983c753",
+        "archive_path": "sheet-close/open-captured-client.png"
+      }
+    }
+  }
+}
