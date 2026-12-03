@@ -1,0 +1,325 @@
+{
+  "publication_base": "a2d044b727a6fb53113f2413b06ef009e6984506",
+  "native_runs": [
+    {
+      "platform": "linux",
+      "run": 47129617221,
+      "artifact": 15739106582,
+      "artifact_sha256": "c48e25d6b66d70dba67c05290f8fb46f8af0e154a76749171dbe78be9ebe357e",
+      "source": "427be3c87df38ba7a8c4a467d74b7dd996fe5ed7",
+      "baseline": "c86b39250412363bf413f710c208d21d159e7fd6"
+    },
+    {
+      "platform": "linux",
+      "run": 47134884536,
+      "artifact": 15739349474,
+      "artifact_sha256": "a93863d82083672d99023b1a4d32bc743a8c0f74955709df19df9fb3ab4e80cb",
+      "source": "11f0449abc7ea34f95ddde918ce44ebf108f118b",
+      "baseline": "c86b39250412363bf413f710c208d21d159e7fd6"
+    },
+    {
+      "platform": "windows",
+      "run": 47138266530,
+      "artifact": 15746143036,
+      "artifact_sha256": "d925eecd851efe2c1c5445f6fbaf87de3b23e50683307984afa596eda29577d6",
+      "source": "11f0449abc7ea34f95ddde918ce44ebf108f118b",
+      "baseline": "c86b39250412363bf413f710c208d21d159e7fd6"
+    },
+    {
+      "platform": "android",
+      "run": 47138267169,
+      "artifact": 15744947763,
+      "artifact_sha256": "baa2c0f4865fa9b1ffc43c0dd8fbe503d3eb0977590c0ed898881b8696c1ab8e",
+      "source": "11f0449abc7ea34f95ddde918ce44ebf108f118b",
+      "baseline": "c86b39250412363bf413f710c208d21d159e7fd6"
+    },
+    {
+      "platform": "ios",
+      "run": 47138267201,
+      "artifact": 15747711179,
+      "artifact_sha256": "91c7a6fd3450265689cee21eae862c26583a194a05dde3ecf0d9999d8a6cd8cb",
+      "source": "11f0449abc7ea34f95ddde918ce44ebf108f118b",
+      "baseline": "c86b39250412363bf413f710c208d21d159e7fd6"
+    },
+    {
+      "platform": "android",
+      "run": 47157139847,
+      "artifact": 15754797109,
+      "artifact_sha256": "3ae278fb7154429889d3f771a3fa6ee218cfd38c54aed0466f77645e267eb8ce",
+      "source": "5e1281fb1920ec8780e2f1326d3262c49c88e0ad",
+      "baseline": "c86b39250412363bf413f710c208d21d159e7fd6"
+    }
+  ],
+  "first_capture_pairs": [
+    {
+      "name": "combobox-filtered-phone-dark",
+      "platform": "android",
+      "source": "5e1281fb1920ec8780e2f1326d3262c49c88e0ad",
+      "baseline": "c86b39250412363bf413f710c208d21d159e7fd6",
+      "first": {
+        "run": 47157139847,
+        "artifact": 15754797109,
+        "artifact_sha256": "3ae278fb7154429889d3f771a3fa6ee218cfd38c54aed0466f77645e267eb8ce"
+      },
+      "independent": {
+        "run": 47162467272,
+        "artifact": 15754263834,
+        "artifact_sha256": "4e0c1e8dcebc612f49af5007bb4c18d47d21cdd34cfa92379f994fa6985fc330"
+      },
+      "failed_repeat": {
+        "path": "repeat/combobox-filtered-phone-dark.png",
+        "sha256": "33982cc2746a26799d0fbb34b5eb4113c1ed6b1c26c8405847c474925b0a47dc",
+        "differing_pixels": 215,
+        "bounds": [
+          189,
+          1178,
+          194,
+          1221
+        ]
+      },
+      "light_independent_first_difference": {
+        "path": "actual/combobox-filtered-phone-light.png",
+        "sha256": "36e80e70ac5ff76c82bdb468a31aa456bbb44c717ffce83ee1a9e6d9c3b985ce",
+        "differing_pixels": 215,
+        "bounds": [
+          189,
+          1178,
+          194,
+          1221
+        ]
+      },
+      "published_sha256": "12d0d2186febb95eaf9227c2669726560a0be2f874a918118887d960f65317f3"
+    }
+  ],
+  "native": [
+    {
+      "platform": "android",
+      "case": "combobox/default/filtered",
+      "theme": "dark",
+      "path": "android/combobox/combobox-filtered-phone-dark.png",
+      "sha256": "12d0d2186febb95eaf9227c2669726560a0be2f874a918118887d960f65317f3",
+      "run": 47157139847
+    },
+    {
+      "platform": "android",
+      "case": "combobox/default/filtered",
+      "theme": "light",
+      "path": "android/combobox/combobox-filtered-phone-light.png",
+      "sha256": "b511421d375e04a1d45c8fd6eb4626266934f074396ac2afa5ae474ac38c4ff5",
+      "run": 47157139847
+    },
+    {
+      "platform": "android",
+      "case": "input-group/button/search-submitted",
+      "theme": "dark",
+      "path": "android/input-group/input-group-search-submitted-phone-dark.png",
+      "sha256": "ce7cf0a9f0ff1170510fdad57d4487a162a0b4f598045eb314b7eafade4b7c38",
+      "run": 47157139847
+    },
+    {
+      "platform": "android",
+      "case": "input-group/button/search-submitted",
+      "theme": "light",
+      "path": "android/input-group/input-group-search-submitted-phone-light.png",
+      "sha256": "134fc4bc828680440f0e9e51df47d00140cc174a4c63501e4c556fc962472db0",
+      "run": 47157139847
+    },
+    {
+      "platform": "android",
+      "case": "input-otp/controlled/edited",
+      "theme": "dark",
+      "path": "android/input-otp/input-otp-controlled-edited-phone-dark.png",
+      "sha256": "baf18061e2492b03fa50e9cf7dfa3e40661d2099db6c6ec2a0abb1e24598bbad",
+      "run": 47138267169
+    },
+    {
+      "platform": "android",
+      "case": "input-otp/controlled/edited",
+      "theme": "light",
+      "path": "android/input-otp/input-otp-controlled-edited-phone-light.png",
+      "sha256": "79a8b64dec3880940002248320841d9c7e9b2c855e3c043ff3c1eb02f0ca5867",
+      "run": 47138267169
+    },
+    {
+      "platform": "ios",
+      "case": "input-otp/controlled/edited",
+      "theme": "dark",
+      "path": "ios/input-otp/input-otp-controlled-edited-phone-dark.png",
+      "sha256": "3e909c08168b2ae1717f7163c5412b961ade02fb1bca91f6a2a880b81b202480",
+      "run": 47138267201
+    },
+    {
+      "platform": "ios",
+      "case": "input-otp/controlled/edited",
+      "theme": "light",
+      "path": "ios/input-otp/input-otp-controlled-edited-phone-light.png",
+      "sha256": "8ef73fc49bcf97e88ab462a89e5f0280d27d4538c065ad2fb1a7cd378f47fbd1",
+      "run": 47138267201
+    },
+    {
+      "platform": "linux",
+      "case": "combobox/default/filtered",
+      "theme": "dark",
+      "path": "linux/combobox/combobox-filtered-desktop-dark.png",
+      "sha256": "eda6a254f9229c3af6bc73518df84735ef5321a1789fe60a89931ccc10daf9da",
+      "run": 47129617221
+    },
+    {
+      "platform": "linux",
+      "case": "combobox/default/filtered",
+      "theme": "light",
+      "path": "linux/combobox/combobox-filtered-desktop-light.png",
+      "sha256": "c7875b6a77d37aab2c4faafa8e80aba428975703f80534cebfccdd32163bc1ae",
+      "run": 47129617221
+    },
+    {
+      "platform": "linux",
+      "case": "command/default/filtered",
+      "theme": "dark",
+      "path": "linux/command/command-filtered-desktop-dark.png",
+      "sha256": "c4cdaa3610b571398d8283a5dfba5f8f1a23a95a1da602a93cc573a9b7c4b9f0",
+      "run": 47134884536
+    },
+    {
+      "platform": "linux",
+      "case": "command/default/filtered",
+      "theme": "light",
+      "path": "linux/command/command-filtered-desktop-light.png",
+      "sha256": "713821286177c416c07bb3f29fb111de7f772f76289676f8b1057024158a0336",
+      "run": 47134884536
+    },
+    {
+      "platform": "linux",
+      "case": "input-group/button/search-submitted",
+      "theme": "dark",
+      "path": "linux/input-group/input-group-search-submitted-desktop-dark.png",
+      "sha256": "f07f4f6c44f0f6235a48c04c87f79303449356b2f4d1eaff37ac25e3556bd21f",
+      "run": 47134884536
+    },
+    {
+      "platform": "linux",
+      "case": "input-group/button/search-submitted",
+      "theme": "light",
+      "path": "linux/input-group/input-group-search-submitted-desktop-light.png",
+      "sha256": "d20860573536992944319e86aa89326b676b0e2be10be574e506f627e5aaaaab",
+      "run": 47134884536
+    },
+    {
+      "platform": "linux",
+      "case": "input-otp/controlled/edited",
+      "theme": "dark",
+      "path": "linux/input-otp/input-otp-controlled-edited-desktop-dark.png",
+      "sha256": "94aee3bb36c84878c2aa73469029ec035c9a24d383563aabbabd29e08bcdf803",
+      "run": 47129617221
+    },
+    {
+      "platform": "linux",
+      "case": "input-otp/controlled/edited",
+      "theme": "light",
+      "path": "linux/input-otp/input-otp-controlled-edited-desktop-light.png",
+      "sha256": "43864633569c9fd06d4c77b002522f01d860d29b1a4d89c30739d7b4b5721dbc",
+      "run": 47129617221
+    },
+    {
+      "platform": "windows",
+      "case": "combobox/default/filtered",
+      "theme": "dark",
+      "path": "windows/combobox/combobox-filtered-desktop-dark.png",
+      "sha256": "da2c79d461b3aacd312224b565352c73ff0d0e6415dca77bbd43189f976cbf16",
+      "run": 47138266530
+    },
+    {
+      "platform": "windows",
+      "case": "combobox/default/filtered",
+      "theme": "light",
+      "path": "windows/combobox/combobox-filtered-desktop-light.png",
+      "sha256": "5516a96fdb5c10286045b410719f3718dfd72cf86044abc0603dcb192c399519",
+      "run": 47138266530
+    },
+    {
+      "platform": "windows",
+      "case": "command/default/filtered",
+      "theme": "dark",
+      "path": "windows/command/command-filtered-desktop-dark.png",
+      "sha256": "29aa9b31ea50e88037f090c0fa7f26e1cf9a21ad7cb42828feee8c9f85a25287",
+      "run": 47138266530
+    },
+    {
+      "platform": "windows",
+      "case": "command/default/filtered",
+      "theme": "light",
+      "path": "windows/command/command-filtered-desktop-light.png",
+      "sha256": "46e73fca0204220a9f5a348e1bf53ce2e21ec8f311342aa13e2aa1fd9e38a40b",
+      "run": 47138266530
+    },
+    {
+      "platform": "windows",
+      "case": "input-group/button/search-submitted",
+      "theme": "dark",
+      "path": "windows/input-group/input-group-search-submitted-desktop-dark.png",
+      "sha256": "d72d79363c87175b43759b2f9f3c2e5e7a7f29e7ec077b3c48183f1a55c4807f",
+      "run": 47138266530
+    },
+    {
+      "platform": "windows",
+      "case": "input-group/button/search-submitted",
+      "theme": "light",
+      "path": "windows/input-group/input-group-search-submitted-desktop-light.png",
+      "sha256": "bf3f4d790ff644dff2f7498be5c4b35d2139a5098823d8ab0b9d2852ef2c4480",
+      "run": 47138266530
+    },
+    {
+      "platform": "windows",
+      "case": "input-otp/controlled/edited",
+      "theme": "dark",
+      "path": "windows/input-otp/input-otp-controlled-edited-desktop-dark.png",
+      "sha256": "f0039a6c84fcd37078111b7b8d4d22d238e2c15c3f6b3d3ef5e7f7427ae2807a",
+      "run": 47138266530
+    },
+    {
+      "platform": "windows",
+      "case": "input-otp/controlled/edited",
+      "theme": "light",
+      "path": "windows/input-otp/input-otp-controlled-edited-desktop-light.png",
+      "sha256": "0be0893edc42e0d70647033f6775bec85067e8cc2bcb9e98e6517ee271f2234c",
+      "run": 47138266530
+    }
+  ],
+  "shadcn_run": {
+    "run": 47152390443,
+    "artifact": 15750412966,
+    "artifact_sha256": "2294a8214d40130b9a8a61bb40bb36275fe6d3bddd4ba7b0c5a4448b6fb92a6e",
+    "source": "9724857018e561e20c75817778afb910269d02e4",
+    "upstream_revision": "0e5b2e621a9ee4cf6a604bbe6c5c0d5b70561eb4"
+  },
+  "upstream": [
+    {
+      "state": "combobox-filtered",
+      "theme": "dark",
+      "path": "fixtures/native-search/shadcn/combobox-filtered-dark.png",
+      "repeat": "fixtures/native-search/shadcn/combobox-filtered-dark-repeat.png",
+      "sha256": "6e52674010e7656ea139e6b7c77c6bbbd8aa5333fd89a28e78f2626cef164721"
+    },
+    {
+      "state": "combobox-filtered",
+      "theme": "light",
+      "path": "fixtures/native-search/shadcn/combobox-filtered-light.png",
+      "repeat": "fixtures/native-search/shadcn/combobox-filtered-light-repeat.png",
+      "sha256": "53f7905121896705676e00548207614e8d924ab523d05b6ab51b7b88474c4cf0"
+    },
+    {
+      "state": "input-otp-controlled-edited",
+      "theme": "dark",
+      "path": "fixtures/native-search/shadcn/input-otp-controlled-edited-dark.png",
+      "repeat": "fixtures/native-search/shadcn/input-otp-controlled-edited-dark-repeat.png",
+      "sha256": "2a6ed946f0bc8099cf70fbc51da7e21c83e1ea6839e19c8129fa344abbe879c8"
+    },
+    {
+      "state": "input-otp-controlled-edited",
+      "theme": "light",
+      "path": "fixtures/native-search/shadcn/input-otp-controlled-edited-light.png",
+      "repeat": "fixtures/native-search/shadcn/input-otp-controlled-edited-light-repeat.png",
+      "sha256": "9f7d3206c65f64f2abcdebc2274481b20cf42d828bde06fc5d3be0f4e3d2234a"
+    }
+  ]
+}

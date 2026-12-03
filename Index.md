@@ -35,3 +35,7 @@
 [独立组件夹具 · 原生组件状态](./fixtures/native-components/Index.md)
 
 [独立组件夹具 · 原生浮层与滚动](./fixtures/native-surfaces/Index.md)
+
+[独立组件夹具 · 原生搜索与验证码](./fixtures/native-search/Index.md)
+
+[独立组件夹具 · 原生组件细节](./fixtures/native-details/Index.md)
