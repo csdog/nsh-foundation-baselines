@@ -6,14 +6,14 @@
 
 | 平台 | 原图尺寸 | 用例 | 浅色原图 | 深色原图 |
 | --- | --- | --- | --- | --- |
-| Linux | 384×480 | 未选中 | [浅色](../../linux/checkbox-unchecked-desktop-light.png) | [深色](../../linux/checkbox-unchecked-desktop-dark.png) |
-| Linux | 384×480 | 禁用 | [浅色](../../linux/checkbox-disabled-desktop-light.png) | [深色](../../linux/checkbox-disabled-desktop-dark.png) |
-| Windows | 384×480 | 未选中 | [浅色](../../windows/checkbox-unchecked-desktop-light.png) | [深色](../../windows/checkbox-unchecked-desktop-dark.png) |
-| Windows | 384×480 | 禁用 | [浅色](../../windows/checkbox-disabled-desktop-light.png) | [深色](../../windows/checkbox-disabled-desktop-dark.png) |
-| Android | 1080×2400 | 未选中 | [浅色](../../android/checkbox-unchecked-phone-light.png) | [深色](../../android/checkbox-unchecked-phone-dark.png) |
-| Android | 1080×2400 | 禁用 | [浅色](../../android/checkbox-disabled-phone-light.png) | [深色](../../android/checkbox-disabled-phone-dark.png) |
-| iOS | 1320×2868 | 未选中 | [浅色](../../ios/checkbox-unchecked-phone-light.png) | [深色](../../ios/checkbox-unchecked-phone-dark.png) |
-| iOS | 1320×2868 | 禁用 | [浅色](../../ios/checkbox-disabled-phone-light.png) | [深色](../../ios/checkbox-disabled-phone-dark.png) |
+| Linux | 384×480 | 未选中 | [浅色](../../linux/checkbox/checkbox-unchecked-desktop-light.png) | [深色](../../linux/checkbox/checkbox-unchecked-desktop-dark.png) |
+| Linux | 384×480 | 禁用 | [浅色](../../linux/checkbox/checkbox-disabled-desktop-light.png) | [深色](../../linux/checkbox/checkbox-disabled-desktop-dark.png) |
+| Windows | 384×480 | 未选中 | [浅色](../../windows/checkbox/checkbox-unchecked-desktop-light.png) | [深色](../../windows/checkbox/checkbox-unchecked-desktop-dark.png) |
+| Windows | 384×480 | 禁用 | [浅色](../../windows/checkbox/checkbox-disabled-desktop-light.png) | [深色](../../windows/checkbox/checkbox-disabled-desktop-dark.png) |
+| Android | 1080×2400 | 未选中 | [浅色](../../android/checkbox/checkbox-unchecked-phone-light.png) | [深色](../../android/checkbox/checkbox-unchecked-phone-dark.png) |
+| Android | 1080×2400 | 禁用 | [浅色](../../android/checkbox/checkbox-disabled-phone-light.png) | [深色](../../android/checkbox/checkbox-disabled-phone-dark.png) |
+| iOS | 1320×2868 | 未选中 | [浅色](../../ios/checkbox/checkbox-unchecked-phone-light.png) | [深色](../../ios/checkbox/checkbox-unchecked-phone-dark.png) |
+| iOS | 1320×2868 | 禁用 | [浅色](../../ios/checkbox/checkbox-disabled-phone-light.png) | [深色](../../ios/checkbox/checkbox-disabled-phone-dark.png) |
 
 四端分别执行两轮原生测试，16 对完整 PNG 逐字节一致。
 

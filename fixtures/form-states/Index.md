@@ -6,12 +6,12 @@
 
 | 用例 | 主题 | Linux | Windows | shadcn Base Nova |
 | --- | --- | --- | --- | --- |
-| Checkbox 键盘焦点 | 浅色 | [原图](../../linux/checkbox-focused-desktop-light.png) | [原图](../../windows/checkbox-focused-desktop-light.png) | [原图](./shadcn/checkbox-focused-light.png) |
-| Checkbox 键盘焦点 | 深色 | [原图](../../linux/checkbox-focused-desktop-dark.png) | [原图](../../windows/checkbox-focused-desktop-dark.png) | [原图](./shadcn/checkbox-focused-dark.png) |
-| Input 禁用 | 浅色 | [原图](../../linux/input-disabled-desktop-light.png) | [原图](../../windows/input-disabled-desktop-light.png) | [原图](./shadcn/input-disabled-light.png) |
-| Input 禁用 | 深色 | [原图](../../linux/input-disabled-desktop-dark.png) | [原图](../../windows/input-disabled-desktop-dark.png) | [原图](./shadcn/input-disabled-dark.png) |
-| Select 键盘焦点 | 浅色 | [原图](../../linux/select-focused-desktop-light.png) | [原图](../../windows/select-focused-desktop-light.png) | [原图](./shadcn/select-focused-light.png) |
-| Select 键盘焦点 | 深色 | [原图](../../linux/select-focused-desktop-dark.png) | [原图](../../windows/select-focused-desktop-dark.png) | [原图](./shadcn/select-focused-dark.png) |
+| Checkbox 键盘焦点 | 浅色 | [原图](../../linux/checkbox/checkbox-focused-desktop-light.png) | [原图](../../windows/checkbox/checkbox-focused-desktop-light.png) | [原图](./shadcn/checkbox-focused-light.png) |
+| Checkbox 键盘焦点 | 深色 | [原图](../../linux/checkbox/checkbox-focused-desktop-dark.png) | [原图](../../windows/checkbox/checkbox-focused-desktop-dark.png) | [原图](./shadcn/checkbox-focused-dark.png) |
+| Input 禁用 | 浅色 | [原图](../../linux/input/input-disabled-desktop-light.png) | [原图](../../windows/input/input-disabled-desktop-light.png) | [原图](./shadcn/input-disabled-light.png) |
+| Input 禁用 | 深色 | [原图](../../linux/input/input-disabled-desktop-dark.png) | [原图](../../windows/input/input-disabled-desktop-dark.png) | [原图](./shadcn/input-disabled-dark.png) |
+| Select 键盘焦点 | 浅色 | [原图](../../linux/select/select-focused-desktop-light.png) | [原图](../../windows/select/select-focused-desktop-light.png) | [原图](./shadcn/select-focused-light.png) |
+| Select 键盘焦点 | 深色 | [原图](../../linux/select/select-focused-desktop-dark.png) | [原图](../../windows/select/select-focused-desktop-dark.png) | [原图](./shadcn/select-focused-dark.png) |
 
 Linux、Windows 各采集两轮，原生端各自的六张原图均逐字节一致。 [Linux](https://github.com/csdog/nsh-foundation/actions/runs/46833051823/artifacts/15581979356) · [Windows](https://github.com/csdog/nsh-foundation/actions/runs/46836433388/artifacts/15584267423)
 
@@ -21,10 +21,10 @@ Android 和 iOS 分别保留 1080×2400 和 1320×2868 的原始应用画布。�
 
 | 平台 | 用例 | 浅色 | 深色 | 采集证据 |
 | --- | --- | --- | --- | --- |
-| Android | Input 禁用 | [原图](../../android/input-disabled-phone-light.png) | [原图](../../android/input-disabled-phone-dark.png) | [浅色采集](https://github.com/csdog/nsh-foundation/actions/runs/46838873997/artifacts/15583713676) · [深色修订](https://github.com/csdog/nsh-foundation/actions/runs/46885707595/artifacts/15608174701) |
-| Android | Select 触屏展开 | [原图](../../android/select-touch-open-phone-light.png) | [原图](../../android/select-touch-open-phone-dark.png) | [两轮采集](https://github.com/csdog/nsh-foundation/actions/runs/46841918150/artifacts/15585969122) |
-| iOS | Input 禁用 | [原图](../../ios/input-disabled-phone-light.png) | [原图](../../ios/input-disabled-phone-dark.png) | [占位色修订](https://github.com/csdog/nsh-foundation/actions/runs/46889918828/artifacts/15615275239) |
-| iOS | Select 触屏展开 | [原图](../../ios/select-touch-open-phone-light.png) | [原图](../../ios/select-touch-open-phone-dark.png) | [两轮采集](https://github.com/csdog/nsh-foundation/actions/runs/46841925233/artifacts/15589868117) |
+| Android | Input 禁用 | [原图](../../android/input/input-disabled-phone-light.png) | [原图](../../android/input/input-disabled-phone-dark.png) | [浅色采集](https://github.com/csdog/nsh-foundation/actions/runs/46838873997/artifacts/15583713676) · [深色修订](https://github.com/csdog/nsh-foundation/actions/runs/46885707595/artifacts/15608174701) |
+| Android | Select 触屏展开 | [原图](../../android/select/select-touch-open-phone-light.png) | [原图](../../android/select/select-touch-open-phone-dark.png) | [两轮采集](https://github.com/csdog/nsh-foundation/actions/runs/46841918150/artifacts/15585969122) |
+| iOS | Input 禁用 | [原图](../../ios/input/input-disabled-phone-light.png) | [原图](../../ios/input/input-disabled-phone-dark.png) | [占位色修订](https://github.com/csdog/nsh-foundation/actions/runs/46889918828/artifacts/15615275239) |
+| iOS | Select 触屏展开 | [原图](../../ios/select/select-touch-open-phone-light.png) | [原图](../../ios/select/select-touch-open-phone-dark.png) | [两轮采集](https://github.com/csdog/nsh-foundation/actions/runs/46841925233/artifacts/15589868117) |
 
 [原图与来源记录](./review.json)
 
@@ -36,16 +36,16 @@ Linux 空值焦点图显示真实插入光标。Windows 用 Home 收起原生选
 
 | 平台 | 用例 | 浅色 | 深色 | 证据 |
 | --- | --- | --- | --- | --- |
-| Linux | Input 空值 | [原图](../../linux/input-empty-desktop-light.png) | [原图](../../linux/input-empty-desktop-dark.png) | [复拍](https://github.com/csdog/nsh-foundation/actions/runs/46884383018/artifacts/15606741871) |
-| Linux | Input 键盘焦点 | [原图](../../linux/input-focused-desktop-light.png) | [原图](../../linux/input-focused-desktop-dark.png) | [复拍](https://github.com/csdog/nsh-foundation/actions/runs/46884383018/artifacts/15606741871) |
-| Linux | Select 收起占位 | [原图](../../linux/select-placeholder-desktop-light.png) | [原图](../../linux/select-placeholder-desktop-dark.png) | [复拍](https://github.com/csdog/nsh-foundation/actions/runs/46879987631/artifacts/15604585431) |
-| Windows | Input 空值 | [原图](../../windows/input-empty-desktop-light.png) | [原图](../../windows/input-empty-desktop-dark.png) | [复拍](https://github.com/csdog/nsh-foundation/actions/runs/46879987543/artifacts/15603922327) |
-| Windows | Input 键盘焦点 | [原图](../../windows/input-focused-desktop-light.png) | [原图](../../windows/input-focused-desktop-dark.png) | [复拍](https://github.com/csdog/nsh-foundation/actions/runs/46891899417/artifacts/15611569965) |
-| Windows | Select 收起占位 | [原图](../../windows/select-placeholder-desktop-light.png) | [原图](../../windows/select-placeholder-desktop-dark.png) | [复拍](https://github.com/csdog/nsh-foundation/actions/runs/46879987543/artifacts/15603922327) |
-| Android | Input 空值 | [原图](../../android/input-empty-phone-light.png) | [原图](../../android/input-empty-phone-dark.png) | [复拍](https://github.com/csdog/nsh-foundation/actions/runs/46885707595/artifacts/15608174701) |
-| Android | Select 收起占位 | [原图](../../android/select-placeholder-phone-light.png) | [原图](../../android/select-placeholder-phone-dark.png) | [复拍](https://github.com/csdog/nsh-foundation/actions/runs/46879987756/artifacts/15603744382) |
-| iOS | Input 空值 | [原图](../../ios/input-empty-phone-light.png) | [原图](../../ios/input-empty-phone-dark.png) | [复拍](https://github.com/csdog/nsh-foundation/actions/runs/46889918828/artifacts/15615275239) |
-| iOS | Select 收起占位 | [原图](../../ios/select-placeholder-phone-light.png) | [原图](../../ios/select-placeholder-phone-dark.png) | [复拍](https://github.com/csdog/nsh-foundation/actions/runs/46879987334/artifacts/15607848697) |
+| Linux | Input 空值 | [原图](../../linux/input/input-empty-desktop-light.png) | [原图](../../linux/input/input-empty-desktop-dark.png) | [复拍](https://github.com/csdog/nsh-foundation/actions/runs/46884383018/artifacts/15606741871) |
+| Linux | Input 键盘焦点 | [原图](../../linux/input/input-focused-desktop-light.png) | [原图](../../linux/input/input-focused-desktop-dark.png) | [复拍](https://github.com/csdog/nsh-foundation/actions/runs/46884383018/artifacts/15606741871) |
+| Linux | Select 收起占位 | [原图](../../linux/select/select-placeholder-desktop-light.png) | [原图](../../linux/select/select-placeholder-desktop-dark.png) | [复拍](https://github.com/csdog/nsh-foundation/actions/runs/46879987631/artifacts/15604585431) |
+| Windows | Input 空值 | [原图](../../windows/input/input-empty-desktop-light.png) | [原图](../../windows/input/input-empty-desktop-dark.png) | [复拍](https://github.com/csdog/nsh-foundation/actions/runs/46879987543/artifacts/15603922327) |
+| Windows | Input 键盘焦点 | [原图](../../windows/input/input-focused-desktop-light.png) | [原图](../../windows/input/input-focused-desktop-dark.png) | [复拍](https://github.com/csdog/nsh-foundation/actions/runs/46891899417/artifacts/15611569965) |
+| Windows | Select 收起占位 | [原图](../../windows/select/select-placeholder-desktop-light.png) | [原图](../../windows/select/select-placeholder-desktop-dark.png) | [复拍](https://github.com/csdog/nsh-foundation/actions/runs/46879987543/artifacts/15603922327) |
+| Android | Input 空值 | [原图](../../android/input/input-empty-phone-light.png) | [原图](../../android/input/input-empty-phone-dark.png) | [复拍](https://github.com/csdog/nsh-foundation/actions/runs/46885707595/artifacts/15608174701) |
+| Android | Select 收起占位 | [原图](../../android/select/select-placeholder-phone-light.png) | [原图](../../android/select/select-placeholder-phone-dark.png) | [复拍](https://github.com/csdog/nsh-foundation/actions/runs/46879987756/artifacts/15603744382) |
+| iOS | Input 空值 | [原图](../../ios/input/input-empty-phone-light.png) | [原图](../../ios/input/input-empty-phone-dark.png) | [复拍](https://github.com/csdog/nsh-foundation/actions/runs/46889918828/artifacts/15615275239) |
+| iOS | Select 收起占位 | [原图](../../ios/select/select-placeholder-phone-light.png) | [原图](../../ios/select/select-placeholder-phone-dark.png) | [复拍](https://github.com/csdog/nsh-foundation/actions/runs/46879987334/artifacts/15607848697) |
 
 Android 深色及 iOS 深浅色 Input 的占位文字沿用组件主题色。既有移动基准中的修订仅涉及占位字形。 [完整原图与修订记录](./neutral-and-focus-review.json)
 
@@ -59,11 +59,11 @@ Android 深色及 iOS 深浅色 Input 的占位文字沿用组件主题色。既
 
 | 状态与主题 | Linux | Windows | Android | iOS | shadcn Base Nova |
 | --- | --- | --- | --- | --- | --- |
-| Select 禁用 · 浅色 | [原图](../../linux/select-disabled-desktop-light.png) | [原图](../../windows/select-disabled-desktop-light.png) | [原图](../../android/select-disabled-phone-light.png) | [原图](../../ios/select-disabled-phone-light.png) | [原图](./shadcn/select/select-disabled-light.png) |
-| Select 禁用 · 深色 | [原图](../../linux/select-disabled-desktop-dark.png) | [原图](../../windows/select-disabled-desktop-dark.png) | [原图](../../android/select-disabled-phone-dark.png) | [原图](../../ios/select-disabled-phone-dark.png) | [原图](./shadcn/select/select-disabled-dark.png) |
-| Select 错误 · 浅色 | [原图](../../linux/select-invalid-desktop-light.png) | [原图](../../windows/select-invalid-desktop-light.png) | [原图](../../android/select-invalid-phone-light.png) | [原图](../../ios/select-invalid-phone-light.png) | [原图](./shadcn/select/select-invalid-light.png) |
-| Select 错误 · 深色 | [原图](../../linux/select-invalid-desktop-dark.png) | [原图](../../windows/select-invalid-desktop-dark.png) | [原图](../../android/select-invalid-phone-dark.png) | [原图](../../ios/select-invalid-phone-dark.png) | [原图](./shadcn/select/select-invalid-dark.png) |
+| Select 禁用 · 浅色 | [原图](../../linux/select/select-disabled-desktop-light.png) | [原图](../../windows/select/select-disabled-desktop-light.png) | [原图](../../android/select/select-disabled-phone-light.png) | [原图](../../ios/select/select-disabled-phone-light.png) | [原图](./shadcn/select/select-disabled-light.png) |
+| Select 禁用 · 深色 | [原图](../../linux/select/select-disabled-desktop-dark.png) | [原图](../../windows/select/select-disabled-desktop-dark.png) | [原图](../../android/select/select-disabled-phone-dark.png) | [原图](../../ios/select/select-disabled-phone-dark.png) | [原图](./shadcn/select/select-disabled-dark.png) |
+| Select 错误 · 浅色 | [原图](../../linux/select/select-invalid-desktop-light.png) | [原图](../../windows/select/select-invalid-desktop-light.png) | [原图](../../android/select/select-invalid-phone-light.png) | [原图](../../ios/select/select-invalid-phone-light.png) | [原图](./shadcn/select/select-invalid-light.png) |
+| Select 错误 · 深色 | [原图](../../linux/select/select-invalid-desktop-dark.png) | [原图](../../windows/select/select-invalid-desktop-dark.png) | [原图](../../android/select/select-invalid-phone-dark.png) | [原图](../../ios/select/select-invalid-phone-dark.png) | [原图](./shadcn/select/select-invalid-dark.png) |
 
-iPhone 16 Pro Max 模拟器通过 Tab 聚焦空值 Input，四边出现稳定焦点环，同一输入框随后收到字符 7。浅色与深色各保存一张 1320×2868 原图，经独立复拍逐字节核对。 [浅色原图](../../ios/input-keyboard-focus-ring-phone-light.png) · [深色原图](../../ios/input-keyboard-focus-ring-phone-dark.png)
+iPhone 16 Pro Max 模拟器通过 Tab 聚焦空值 Input，四边出现稳定焦点环，同一输入框随后收到字符 7。浅色与深色各保存一张 1320×2868 原图，经独立复拍逐字节核对。 [浅色原图](../../ios/input/input-keyboard-focus-ring-phone-light.png) · [深色原图](../../ios/input/input-keyboard-focus-ring-phone-dark.png)
 
 [原图来源及验收记录](./select-and-ios-input-review.json) · [上游来源记录](./shadcn/select/provenance.json) · [上游依赖锁](./shadcn/select/package-lock.json)

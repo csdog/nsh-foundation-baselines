@@ -6,17 +6,17 @@
 
 | 平台 | 原图尺寸 | 浅色 | 深色 |
 | --- | --- | --- | --- |
-| Linux | 384×480 | [浅色](../../linux/dialog-standalone-open-desktop-light.png) | [深色](../../linux/dialog-standalone-open-desktop-dark.png) |
-| Windows | 384×480 | [浅色](../../windows/dialog-standalone-open-desktop-light.png) | [深色](../../windows/dialog-standalone-open-desktop-dark.png) |
-| Android | 1080×2400 | [浅色](../../android/dialog-standalone-open-phone-light.png) | [深色](../../android/dialog-standalone-open-phone-dark.png) |
-| iOS | 1320×2868 | [浅色](../../ios/dialog-standalone-open-phone-light.png) | [深色](../../ios/dialog-standalone-open-phone-dark.png) |
+| Linux | 384×480 | [浅色](../../linux/dialog/dialog-standalone-open-desktop-light.png) | [深色](../../linux/dialog/dialog-standalone-open-desktop-dark.png) |
+| Windows | 384×480 | [浅色](../../windows/dialog/dialog-standalone-open-desktop-light.png) | [深色](../../windows/dialog/dialog-standalone-open-desktop-dark.png) |
+| Android | 1080×2400 | [浅色](../../android/dialog/dialog-standalone-open-phone-light.png) | [深色](../../android/dialog/dialog-standalone-open-phone-dark.png) |
+| iOS | 1320×2868 | [浅色](../../ios/dialog/dialog-standalone-open-phone-light.png) | [深色](../../ios/dialog/dialog-standalone-open-phone-dark.png) |
 
 ## 桌面归焦
 
 | 平台 | 浅色 | 深色 |
 | --- | --- | --- |
-| Linux | [浅色](../../linux/dialog-standalone-focus-restored-desktop-light.png) | [深色](../../linux/dialog-standalone-focus-restored-desktop-dark.png) |
-| Windows | [浅色](../../windows/dialog-standalone-focus-restored-desktop-light.png) | [深色](../../windows/dialog-standalone-focus-restored-desktop-dark.png) |
+| Linux | [浅色](../../linux/dialog/dialog-standalone-focus-restored-desktop-light.png) | [深色](../../linux/dialog/dialog-standalone-focus-restored-desktop-dark.png) |
+| Windows | [浅色](../../windows/dialog/dialog-standalone-focus-restored-desktop-light.png) | [深色](../../windows/dialog/dialog-standalone-focus-restored-desktop-dark.png) |
 
 shadcn 的 Dialog 展开态和键盘焦点参考使用 720×520 画布，供外观对照。其焦点由 Tab 获得。原生归焦图在 Escape 关闭后、Enter 再打开前采集。
 
