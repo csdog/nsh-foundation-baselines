@@ -1,0 +1,182 @@
+{
+  "schema_version": 1,
+  "status": "reviewed",
+  "component": "switch",
+  "source": {
+    "repository": "csdog/nsh-foundation",
+    "pull_request": 16,
+    "reviewed_revision": "b294644ef22e4be7b44d9b9d8c1004657fad7b41",
+    "merge_revision": "5694d563d8cac3c9297c0402756a62130b0ed6f4"
+  },
+  "capture_baseline": "c3ff03785d1196bc684c8a05e569dd5310bfd583",
+  "platforms": {
+    "linux": {
+      "run": 46992149897,
+      "artifact": 15667132466,
+      "archive_sha256": "b9dc0ef731f9245a654c704aa021af970ff734d541694e5b24d4aff1811e1130",
+      "renderer": "Linux 7.0.0-1018-aws · default device",
+      "tests_per_run": 4,
+      "captures": {
+        "switch-focus-desktop-light.png": {
+          "case": "switch/default/keyboard-focused",
+          "theme": "light",
+          "profile": "desktop",
+          "extent": [
+            384,
+            480
+          ],
+          "raw_sha256": "212a93cb8144b73dce7af14c1078c516c56538177c4ff6d4dc812b4b80f48605",
+          "review_detail": "两次截图像素一致 · 首张基准"
+        },
+        "switch-focus-desktop-dark.png": {
+          "case": "switch/default/keyboard-focused",
+          "theme": "dark",
+          "profile": "desktop",
+          "extent": [
+            384,
+            480
+          ],
+          "raw_sha256": "709bc4756c69631857357430602230608854c9a176d98152d2ba0be268024cb2",
+          "review_detail": "两次截图像素一致 · 首张基准"
+        },
+        "switch-disabled-desktop-light.png": {
+          "case": "switch/disabled/initial",
+          "theme": "light",
+          "profile": "desktop",
+          "extent": [
+            384,
+            480
+          ],
+          "raw_sha256": "09f69a55f30c5feca942e924cd6e14132e5e4d26dbbfd482536fbb0c4578157e",
+          "review_detail": "两次截图像素一致 · 首张基准"
+        },
+        "switch-disabled-desktop-dark.png": {
+          "case": "switch/disabled/initial",
+          "theme": "dark",
+          "profile": "desktop",
+          "extent": [
+            384,
+            480
+          ],
+          "raw_sha256": "103bca38d88d247502efe69315f22e3fc3edc5e7cd01dc6f98dda302887ff1ec",
+          "review_detail": "两次截图像素一致 · 首张基准"
+        }
+      }
+    },
+    "windows": {
+      "run": 46992150376,
+      "artifact": 15668556665,
+      "archive_sha256": "f2ba8aab991688ba809600bc6177db667a2a663a69884c1bf0273dbd5fb28a1d",
+      "renderer": "Windows 2025Server · default device",
+      "tests_per_run": 4,
+      "captures": {
+        "switch-focus-desktop-light.png": {
+          "case": "switch/default/keyboard-focused",
+          "theme": "light",
+          "profile": "desktop",
+          "extent": [
+            384,
+            480
+          ],
+          "raw_sha256": "c6401ac44ac327b72a08a4ad1fcdba1aa2a66b034ebf9a719016db1831513462",
+          "review_detail": "两次截图像素一致 · 首张基准"
+        },
+        "switch-focus-desktop-dark.png": {
+          "case": "switch/default/keyboard-focused",
+          "theme": "dark",
+          "profile": "desktop",
+          "extent": [
+            384,
+            480
+          ],
+          "raw_sha256": "bad093a7f706d9a0634972fc89769d24db906613938020f540830edfb10395dc",
+          "review_detail": "两次截图像素一致 · 首张基准"
+        },
+        "switch-disabled-desktop-light.png": {
+          "case": "switch/disabled/initial",
+          "theme": "light",
+          "profile": "desktop",
+          "extent": [
+            384,
+            480
+          ],
+          "raw_sha256": "5c844f54b0f1970177411eeaaec2110acbe946d67f686e2c30e31bdb5a415dc2",
+          "review_detail": "两次截图像素一致 · 首张基准"
+        },
+        "switch-disabled-desktop-dark.png": {
+          "case": "switch/disabled/initial",
+          "theme": "dark",
+          "profile": "desktop",
+          "extent": [
+            384,
+            480
+          ],
+          "raw_sha256": "fd848074be2670f844e6387c8194d54c6ceeeba818c1f246378df58dc3b40284",
+          "review_detail": "两次截图像素一致 · 首张基准"
+        }
+      }
+    },
+    "android": {
+      "run": 46992149917,
+      "artifact": 15664919011,
+      "archive_sha256": "891a78f4e42f10fd5b1156332c9f18fccc5336a36d890b7396c9bf768d55f179",
+      "renderer": "Linux 7.0.0-1020-azure · emulator-5554",
+      "tests_per_run": 2,
+      "captures": {
+        "switch-disabled-phone-light.png": {
+          "case": "switch/disabled/initial",
+          "theme": "light",
+          "profile": "phone",
+          "extent": [
+            1080,
+            2400
+          ],
+          "raw_sha256": "2135b0501fba494ad286bce5e7a12e1ed4988038351e99470abc89459c7c878a",
+          "review_detail": "两次截图像素一致 · 首张基准"
+        },
+        "switch-disabled-phone-dark.png": {
+          "case": "switch/disabled/initial",
+          "theme": "dark",
+          "profile": "phone",
+          "extent": [
+            1080,
+            2400
+          ],
+          "raw_sha256": "a0c6fef2c7b273c5355a2abfc0449479643983d1faec3d86e53ba0a68f78e0a3",
+          "review_detail": "两次截图像素一致 · 首张基准"
+        }
+      }
+    },
+    "ios": {
+      "run": 46992150337,
+      "artifact": 15668012509,
+      "archive_sha256": "7b63298d2f8153a51447db2e0af5499e4eb3fe388dc102b54ebad1cb0008aadd",
+      "renderer": "Darwin 24.6.0 · iPhone 16 Pro Max",
+      "tests_per_run": 2,
+      "captures": {
+        "switch-disabled-phone-light.png": {
+          "case": "switch/disabled/initial",
+          "theme": "light",
+          "profile": "phone",
+          "extent": [
+            1320,
+            2868
+          ],
+          "raw_sha256": "7fdc9847606f8278d0f1557044d3c722c87c5a57791d1b80d4939d1aaf46db71",
+          "review_detail": "两次截图像素一致 · 首张基准"
+        },
+        "switch-disabled-phone-dark.png": {
+          "case": "switch/disabled/initial",
+          "theme": "dark",
+          "profile": "phone",
+          "extent": [
+            1320,
+            2868
+          ],
+          "raw_sha256": "33274d12db7a3f06392dec40d4565ed70f3e0057aa5f76d4007fd331a22fd736",
+          "review_detail": "两次截图像素一致 · 首张基准"
+        }
+      }
+    }
+  }
+}
