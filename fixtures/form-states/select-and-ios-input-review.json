@@ -1,0 +1,356 @@
+{
+  "capture_source": "3d7f94d138093b15c02495f69960783e028c9128",
+  "capture_baseline": "25cc362b343b994c8651189b5ea984284871a88f",
+  "platforms": {
+    "linux": {
+      "run": {
+        "platform": "linux",
+        "mode": "review",
+        "checkout": "3d7f94d138093b15c02495f69960783e028c9128",
+        "baseline": "25cc362b343b994c8651189b5ea984284871a88f",
+        "shadcn": "3d48a3317291a3d33ae3102542b3120973aad043",
+        "renderer": "Linux 7.0.0-1020-azure · default device",
+        "build": ""
+      },
+      "archive_sha256": "63c77f53f7c578c1bc008f114f3f4c81f52316de06b78df2d11dcd931f94a218",
+      "native_passes": 8,
+      "captures": {
+        "select-disabled-desktop-light.png": {
+          "case": "select/disabled/initial",
+          "theme": "light",
+          "profile": "desktop",
+          "extent": [
+            384,
+            480
+          ],
+          "raw_sha256": "ffc67140096428c7e0b9240f6ae3ca5cd825ca6675163010fe86753ded92245d"
+        },
+        "select-disabled-desktop-dark.png": {
+          "case": "select/disabled/initial",
+          "theme": "dark",
+          "profile": "desktop",
+          "extent": [
+            384,
+            480
+          ],
+          "raw_sha256": "3d6b2463bbdc11246cb6c7c2ac50058cfecaf0072e0b6e528f974c21769c42eb"
+        },
+        "select-invalid-desktop-light.png": {
+          "case": "select/invalid/initial",
+          "theme": "light",
+          "profile": "desktop",
+          "extent": [
+            384,
+            480
+          ],
+          "raw_sha256": "a539e64bde04d77715323ae0d49acb097c892e2c52a7f27b5a62b1d698487a39"
+        },
+        "select-invalid-desktop-dark.png": {
+          "case": "select/invalid/initial",
+          "theme": "dark",
+          "profile": "desktop",
+          "extent": [
+            384,
+            480
+          ],
+          "raw_sha256": "8be2914cb942f05cb0048adf1f0a66525ea679eaf5db19a43b2053f0f8ae0dbe"
+        }
+      },
+      "source_artifact": "https://github.com/csdog/nsh-foundation/actions/runs/47040608861/artifacts/15689066719"
+    },
+    "windows": {
+      "run": {
+        "platform": "windows",
+        "mode": "review",
+        "checkout": "3d7f94d138093b15c02495f69960783e028c9128",
+        "baseline": "25cc362b343b994c8651189b5ea984284871a88f",
+        "shadcn": "3d48a3317291a3d33ae3102542b3120973aad043",
+        "renderer": "Windows 2025Server · default device",
+        "build": ""
+      },
+      "archive_sha256": "da738fff9052192fd49364aa0e7c439c34a294dc6c620b4d1aa6fefcc5b5e988",
+      "native_passes": 8,
+      "captures": {
+        "select-disabled-desktop-light.png": {
+          "case": "select/disabled/initial",
+          "theme": "light",
+          "profile": "desktop",
+          "extent": [
+            384,
+            480
+          ],
+          "raw_sha256": "9215e4a3bd5c1e1fd918f4d9f107e0d95c2a3ab21dd061f22e148847d1a304d4"
+        },
+        "select-disabled-desktop-dark.png": {
+          "case": "select/disabled/initial",
+          "theme": "dark",
+          "profile": "desktop",
+          "extent": [
+            384,
+            480
+          ],
+          "raw_sha256": "484edd9c84ddbfb175914303e26fe6247750ed23dacb86bb6dcb784906238a45"
+        },
+        "select-invalid-desktop-light.png": {
+          "case": "select/invalid/initial",
+          "theme": "light",
+          "profile": "desktop",
+          "extent": [
+            384,
+            480
+          ],
+          "raw_sha256": "5721534951dc7c3361f6cc60b1ac6f714d94fd1889d1cc1f6349a5c9717010c0"
+        },
+        "select-invalid-desktop-dark.png": {
+          "case": "select/invalid/initial",
+          "theme": "dark",
+          "profile": "desktop",
+          "extent": [
+            384,
+            480
+          ],
+          "raw_sha256": "65f1a73aabb6802aba6cd3dcc18374c9f40079d8131df03bf526ad37ddd2b131"
+        }
+      },
+      "source_artifact": "https://github.com/csdog/nsh-foundation/actions/runs/47040613079/artifacts/15690053994"
+    },
+    "android": {
+      "run": {
+        "platform": "android",
+        "mode": "review",
+        "checkout": "3d7f94d138093b15c02495f69960783e028c9128",
+        "baseline": "25cc362b343b994c8651189b5ea984284871a88f",
+        "shadcn": "3d48a3317291a3d33ae3102542b3120973aad043",
+        "renderer": "Linux 7.0.0-1020-azure · emulator-5554",
+        "build": ""
+      },
+      "archive_sha256": "64e8406a623fe579c04b8d74bf8629f5abe525749c3b7aed696533aa50360aa6",
+      "native_passes": 8,
+      "captures": {
+        "select-disabled-phone-dark.png": {
+          "case": "select/disabled/initial",
+          "theme": "dark",
+          "profile": "phone",
+          "extent": [
+            1080,
+            2400
+          ],
+          "raw_sha256": "2ce03d86b98f911fa8d614be58fd62bdcd9f5785a495b74a1da741f9d93ef43c"
+        },
+        "select-disabled-phone-light.png": {
+          "case": "select/disabled/initial",
+          "theme": "light",
+          "profile": "phone",
+          "extent": [
+            1080,
+            2400
+          ],
+          "raw_sha256": "c7107e146a275d1336a82b787901b9fa98ec3dbb9b8e1b4ccd06f8abbc14ca41"
+        },
+        "select-invalid-phone-dark.png": {
+          "case": "select/invalid/initial",
+          "theme": "dark",
+          "profile": "phone",
+          "extent": [
+            1080,
+            2400
+          ],
+          "raw_sha256": "7743ffca48a3742cdc63316a86a1f35c0aeb21b7e9c00534da2b3cf0e934a94b"
+        },
+        "select-invalid-phone-light.png": {
+          "case": "select/invalid/initial",
+          "theme": "light",
+          "profile": "phone",
+          "extent": [
+            1080,
+            2400
+          ],
+          "raw_sha256": "9b49a4cd5c2576cb4c291d52f0f5db9e8ea343f647efaec914c72fe0ab4e2fcb"
+        }
+      },
+      "workflow_conclusion": "failure",
+      "unqualified_cases": [
+        "input-keyboard-focus-ring-phone-dark",
+        "input-keyboard-focus-ring-phone-light"
+      ],
+      "source_artifact": "https://github.com/csdog/nsh-foundation/actions/runs/47040617450/artifacts/15690010977"
+    },
+    "ios": {
+      "run": {
+        "platform": "ios",
+        "mode": "review",
+        "checkout": "3d7f94d138093b15c02495f69960783e028c9128",
+        "baseline": "25cc362b343b994c8651189b5ea984284871a88f",
+        "shadcn": "3d48a3317291a3d33ae3102542b3120973aad043",
+        "renderer": "Darwin 24.6.0 · iPhone 16 Pro Max",
+        "build": ""
+      },
+      "archive_sha256": "180efdeb2d1a7ea23374b9aa0fc0654c6246356cbf032bbb43642c053ac59e32",
+      "native_passes": 12,
+      "captures": {
+        "select-disabled-phone-light.png": {
+          "case": "select/disabled/initial",
+          "theme": "light",
+          "profile": "phone",
+          "extent": [
+            1320,
+            2868
+          ],
+          "raw_sha256": "02da9a71bd16fcf782326ead3d1d7f8e48b144f4a91a3491655b0a6fec42be11"
+        },
+        "select-disabled-phone-dark.png": {
+          "case": "select/disabled/initial",
+          "theme": "dark",
+          "profile": "phone",
+          "extent": [
+            1320,
+            2868
+          ],
+          "raw_sha256": "f6fd62f09f5eb1739875abe421c340838eaf0f556fee04e14e86ba2099016330"
+        },
+        "select-invalid-phone-light.png": {
+          "case": "select/invalid/initial",
+          "theme": "light",
+          "profile": "phone",
+          "extent": [
+            1320,
+            2868
+          ],
+          "raw_sha256": "7d94a89652e835b64d907aa863646df2fd52df7c5c41ab0f56b0619ad508e510"
+        },
+        "select-invalid-phone-dark.png": {
+          "case": "select/invalid/initial",
+          "theme": "dark",
+          "profile": "phone",
+          "extent": [
+            1320,
+            2868
+          ],
+          "raw_sha256": "93e657c05140d18f12bff7187550ae48b2c83cc3d78c8b1b585ecb2022017ad3"
+        },
+        "input-keyboard-focus-ring-phone-light.png": {
+          "case": "input/basic/keyboard-focused-ring",
+          "theme": "light",
+          "profile": "phone",
+          "extent": [
+            1320,
+            2868
+          ],
+          "raw_sha256": "12998a1d06b7ec72a06e0d52b663f752e71319df99760057e3358dd20a8b18ab"
+        },
+        "input-keyboard-focus-ring-phone-dark.png": {
+          "case": "input/basic/keyboard-focused-ring",
+          "theme": "dark",
+          "profile": "phone",
+          "extent": [
+            1320,
+            2868
+          ],
+          "raw_sha256": "37db08a9c8ef2206b9975a1ca714c26af8e748d8323016fc58a923b2f1890c15"
+        }
+      },
+      "focus_raw_proofs": {
+        "input-keyboard-focus-ring-phone-light": {
+          "actual": {
+            "actual-neutral": "3c69d0196d134e77b3638aea1dd4c07a6abb38927d0d6d08c703b5be935bdf4f",
+            "actual-held": "12998a1d06b7ec72a06e0d52b663f752e71319df99760057e3358dd20a8b18ab",
+            "actual-typed": "2a926af9e183ac7eb65fb867a89076622a4fb4a441db04203d43730d143356f3"
+          },
+          "repeat": {
+            "repeat-neutral": "3c69d0196d134e77b3638aea1dd4c07a6abb38927d0d6d08c703b5be935bdf4f",
+            "repeat-held": "12998a1d06b7ec72a06e0d52b663f752e71319df99760057e3358dd20a8b18ab",
+            "repeat-typed": "2a926af9e183ac7eb65fb867a89076622a4fb4a441db04203d43730d143356f3"
+          }
+        },
+        "input-keyboard-focus-ring-phone-dark": {
+          "actual": {
+            "actual-neutral": "319e51d6ff6a2a3419733bf69c3464d56c73e21e20c20aa6cf38216d5e6e31e0",
+            "actual-held": "37db08a9c8ef2206b9975a1ca714c26af8e748d8323016fc58a923b2f1890c15",
+            "actual-typed": "702d9fa4796b66f279c400c854aa9b51544c70bf62aaf46ce74d9d1fc7ea46b6"
+          },
+          "repeat": {
+            "repeat-neutral": "319e51d6ff6a2a3419733bf69c3464d56c73e21e20c20aa6cf38216d5e6e31e0",
+            "repeat-held": "37db08a9c8ef2206b9975a1ca714c26af8e748d8323016fc58a923b2f1890c15",
+            "repeat-typed": "702d9fa4796b66f279c400c854aa9b51544c70bf62aaf46ce74d9d1fc7ea46b6"
+          }
+        }
+      },
+      "source_artifact": "https://github.com/csdog/nsh-foundation/actions/runs/47040621521/artifacts/15689337808"
+    }
+  },
+  "pending": [],
+  "shadcn_reference": {
+    "archive_sha256": "9158060d502fe4b3f0ae6b19293a9f469fe0b8baeadd6867ef21c49e8ec471b9",
+    "renderer": "151.0.7922.34",
+    "references": [
+      {
+        "case": "select-disabled",
+        "theme": "light",
+        "bounds": {
+          "x": 96,
+          "y": 224,
+          "width": 192,
+          "height": 32
+        },
+        "image": "select-disabled-light.png",
+        "sha256": "f8e2dbe8613c34eee62467f8fe0bb4d0d0c771909ab15839fd5e89c81d7ad04d",
+        "byte_equal": true,
+        "pixel_difference_count": 0
+      },
+      {
+        "case": "select-disabled",
+        "theme": "dark",
+        "bounds": {
+          "x": 96,
+          "y": 224,
+          "width": 192,
+          "height": 32
+        },
+        "image": "select-disabled-dark.png",
+        "sha256": "1ff030a2805d2cadc9769a4f1bc69c279fda747afbf16599226ee59d9e4a4e71",
+        "byte_equal": true,
+        "pixel_difference_count": 0
+      },
+      {
+        "case": "select-invalid",
+        "theme": "light",
+        "bounds": {
+          "x": 96,
+          "y": 221,
+          "width": 192,
+          "height": 32
+        },
+        "image": "select-invalid-light.png",
+        "sha256": "805c68749ee57f66cf9a9fc09ef97b83714f11e658df35c1e10b20f3779a235d",
+        "byte_equal": true,
+        "pixel_difference_count": 0
+      },
+      {
+        "case": "select-invalid",
+        "theme": "dark",
+        "bounds": {
+          "x": 96,
+          "y": 221,
+          "width": 192,
+          "height": 32
+        },
+        "image": "select-invalid-dark.png",
+        "sha256": "ab7467126aebf3479f054945a55b5ee0a6b44549f45e78b73d6c09dfc0efbb8b",
+        "byte_equal": true,
+        "pixel_difference_count": 0
+      }
+    ],
+    "source_artifact": "https://github.com/csdog/nsh-foundation/actions/runs/47040351984/artifacts/15686924291"
+  },
+  "approved_for_publication": true,
+  "integrated_source": "76ca30cd773a13e9bd53626a498e09dc04fb5e55",
+  "integrated_tree": "88d545886985ce2bbd81a945acec349b679d6861",
+  "source_pull_request": "https://github.com/csdog/nsh-foundation/pull/21",
+  "source_web_gate": "https://github.com/csdog/nsh-foundation/actions/runs/47046518432",
+  "source_animation_gate": "https://github.com/csdog/nsh-foundation/actions/runs/47046518703",
+  "android_sheet_only_gate": "https://github.com/csdog/nsh-foundation/actions/runs/47049923283",
+  "qualification_notes": {
+    "android": "The original batch failed for the experimental Input after Tab. Included Select screenshots each passed the native assertions on initial capture and independent repeat. Android Input is excluded.",
+    "ios": "Input evidence covers simulator hardware keyboard routing, before/after focus and held full-size PNGs, and typing into the same empty field."
+  }
+}

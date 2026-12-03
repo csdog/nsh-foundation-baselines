@@ -1,0 +1,460 @@
+{
+  "schemaVersion": 1,
+  "fixtureGroup": "select",
+  "sourceRevision": "0e5b2e621a9ee4cf6a604bbe6c5c0d5b70561eb4",
+  "sourceSha256": {
+    "apps/v4/examples/base/select-disabled.tsx": "c1d45a73f9fc557488d8a0afe2bb0e223e27eafd343eae914bd9e6c7ef302b3a",
+    "apps/v4/examples/base/select-invalid.tsx": "122c65b56c8d31749dd7b3c009d8b10fb571163d6e9ec6dc33fc89a59a37912e",
+    "apps/v4/registry/bases/base/ui/checkbox.tsx": "67d7935d6fd74b026cd464acd0c4f60dd8519667364b4ca2c584c0c486c72f3a",
+    "apps/v4/registry/bases/base/ui/field.tsx": "e7305c507a3f777b0193045fdd5ebfb1c58020d3d8e0821cb9e8d19b203576b9",
+    "apps/v4/registry/bases/base/ui/input.tsx": "00213ec177e4556e69b6680128c18023d859a8e4eaf4106fbcf6abdc4f2c419b",
+    "apps/v4/registry/bases/base/ui/label.tsx": "d11f6ddea1304473d829329f36238c164dbee9fe04c038fd169d70d352b75704",
+    "apps/v4/registry/bases/base/ui/select.tsx": "6348d30035b68867d5efffe9b0b1611718226bef9fdeef9554349d6b98252110",
+    "apps/v4/registry/bases/base/ui/separator.tsx": "9a80ff8c110e0c55489509f4f82ebcc929c0174b59544047147b7134f86a54e7",
+    "apps/v4/app/(app)/(create)/components/icon-placeholder.tsx": "85ce07b817cdb006db9c9f580ade10fafa6e9e87c5a61c57a289c412ccae66b2",
+    "apps/v4/registry/config.ts": "4b93e49cdb39c146a548396511da2c493fcd322acb63140b2f3fe34e27fd0c43",
+    "apps/v4/app/globals.css": "c5e271374236f23bcfd559ce64aaf6b8641ee7276156c0f803dd9cb24277af12",
+    "apps/v4/app/legacy-themes.css": "b53f086328b730f0330d1d0eee6301564811511fa38cdbd3832db55ee3e32f85",
+    "apps/v4/registry/styles/style-nova.css": "fd9803ec398290c306b377a46a769cad0c7ff024bf6a626993c113cacc20f16e",
+    "packages/shadcn/src/tailwind.css": "4c371f7a1ff5d219ae2f7ff28bd256b4346fd546fe46fbae22092e57db2f0fae"
+  },
+  "browser": "151.0.7922.34",
+  "node": "v24.22.3",
+  "style": "base-nova",
+  "iconLibrary": "lucide",
+  "viewport": {
+    "width": 384,
+    "height": 480
+  },
+  "deviceScaleFactor": 1,
+  "locale": "en-US",
+  "reducedMotion": "reduce",
+  "comparison": "upstream visual reference",
+  "dependencies": {
+    "react": "19.2.3",
+    "react-dom": "19.2.3",
+    "@base-ui/react": "1.6.0",
+    "class-variance-authority": "0.7.1",
+    "cn": "0.2.4",
+    "lucide-react": "0.474.0",
+    "tailwindcss": "4.3.0",
+    "@tailwindcss/cli": "4.3.0",
+    "tw-animate-css": "1.4.0",
+    "geist": "1.9.2",
+    "esbuild": "0.25.12",
+    "playwright-core": "1.62.0"
+  },
+  "packageLockSha256": "72226e8d51b97e69f9ace05eefbf31dc24fec94104b02274ab911b4c985bd000",
+  "fontSha256": "3626eba547294501c8a4d662c7d9ea3b49734409a4c5a1ccf12fa86429b1687e",
+  "runnerSha256": "792a39cd543ca549dd09e9c1701d866b633070867916f5f1a015f9f03d4412f5",
+  "captures": [
+    {
+      "case": "select-disabled",
+      "theme": "light",
+      "variant": "disabled",
+      "state": "initial",
+      "example": "https://github.com/shadcn-ui/ui/blob/0e5b2e621a9ee4cf6a604bbe6c5c0d5b70561eb4/apps/v4/examples/base/select-disabled.tsx",
+      "image": "select-disabled-light.png",
+      "sha256": "f8e2dbe8613c34eee62467f8fe0bb4d0d0c771909ab15839fd5e89c81d7ad04d",
+      "repeatImage": "select-disabled-light-repeat.png",
+      "repeatSha256": "f8e2dbe8613c34eee62467f8fe0bb4d0d0c771909ab15839fd5e89c81d7ad04d",
+      "repeatMatches": true,
+      "bounds": {
+        "x": 96,
+        "y": 224,
+        "width": 192,
+        "height": 32
+      },
+      "wrapper": {
+        "x": 96,
+        "y": 224,
+        "width": 192,
+        "height": 32
+      },
+      "repeatBounds": {
+        "x": 96,
+        "y": 224,
+        "width": 192,
+        "height": 32
+      },
+      "repeatWrapper": {
+        "x": 96,
+        "y": 224,
+        "width": 192,
+        "height": 32
+      },
+      "verification": [
+        {
+          "initial": {
+            "value": "Select a fruit",
+            "disabled": true,
+            "expanded": "false",
+            "invalid": null,
+            "focus": {
+              "active": false,
+              "visible": false
+            },
+            "popupVisible": false
+          },
+          "afterClick": {
+            "value": "Select a fruit",
+            "disabled": true,
+            "expanded": "false",
+            "invalid": null,
+            "focus": {
+              "active": false,
+              "visible": false
+            },
+            "popupVisible": false
+          },
+          "afterKeyboard": {
+            "value": "Select a fruit",
+            "disabled": true,
+            "expanded": "false",
+            "invalid": null,
+            "focus": {
+              "active": false,
+              "visible": false
+            },
+            "popupVisible": false
+          }
+        },
+        {
+          "initial": {
+            "value": "Select a fruit",
+            "disabled": true,
+            "expanded": "false",
+            "invalid": null,
+            "focus": {
+              "active": false,
+              "visible": false
+            },
+            "popupVisible": false
+          },
+          "afterClick": {
+            "value": "Select a fruit",
+            "disabled": true,
+            "expanded": "false",
+            "invalid": null,
+            "focus": {
+              "active": false,
+              "visible": false
+            },
+            "popupVisible": false
+          },
+          "afterKeyboard": {
+            "value": "Select a fruit",
+            "disabled": true,
+            "expanded": "false",
+            "invalid": null,
+            "focus": {
+              "active": false,
+              "visible": false
+            },
+            "popupVisible": false
+          }
+        }
+      ]
+    },
+    {
+      "case": "select-disabled",
+      "theme": "dark",
+      "variant": "disabled",
+      "state": "initial",
+      "example": "https://github.com/shadcn-ui/ui/blob/0e5b2e621a9ee4cf6a604bbe6c5c0d5b70561eb4/apps/v4/examples/base/select-disabled.tsx",
+      "image": "select-disabled-dark.png",
+      "sha256": "1ff030a2805d2cadc9769a4f1bc69c279fda747afbf16599226ee59d9e4a4e71",
+      "repeatImage": "select-disabled-dark-repeat.png",
+      "repeatSha256": "1ff030a2805d2cadc9769a4f1bc69c279fda747afbf16599226ee59d9e4a4e71",
+      "repeatMatches": true,
+      "bounds": {
+        "x": 96,
+        "y": 224,
+        "width": 192,
+        "height": 32
+      },
+      "wrapper": {
+        "x": 96,
+        "y": 224,
+        "width": 192,
+        "height": 32
+      },
+      "repeatBounds": {
+        "x": 96,
+        "y": 224,
+        "width": 192,
+        "height": 32
+      },
+      "repeatWrapper": {
+        "x": 96,
+        "y": 224,
+        "width": 192,
+        "height": 32
+      },
+      "verification": [
+        {
+          "initial": {
+            "value": "Select a fruit",
+            "disabled": true,
+            "expanded": "false",
+            "invalid": null,
+            "focus": {
+              "active": false,
+              "visible": false
+            },
+            "popupVisible": false
+          },
+          "afterClick": {
+            "value": "Select a fruit",
+            "disabled": true,
+            "expanded": "false",
+            "invalid": null,
+            "focus": {
+              "active": false,
+              "visible": false
+            },
+            "popupVisible": false
+          },
+          "afterKeyboard": {
+            "value": "Select a fruit",
+            "disabled": true,
+            "expanded": "false",
+            "invalid": null,
+            "focus": {
+              "active": false,
+              "visible": false
+            },
+            "popupVisible": false
+          }
+        },
+        {
+          "initial": {
+            "value": "Select a fruit",
+            "disabled": true,
+            "expanded": "false",
+            "invalid": null,
+            "focus": {
+              "active": false,
+              "visible": false
+            },
+            "popupVisible": false
+          },
+          "afterClick": {
+            "value": "Select a fruit",
+            "disabled": true,
+            "expanded": "false",
+            "invalid": null,
+            "focus": {
+              "active": false,
+              "visible": false
+            },
+            "popupVisible": false
+          },
+          "afterKeyboard": {
+            "value": "Select a fruit",
+            "disabled": true,
+            "expanded": "false",
+            "invalid": null,
+            "focus": {
+              "active": false,
+              "visible": false
+            },
+            "popupVisible": false
+          }
+        }
+      ]
+    },
+    {
+      "case": "select-invalid",
+      "theme": "light",
+      "variant": "invalid",
+      "state": "initial",
+      "example": "https://github.com/shadcn-ui/ui/blob/0e5b2e621a9ee4cf6a604bbe6c5c0d5b70561eb4/apps/v4/examples/base/select-invalid.tsx",
+      "image": "select-invalid-light.png",
+      "sha256": "805c68749ee57f66cf9a9fc09ef97b83714f11e658df35c1e10b20f3779a235d",
+      "repeatImage": "select-invalid-light-repeat.png",
+      "repeatSha256": "805c68749ee57f66cf9a9fc09ef97b83714f11e658df35c1e10b20f3779a235d",
+      "repeatMatches": true,
+      "bounds": {
+        "x": 96,
+        "y": 221,
+        "width": 192,
+        "height": 32
+      },
+      "wrapper": {
+        "x": 96,
+        "y": 199,
+        "width": 192,
+        "height": 82
+      },
+      "repeatBounds": {
+        "x": 96,
+        "y": 221,
+        "width": 192,
+        "height": 32
+      },
+      "repeatWrapper": {
+        "x": 96,
+        "y": 199,
+        "width": 192,
+        "height": 82
+      },
+      "verification": [
+        {
+          "initial": {
+            "value": "Select a fruit",
+            "disabled": false,
+            "expanded": "false",
+            "invalid": "true",
+            "focus": {
+              "active": false,
+              "visible": false
+            },
+            "popupVisible": false,
+            "label": "Fruit",
+            "feedback": "Please select a fruit."
+          },
+          "expandedAfterClick": "true",
+          "afterSelection": {
+            "value": "Banana",
+            "disabled": false,
+            "expanded": "false",
+            "invalid": "true",
+            "focus": {
+              "active": true,
+              "visible": false
+            },
+            "popupVisible": false,
+            "label": "Fruit",
+            "feedback": "Please select a fruit."
+          }
+        },
+        {
+          "initial": {
+            "value": "Select a fruit",
+            "disabled": false,
+            "expanded": "false",
+            "invalid": "true",
+            "focus": {
+              "active": false,
+              "visible": false
+            },
+            "popupVisible": false,
+            "label": "Fruit",
+            "feedback": "Please select a fruit."
+          },
+          "expandedAfterClick": "true",
+          "afterSelection": {
+            "value": "Banana",
+            "disabled": false,
+            "expanded": "false",
+            "invalid": "true",
+            "focus": {
+              "active": true,
+              "visible": false
+            },
+            "popupVisible": false,
+            "label": "Fruit",
+            "feedback": "Please select a fruit."
+          }
+        }
+      ]
+    },
+    {
+      "case": "select-invalid",
+      "theme": "dark",
+      "variant": "invalid",
+      "state": "initial",
+      "example": "https://github.com/shadcn-ui/ui/blob/0e5b2e621a9ee4cf6a604bbe6c5c0d5b70561eb4/apps/v4/examples/base/select-invalid.tsx",
+      "image": "select-invalid-dark.png",
+      "sha256": "ab7467126aebf3479f054945a55b5ee0a6b44549f45e78b73d6c09dfc0efbb8b",
+      "repeatImage": "select-invalid-dark-repeat.png",
+      "repeatSha256": "ab7467126aebf3479f054945a55b5ee0a6b44549f45e78b73d6c09dfc0efbb8b",
+      "repeatMatches": true,
+      "bounds": {
+        "x": 96,
+        "y": 221,
+        "width": 192,
+        "height": 32
+      },
+      "wrapper": {
+        "x": 96,
+        "y": 199,
+        "width": 192,
+        "height": 82
+      },
+      "repeatBounds": {
+        "x": 96,
+        "y": 221,
+        "width": 192,
+        "height": 32
+      },
+      "repeatWrapper": {
+        "x": 96,
+        "y": 199,
+        "width": 192,
+        "height": 82
+      },
+      "verification": [
+        {
+          "initial": {
+            "value": "Select a fruit",
+            "disabled": false,
+            "expanded": "false",
+            "invalid": "true",
+            "focus": {
+              "active": false,
+              "visible": false
+            },
+            "popupVisible": false,
+            "label": "Fruit",
+            "feedback": "Please select a fruit."
+          },
+          "expandedAfterClick": "true",
+          "afterSelection": {
+            "value": "Banana",
+            "disabled": false,
+            "expanded": "false",
+            "invalid": "true",
+            "focus": {
+              "active": true,
+              "visible": false
+            },
+            "popupVisible": false,
+            "label": "Fruit",
+            "feedback": "Please select a fruit."
+          }
+        },
+        {
+          "initial": {
+            "value": "Select a fruit",
+            "disabled": false,
+            "expanded": "false",
+            "invalid": "true",
+            "focus": {
+              "active": false,
+              "visible": false
+            },
+            "popupVisible": false,
+            "label": "Fruit",
+            "feedback": "Please select a fruit."
+          },
+          "expandedAfterClick": "true",
+          "afterSelection": {
+            "value": "Banana",
+            "disabled": false,
+            "expanded": "false",
+            "invalid": "true",
+            "focus": {
+              "active": true,
+              "visible": false
+            },
+            "popupVisible": false,
+            "label": "Fruit",
+            "feedback": "Please select a fruit."
+          }
+        }
+      ]
+    }
+  ]
+}

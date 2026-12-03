@@ -10,3 +10,7 @@
 | 4 | default / open | phone / dark | ![Select dark](../select-touch-open-phone-dark.png) | ![shadcn dark](https://github.com/csdog/shadcn-baselines/raw/3d48a3317291a3d33ae3102542b3120973aad043/select/select-default-open-dark.png) |
 | 5 | default / initial | phone / light | ![Select light](../select-placeholder-phone-light.png) | ![shadcn light](https://github.com/csdog/shadcn-baselines/raw/3d48a3317291a3d33ae3102542b3120973aad043/select/select-default-initial-light.png) |
 | 6 | default / initial | phone / dark | ![Select dark](../select-placeholder-phone-dark.png) | ![shadcn dark](https://github.com/csdog/shadcn-baselines/raw/3d48a3317291a3d33ae3102542b3120973aad043/select/select-default-initial-dark.png) |
+| 7 | disabled / initial | phone / dark | ![Select dark](../select-disabled-phone-dark.png) | — |
+| 8 | disabled / initial | phone / light | ![Select light](../select-disabled-phone-light.png) | — |
+| 9 | invalid / initial | phone / dark | ![Select dark](../select-invalid-phone-dark.png) | — |
+| 10 | invalid / initial | phone / light | ![Select light](../select-invalid-phone-light.png) | — |
