@@ -1,0 +1,763 @@
+{
+  "schemaVersion": 1,
+  "fixtureGroup": "native-components",
+  "sourceRevision": "0e5b2e621a9ee4cf6a604bbe6c5c0d5b70561eb4",
+  "sourceSha256": {
+    "apps/v4/examples/base/collapsible-demo.tsx": "e2087c3fcc44adc3501c6d09589e4f27f5bc084f4d7402e25d606143f9654227",
+    "apps/v4/examples/base/toggle-group-demo.tsx": "05cd86b04d3da9b666433a0d2ac078c2fcfeea004e5133f9235fe6fa8e703ca4",
+    "apps/v4/examples/base/progress-label.tsx": "102789f83117fea9819ae490d57421470f74a1ad0e33d65d6391fd28b9b231e0",
+    "apps/v4/examples/base/alert-dialog-demo.tsx": "4f18add6f4ac6afde2a4c8fb346a4da16694c0e83fc2cb7158a4fafee066bb7a",
+    "apps/v4/examples/base/context-menu-demo.tsx": "cd7a5a9c5e0757cbd8e8d4d98b6085c4f32656b1125c416b53d4650f1ab02419",
+    "apps/v4/examples/base/hover-card-demo.tsx": "4912ae2cda22e25d40b922bf14a0c7eee3ca71906409b95e740a7ebef2558a7a",
+    "apps/v4/registry/bases/base/ui/alert-dialog.tsx": "86a20c2cae7d8a686dded2ca61b84f8c0bb4c9e56cd5f423eddac87827469caf",
+    "apps/v4/registry/bases/base/ui/avatar.tsx": "d9850dc6f9aaccf9f7aab3c730c3aef62b42ef8cd9404b2d7133f771e14a6cbd",
+    "apps/v4/registry/bases/base/ui/button.tsx": "74f982d7ad7a764e3c95a519fc063a671e66ad758ea31dc89d747838e20c2487",
+    "apps/v4/registry/bases/base/ui/collapsible.tsx": "ead4349ff7b01d696ef89294a81d18ee1d3f732321398896462c834ab9b9e065",
+    "apps/v4/registry/bases/base/ui/context-menu.tsx": "e4359306eb2242681388aa1b3a541de49dce46c375db1593f8d3362f6bb023ca",
+    "apps/v4/registry/bases/base/ui/hover-card.tsx": "9c1412f06a968da1a5f7fd6d30d0f615445ac8e48b04fcc40bd70c8dfdfc7cb5",
+    "apps/v4/registry/bases/base/ui/progress.tsx": "00afc4c7f319f5f5e78c5e294250abc656e2f7e2839821b9e086555fbd91cd76",
+    "apps/v4/registry/bases/base/ui/toggle.tsx": "b53df3a8d6ad7ae3853a5e72f8bbf11e39daababfc8b0e369347b355eb9af120",
+    "apps/v4/registry/bases/base/ui/toggle-group.tsx": "2562e00c69ad2ad15e4ce9fdbcf4c9cc42223b7ce7340db0ad3d203f23177c21",
+    "apps/v4/app/(app)/(create)/components/icon-placeholder.tsx": "85ce07b817cdb006db9c9f580ade10fafa6e9e87c5a61c57a289c412ccae66b2",
+    "apps/v4/registry/config.ts": "4b93e49cdb39c146a548396511da2c493fcd322acb63140b2f3fe34e27fd0c43",
+    "apps/v4/app/globals.css": "c5e271374236f23bcfd559ce64aaf6b8641ee7276156c0f803dd9cb24277af12",
+    "apps/v4/app/legacy-themes.css": "b53f086328b730f0330d1d0eee6301564811511fa38cdbd3832db55ee3e32f85",
+    "apps/v4/registry/styles/style-nova.css": "fd9803ec398290c306b377a46a769cad0c7ff024bf6a626993c113cacc20f16e",
+    "packages/shadcn/src/tailwind.css": "4c371f7a1ff5d219ae2f7ff28bd256b4346fd546fe46fbae22092e57db2f0fae"
+  },
+  "browser": "151.0.7922.34",
+  "node": "v24.22.3",
+  "style": "base-nova",
+  "iconLibrary": "lucide",
+  "viewport": {
+    "width": 384,
+    "height": 480
+  },
+  "deviceScaleFactor": 1,
+  "locale": "en-US",
+  "reducedMotion": "reduce",
+  "comparison": "upstream visual reference",
+  "dependencies": {
+    "react": "19.2.3",
+    "react-dom": "19.2.3",
+    "@base-ui/react": "1.6.0",
+    "class-variance-authority": "0.7.1",
+    "cn": "0.2.4",
+    "lucide-react": "0.474.0",
+    "tailwindcss": "4.3.0",
+    "@tailwindcss/cli": "4.3.0",
+    "tw-animate-css": "1.4.0",
+    "geist": "1.9.2",
+    "esbuild": "0.25.12",
+    "playwright-core": "1.62.0"
+  },
+  "packageLockSha256": "72226e8d51b97e69f9ace05eefbf31dc24fec94104b02274ab911b4c985bd000",
+  "fontSha256": "3626eba547294501c8a4d662c7d9ea3b49734409a4c5a1ccf12fa86429b1687e",
+  "runnerSha256": "8cb85ecba48db37f18cf67e639e333a50aa6b571329648017f3718aaa00e1b1d",
+  "captures": [
+    {
+      "case": "collapsible-open",
+      "theme": "light",
+      "variant": "default",
+      "state": "open",
+      "example": "https://github.com/shadcn-ui/ui/blob/0e5b2e621a9ee4cf6a604bbe6c5c0d5b70561eb4/apps/v4/examples/base/collapsible-demo.tsx",
+      "image": "collapsible-open-light.png",
+      "sha256": "7869882753629679af8565c172bec5ca37a1f2b9eb6865d267a3b31d58e8b709",
+      "repeatImage": "collapsible-open-light-repeat.png",
+      "repeatSha256": "7869882753629679af8565c172bec5ca37a1f2b9eb6865d267a3b31d58e8b709",
+      "repeatMatches": true,
+      "bounds": {
+        "x": 17,
+        "y": 221,
+        "width": 350,
+        "height": 124
+      },
+      "wrapper": {
+        "x": 17,
+        "y": 135,
+        "width": 350,
+        "height": 210
+      },
+      "repeatBounds": {
+        "x": 17,
+        "y": 221,
+        "width": 350,
+        "height": 124
+      },
+      "repeatWrapper": {
+        "x": 17,
+        "y": 135,
+        "width": 350,
+        "height": 210
+      },
+      "verification": [
+        {
+          "input": "click",
+          "expanded": true,
+          "afterCapture": {
+            "expanded": false
+          }
+        },
+        {
+          "input": "click",
+          "expanded": true,
+          "afterCapture": {
+            "expanded": false
+          }
+        }
+      ]
+    },
+    {
+      "case": "collapsible-open",
+      "theme": "dark",
+      "variant": "default",
+      "state": "open",
+      "example": "https://github.com/shadcn-ui/ui/blob/0e5b2e621a9ee4cf6a604bbe6c5c0d5b70561eb4/apps/v4/examples/base/collapsible-demo.tsx",
+      "image": "collapsible-open-dark.png",
+      "sha256": "3233edd5a2a641f95f18dc0202a4c14c6807395128d17af27f81e69ff8b6c771",
+      "repeatImage": "collapsible-open-dark-repeat.png",
+      "repeatSha256": "3233edd5a2a641f95f18dc0202a4c14c6807395128d17af27f81e69ff8b6c771",
+      "repeatMatches": true,
+      "bounds": {
+        "x": 17,
+        "y": 221,
+        "width": 350,
+        "height": 124
+      },
+      "wrapper": {
+        "x": 17,
+        "y": 135,
+        "width": 350,
+        "height": 210
+      },
+      "repeatBounds": {
+        "x": 17,
+        "y": 221,
+        "width": 350,
+        "height": 124
+      },
+      "repeatWrapper": {
+        "x": 17,
+        "y": 135,
+        "width": 350,
+        "height": 210
+      },
+      "verification": [
+        {
+          "input": "click",
+          "expanded": true,
+          "afterCapture": {
+            "expanded": false
+          }
+        },
+        {
+          "input": "click",
+          "expanded": true,
+          "afterCapture": {
+            "expanded": false
+          }
+        }
+      ]
+    },
+    {
+      "case": "toggle-group-bold",
+      "theme": "light",
+      "variant": "default",
+      "state": "bold",
+      "example": "https://github.com/shadcn-ui/ui/blob/0e5b2e621a9ee4cf6a604bbe6c5c0d5b70561eb4/apps/v4/examples/base/toggle-group-demo.tsx",
+      "image": "toggle-group-bold-light.png",
+      "sha256": "684af8d3c295593fb9fc09d7d3f553bf5b41b9c8d75b8c13fc5d8e2beaacee3b",
+      "repeatImage": "toggle-group-bold-light-repeat.png",
+      "repeatSha256": "684af8d3c295593fb9fc09d7d3f553bf5b41b9c8d75b8c13fc5d8e2beaacee3b",
+      "repeatMatches": true,
+      "bounds": {
+        "x": 127,
+        "y": 224,
+        "width": 130,
+        "height": 32
+      },
+      "wrapper": {
+        "x": 32,
+        "y": 224,
+        "width": 320,
+        "height": 32
+      },
+      "repeatBounds": {
+        "x": 127,
+        "y": 224,
+        "width": 130,
+        "height": 32
+      },
+      "repeatWrapper": {
+        "x": 32,
+        "y": 224,
+        "width": 320,
+        "height": 32
+      },
+      "verification": [
+        {
+          "input": "click",
+          "pressed": [
+            "true",
+            "false",
+            "false"
+          ],
+          "afterCapture": {
+            "pressed": [
+              "false",
+              "false",
+              "false"
+            ]
+          }
+        },
+        {
+          "input": "click",
+          "pressed": [
+            "true",
+            "false",
+            "false"
+          ],
+          "afterCapture": {
+            "pressed": [
+              "false",
+              "false",
+              "false"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "case": "toggle-group-bold",
+      "theme": "dark",
+      "variant": "default",
+      "state": "bold",
+      "example": "https://github.com/shadcn-ui/ui/blob/0e5b2e621a9ee4cf6a604bbe6c5c0d5b70561eb4/apps/v4/examples/base/toggle-group-demo.tsx",
+      "image": "toggle-group-bold-dark.png",
+      "sha256": "e949a147062a35e273ea5b7de395d5858300c626530bf79522b390572dc2213b",
+      "repeatImage": "toggle-group-bold-dark-repeat.png",
+      "repeatSha256": "e949a147062a35e273ea5b7de395d5858300c626530bf79522b390572dc2213b",
+      "repeatMatches": true,
+      "bounds": {
+        "x": 127,
+        "y": 224,
+        "width": 130,
+        "height": 32
+      },
+      "wrapper": {
+        "x": 32,
+        "y": 224,
+        "width": 320,
+        "height": 32
+      },
+      "repeatBounds": {
+        "x": 127,
+        "y": 224,
+        "width": 130,
+        "height": 32
+      },
+      "repeatWrapper": {
+        "x": 32,
+        "y": 224,
+        "width": 320,
+        "height": 32
+      },
+      "verification": [
+        {
+          "input": "click",
+          "pressed": [
+            "true",
+            "false",
+            "false"
+          ],
+          "afterCapture": {
+            "pressed": [
+              "false",
+              "false",
+              "false"
+            ]
+          }
+        },
+        {
+          "input": "click",
+          "pressed": [
+            "true",
+            "false",
+            "false"
+          ],
+          "afterCapture": {
+            "pressed": [
+              "false",
+              "false",
+              "false"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "case": "progress-label",
+      "theme": "light",
+      "variant": "label",
+      "state": "initial",
+      "example": "https://github.com/shadcn-ui/ui/blob/0e5b2e621a9ee4cf6a604bbe6c5c0d5b70561eb4/apps/v4/examples/base/progress-label.tsx",
+      "image": "progress-label-light.png",
+      "sha256": "c03e8e92db0547ba14971eccf140698c4417af679db574ae9eec86d0d2ab5e89",
+      "repeatImage": "progress-label-light-repeat.png",
+      "repeatSha256": "c03e8e92db0547ba14971eccf140698c4417af679db574ae9eec86d0d2ab5e89",
+      "repeatMatches": true,
+      "bounds": {
+        "x": 16,
+        "y": 222,
+        "width": 352,
+        "height": 36
+      },
+      "wrapper": {
+        "x": 16,
+        "y": 222,
+        "width": 352,
+        "height": 36
+      },
+      "repeatBounds": {
+        "x": 16,
+        "y": 222,
+        "width": 352,
+        "height": 36
+      },
+      "repeatWrapper": {
+        "x": 16,
+        "y": 222,
+        "width": 352,
+        "height": 36
+      },
+      "verification": [
+        {
+          "value": "56",
+          "text": "56%",
+          "fillWidth": 197.109375,
+          "trackWidth": 352,
+          "afterCapture": {
+            "value": "56",
+            "text": "56%",
+            "fillWidth": 197.109375,
+            "trackWidth": 352
+          }
+        },
+        {
+          "value": "56",
+          "text": "56%",
+          "fillWidth": 197.109375,
+          "trackWidth": 352,
+          "afterCapture": {
+            "value": "56",
+            "text": "56%",
+            "fillWidth": 197.109375,
+            "trackWidth": 352
+          }
+        }
+      ]
+    },
+    {
+      "case": "progress-label",
+      "theme": "dark",
+      "variant": "label",
+      "state": "initial",
+      "example": "https://github.com/shadcn-ui/ui/blob/0e5b2e621a9ee4cf6a604bbe6c5c0d5b70561eb4/apps/v4/examples/base/progress-label.tsx",
+      "image": "progress-label-dark.png",
+      "sha256": "5bad8f3bef808fcc42e8b562c8d112b7d0114c83b34db9d51c7801a89f623aee",
+      "repeatImage": "progress-label-dark-repeat.png",
+      "repeatSha256": "5bad8f3bef808fcc42e8b562c8d112b7d0114c83b34db9d51c7801a89f623aee",
+      "repeatMatches": true,
+      "bounds": {
+        "x": 16,
+        "y": 222,
+        "width": 352,
+        "height": 36
+      },
+      "wrapper": {
+        "x": 16,
+        "y": 222,
+        "width": 352,
+        "height": 36
+      },
+      "repeatBounds": {
+        "x": 16,
+        "y": 222,
+        "width": 352,
+        "height": 36
+      },
+      "repeatWrapper": {
+        "x": 16,
+        "y": 222,
+        "width": 352,
+        "height": 36
+      },
+      "verification": [
+        {
+          "value": "56",
+          "text": "56%",
+          "fillWidth": 197.109375,
+          "trackWidth": 352,
+          "afterCapture": {
+            "value": "56",
+            "text": "56%",
+            "fillWidth": 197.109375,
+            "trackWidth": 352
+          }
+        },
+        {
+          "value": "56",
+          "text": "56%",
+          "fillWidth": 197.109375,
+          "trackWidth": 352,
+          "afterCapture": {
+            "value": "56",
+            "text": "56%",
+            "fillWidth": 197.109375,
+            "trackWidth": 352
+          }
+        }
+      ]
+    },
+    {
+      "case": "alert-dialog-standalone-open",
+      "theme": "light",
+      "variant": "default",
+      "state": "open",
+      "example": "https://github.com/shadcn-ui/ui/blob/0e5b2e621a9ee4cf6a604bbe6c5c0d5b70561eb4/apps/v4/examples/base/alert-dialog-demo.tsx",
+      "image": "alert-dialog-standalone-open-light.png",
+      "sha256": "62ecfe72d6cf343b242a8b0bf9d4d652f1b4bd0ddf00e551f94500d6f4369cf3",
+      "repeatImage": "alert-dialog-standalone-open-light-repeat.png",
+      "repeatSha256": "62ecfe72d6cf343b242a8b0bf9d4d652f1b4bd0ddf00e551f94500d6f4369cf3",
+      "repeatMatches": true,
+      "bounds": {
+        "x": 32,
+        "y": 126.5,
+        "width": 320,
+        "height": 227
+      },
+      "wrapper": {
+        "x": 32,
+        "y": 224,
+        "width": 320,
+        "height": 32
+      },
+      "repeatBounds": {
+        "x": 32,
+        "y": 126.5,
+        "width": 320,
+        "height": 227
+      },
+      "repeatWrapper": {
+        "x": 32,
+        "y": 224,
+        "width": 320,
+        "height": 32
+      },
+      "verification": [
+        {
+          "input": "click",
+          "modal": true,
+          "afterCapture": {
+            "dismissedBy": "Cancel"
+          }
+        },
+        {
+          "input": "click",
+          "modal": true,
+          "afterCapture": {
+            "dismissedBy": "Cancel"
+          }
+        }
+      ]
+    },
+    {
+      "case": "alert-dialog-standalone-open",
+      "theme": "dark",
+      "variant": "default",
+      "state": "open",
+      "example": "https://github.com/shadcn-ui/ui/blob/0e5b2e621a9ee4cf6a604bbe6c5c0d5b70561eb4/apps/v4/examples/base/alert-dialog-demo.tsx",
+      "image": "alert-dialog-standalone-open-dark.png",
+      "sha256": "a657fe7ba85216a538cb18a061134e762452801279e4f60b1cc87b63c31d1333",
+      "repeatImage": "alert-dialog-standalone-open-dark-repeat.png",
+      "repeatSha256": "a657fe7ba85216a538cb18a061134e762452801279e4f60b1cc87b63c31d1333",
+      "repeatMatches": true,
+      "bounds": {
+        "x": 32,
+        "y": 126.5,
+        "width": 320,
+        "height": 227
+      },
+      "wrapper": {
+        "x": 32,
+        "y": 224,
+        "width": 320,
+        "height": 32
+      },
+      "repeatBounds": {
+        "x": 32,
+        "y": 126.5,
+        "width": 320,
+        "height": 227
+      },
+      "repeatWrapper": {
+        "x": 32,
+        "y": 224,
+        "width": 320,
+        "height": 32
+      },
+      "verification": [
+        {
+          "input": "click",
+          "modal": true,
+          "afterCapture": {
+            "dismissedBy": "Cancel"
+          }
+        },
+        {
+          "input": "click",
+          "modal": true,
+          "afterCapture": {
+            "dismissedBy": "Cancel"
+          }
+        }
+      ]
+    },
+    {
+      "case": "context-menu-standalone-open",
+      "theme": "light",
+      "variant": "default",
+      "state": "open",
+      "example": "https://github.com/shadcn-ui/ui/blob/0e5b2e621a9ee4cf6a604bbe6c5c0d5b70561eb4/apps/v4/examples/base/context-menu-demo.tsx",
+      "image": "context-menu-standalone-open-light.png",
+      "sha256": "ec0869771824cc0bce1c8e6c389ba384182548470cb58b82b13c3a5d51985239",
+      "repeatImage": "context-menu-standalone-open-light-repeat.png",
+      "repeatSha256": "ec0869771824cc0bce1c8e6c389ba384182548470cb58b82b13c3a5d51985239",
+      "repeatMatches": true,
+      "bounds": {
+        "x": 187,
+        "y": 110,
+        "width": 192,
+        "height": 274
+      },
+      "wrapper": {
+        "x": 32,
+        "y": 16,
+        "width": 320,
+        "height": 180
+      },
+      "repeatBounds": {
+        "x": 187,
+        "y": 110,
+        "width": 192,
+        "height": 274
+      },
+      "repeatWrapper": {
+        "x": 32,
+        "y": 16,
+        "width": 320,
+        "height": 180
+      },
+      "verification": [
+        {
+          "input": "right-click",
+          "triggerBounds": {
+            "x": 32,
+            "y": 16,
+            "width": 320,
+            "height": 180
+          },
+          "forwardDisabled": true,
+          "lastItem": "Colm Tuite",
+          "afterCapture": {
+            "dismissedBy": "Escape"
+          }
+        },
+        {
+          "input": "right-click",
+          "triggerBounds": {
+            "x": 32,
+            "y": 16,
+            "width": 320,
+            "height": 180
+          },
+          "forwardDisabled": true,
+          "lastItem": "Colm Tuite",
+          "afterCapture": {
+            "dismissedBy": "Escape"
+          }
+        }
+      ]
+    },
+    {
+      "case": "context-menu-standalone-open",
+      "theme": "dark",
+      "variant": "default",
+      "state": "open",
+      "example": "https://github.com/shadcn-ui/ui/blob/0e5b2e621a9ee4cf6a604bbe6c5c0d5b70561eb4/apps/v4/examples/base/context-menu-demo.tsx",
+      "image": "context-menu-standalone-open-dark.png",
+      "sha256": "156b2bbc973492dc4cbc6ac76ff576d9701c5b1766bbc4bff006bf066a43033a",
+      "repeatImage": "context-menu-standalone-open-dark-repeat.png",
+      "repeatSha256": "156b2bbc973492dc4cbc6ac76ff576d9701c5b1766bbc4bff006bf066a43033a",
+      "repeatMatches": true,
+      "bounds": {
+        "x": 187,
+        "y": 110,
+        "width": 192,
+        "height": 274
+      },
+      "wrapper": {
+        "x": 32,
+        "y": 16,
+        "width": 320,
+        "height": 180
+      },
+      "repeatBounds": {
+        "x": 187,
+        "y": 110,
+        "width": 192,
+        "height": 274
+      },
+      "repeatWrapper": {
+        "x": 32,
+        "y": 16,
+        "width": 320,
+        "height": 180
+      },
+      "verification": [
+        {
+          "input": "right-click",
+          "triggerBounds": {
+            "x": 32,
+            "y": 16,
+            "width": 320,
+            "height": 180
+          },
+          "forwardDisabled": true,
+          "lastItem": "Colm Tuite",
+          "afterCapture": {
+            "dismissedBy": "Escape"
+          }
+        },
+        {
+          "input": "right-click",
+          "triggerBounds": {
+            "x": 32,
+            "y": 16,
+            "width": 320,
+            "height": 180
+          },
+          "forwardDisabled": true,
+          "lastItem": "Colm Tuite",
+          "afterCapture": {
+            "dismissedBy": "Escape"
+          }
+        }
+      ]
+    },
+    {
+      "case": "hover-card-standalone-open",
+      "theme": "light",
+      "variant": "default",
+      "state": "open",
+      "example": "https://github.com/shadcn-ui/ui/blob/0e5b2e621a9ee4cf6a604bbe6c5c0d5b70561eb4/apps/v4/examples/base/hover-card-demo.tsx",
+      "image": "hover-card-standalone-open-light.png",
+      "sha256": "2ea346d592a9cca5cb91a58a84888975c4588d856a2f1333750a09b37111f4c6",
+      "repeatImage": "hover-card-standalone-open-light-repeat.png",
+      "repeatSha256": "2ea346d592a9cca5cb91a58a84888975c4588d856a2f1333750a09b37111f4c6",
+      "repeatMatches": true,
+      "bounds": {
+        "x": 68,
+        "y": 260,
+        "width": 256,
+        "height": 104
+      },
+      "wrapper": {
+        "x": 32,
+        "y": 224,
+        "width": 320,
+        "height": 32
+      },
+      "repeatBounds": {
+        "x": 68,
+        "y": 260,
+        "width": 256,
+        "height": 104
+      },
+      "repeatWrapper": {
+        "x": 32,
+        "y": 224,
+        "width": 320,
+        "height": 32
+      },
+      "verification": [
+        {
+          "input": "hover",
+          "focused": false,
+          "afterCapture": {
+            "pointerDismissal": true
+          }
+        },
+        {
+          "input": "hover",
+          "focused": false,
+          "afterCapture": {
+            "pointerDismissal": true
+          }
+        }
+      ]
+    },
+    {
+      "case": "hover-card-standalone-open",
+      "theme": "dark",
+      "variant": "default",
+      "state": "open",
+      "example": "https://github.com/shadcn-ui/ui/blob/0e5b2e621a9ee4cf6a604bbe6c5c0d5b70561eb4/apps/v4/examples/base/hover-card-demo.tsx",
+      "image": "hover-card-standalone-open-dark.png",
+      "sha256": "5677f72a0a5c197a7fb3124f9a05ef27789e707b3e0feb52cefa927f595051bb",
+      "repeatImage": "hover-card-standalone-open-dark-repeat.png",
+      "repeatSha256": "5677f72a0a5c197a7fb3124f9a05ef27789e707b3e0feb52cefa927f595051bb",
+      "repeatMatches": true,
+      "bounds": {
+        "x": 68,
+        "y": 260,
+        "width": 256,
+        "height": 104
+      },
+      "wrapper": {
+        "x": 32,
+        "y": 224,
+        "width": 320,
+        "height": 32
+      },
+      "repeatBounds": {
+        "x": 68,
+        "y": 260,
+        "width": 256,
+        "height": 104
+      },
+      "repeatWrapper": {
+        "x": 32,
+        "y": 224,
+        "width": 320,
+        "height": 32
+      },
+      "verification": [
+        {
+          "input": "hover",
+          "focused": false,
+          "afterCapture": {
+            "pointerDismissal": true
+          }
+        },
+        {
+          "input": "hover",
+          "focused": false,
+          "afterCapture": {
+            "pointerDismissal": true
+          }
+        }
+      ]
+    }
+  ]
+}

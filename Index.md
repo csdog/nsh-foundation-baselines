@@ -31,3 +31,7 @@
 [独立组件夹具 · Native P5](./fixtures/native-p5/Index.md)
 
 [独立组件夹具 · Textarea 与 Toggle](./fixtures/textarea-toggle/Index.md)
+
+[独立组件夹具 · 原生组件状态](./fixtures/native-components/Index.md)
+
+[独立组件夹具 · 原生浮层与滚动](./fixtures/native-surfaces/Index.md)

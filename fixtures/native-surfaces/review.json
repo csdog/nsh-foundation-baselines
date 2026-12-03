@@ -1,0 +1,297 @@
+{
+  "publication_base": "c86b39250412363bf413f710c208d21d159e7fd6",
+  "native_runs": [
+    {
+      "platform": "linux",
+      "run": 47139149513,
+      "artifact": 15744409357,
+      "artifact_sha256": "e8efff35319ced07c0b994a81a92008fc6a79e9969fc0e16f1d911789e1d11dd",
+      "source": "4f84b9d29c4798e764750a2eab6e52122dece6ee",
+      "baseline": "c86b39250412363bf413f710c208d21d159e7fd6"
+    },
+    {
+      "platform": "windows",
+      "run": 47142418561,
+      "artifact": 15748147418,
+      "artifact_sha256": "8c2aac52360fd7ed04469af66688b6630cc31f2d78f894e15c84722049c3bb71",
+      "source": "4f84b9d29c4798e764750a2eab6e52122dece6ee",
+      "baseline": "c86b39250412363bf413f710c208d21d159e7fd6"
+    },
+    {
+      "platform": "android",
+      "run": 47142418354,
+      "artifact": 15747060735,
+      "artifact_sha256": "d95f6f0f4b1985e36fcb236c9a2267cf9ef2b76b605f8521545cf82644d28e6c",
+      "source": "4f84b9d29c4798e764750a2eab6e52122dece6ee",
+      "baseline": "c86b39250412363bf413f710c208d21d159e7fd6"
+    },
+    {
+      "platform": "ios",
+      "run": 47142418400,
+      "artifact": 15746879996,
+      "artifact_sha256": "70aa57222b4de2dc5aa1b6018f6d040b70827176febfc24b4ce3aa7f53a2697b",
+      "source": "4f84b9d29c4798e764750a2eab6e52122dece6ee",
+      "baseline": "c86b39250412363bf413f710c208d21d159e7fd6"
+    }
+  ],
+  "first_capture_pairs": [],
+  "native": [
+    {
+      "platform": "android",
+      "case": "sheet/no-close-button/open",
+      "theme": "dark",
+      "path": "android/sheet/sheet-no-close-button-open-phone-dark.png",
+      "sha256": "4c97f42f888b5e36544c8c7a82eb93a53726e74e00d0a11de35f78a81f87fd00",
+      "run": 47142418354
+    },
+    {
+      "platform": "android",
+      "case": "sheet/no-close-button/open",
+      "theme": "light",
+      "path": "android/sheet/sheet-no-close-button-open-phone-light.png",
+      "sha256": "2dd3527e60b946e2f2586cd828867e490def31fb3e124f8e8e3332ea0db8abb0",
+      "run": 47142418354
+    },
+    {
+      "platform": "android",
+      "case": "toast/default/visible",
+      "theme": "dark",
+      "path": "android/toast/toast-visible-phone-dark.png",
+      "sha256": "d0abf13f0aa8231e7d00a2dc8aa8ae04c4bdd9f8c8f941ff503fa3c76e10408e",
+      "run": 47142418354
+    },
+    {
+      "platform": "android",
+      "case": "toast/default/visible",
+      "theme": "light",
+      "path": "android/toast/toast-visible-phone-light.png",
+      "sha256": "80ee9b5382e55a5aaf84de50626f3022944b53b2f47f96628ea506b8d04ce8e3",
+      "run": 47142418354
+    },
+    {
+      "platform": "ios",
+      "case": "sheet/no-close-button/open",
+      "theme": "dark",
+      "path": "ios/sheet/sheet-no-close-button-open-phone-dark.png",
+      "sha256": "99b29a7052eb7293416a5ea3b91f37b0a26cc5eda5e05c15ff9f28bbda60a3c2",
+      "run": 47142418400
+    },
+    {
+      "platform": "ios",
+      "case": "sheet/no-close-button/open",
+      "theme": "light",
+      "path": "ios/sheet/sheet-no-close-button-open-phone-light.png",
+      "sha256": "6d08636dec3f602e16c8e565a9ba5dd7fbc0a0aadc64d9606bb9020116276128",
+      "run": 47142418400
+    },
+    {
+      "platform": "ios",
+      "case": "toast/default/visible",
+      "theme": "dark",
+      "path": "ios/toast/toast-visible-phone-dark.png",
+      "sha256": "808a112a8d63381492474ea65572263d726dc1fb5ae9112805f42555aad33922",
+      "run": 47142418400
+    },
+    {
+      "platform": "ios",
+      "case": "toast/default/visible",
+      "theme": "light",
+      "path": "ios/toast/toast-visible-phone-light.png",
+      "sha256": "6b0993e1b3f5ef5279fce40c1f35e4f9d35c96e9f772ca6f59412e3064c1dd33",
+      "run": 47142418400
+    },
+    {
+      "platform": "linux",
+      "case": "menubar/default/keyboard-open",
+      "theme": "dark",
+      "path": "linux/menubar/menubar-keyboard-open-desktop-dark.png",
+      "sha256": "63c94619e33ae3050356e9d0de3569e4303c14587758fa76200a5effceb60bbc",
+      "run": 47139149513
+    },
+    {
+      "platform": "linux",
+      "case": "menubar/default/keyboard-open",
+      "theme": "light",
+      "path": "linux/menubar/menubar-keyboard-open-desktop-light.png",
+      "sha256": "e47191bf29f508130bc7afa6b0f41c125ca5f66c70d2f44bc8f1a76f0bc338db",
+      "run": 47139149513
+    },
+    {
+      "platform": "linux",
+      "case": "scroll-area/default/keyboard-scrolled",
+      "theme": "dark",
+      "path": "linux/scroll-area/scroll-area-keyboard-scrolled-desktop-dark.png",
+      "sha256": "39ef8a8748970ec33ff51b9572dc79a2fc22e441533c7cdaeeb8346c9798d0fb",
+      "run": 47139149513
+    },
+    {
+      "platform": "linux",
+      "case": "scroll-area/default/keyboard-scrolled",
+      "theme": "light",
+      "path": "linux/scroll-area/scroll-area-keyboard-scrolled-desktop-light.png",
+      "sha256": "98ba68ac852848d80a56b9116b77f0ff316decad37ca739fb2564ca712f57145",
+      "run": 47139149513
+    },
+    {
+      "platform": "linux",
+      "case": "sheet/no-close-button/open",
+      "theme": "dark",
+      "path": "linux/sheet/sheet-no-close-button-open-desktop-dark.png",
+      "sha256": "f6e0ef92e519b91f793090e711dbef0dd73dd9933e0f861f7568bf4b6403ffc0",
+      "run": 47139149513
+    },
+    {
+      "platform": "linux",
+      "case": "sheet/no-close-button/open",
+      "theme": "light",
+      "path": "linux/sheet/sheet-no-close-button-open-desktop-light.png",
+      "sha256": "1b6abc7916c01e033feb8e97403da97b51b672f85c467e9ef8bfc4f4d28b2d9d",
+      "run": 47139149513
+    },
+    {
+      "platform": "linux",
+      "case": "toast/default/visible",
+      "theme": "dark",
+      "path": "linux/toast/toast-visible-desktop-dark.png",
+      "sha256": "bf64fb7d295f740308e3f7a1876d8dec2d6b3e6c88c0df3bfebf665791d977e9",
+      "run": 47139149513
+    },
+    {
+      "platform": "linux",
+      "case": "toast/default/visible",
+      "theme": "light",
+      "path": "linux/toast/toast-visible-desktop-light.png",
+      "sha256": "2d44cb735a02336a8a29bf5f70984f64538b419b6846353d876b9c53349a6a4a",
+      "run": 47139149513
+    },
+    {
+      "platform": "windows",
+      "case": "menubar/default/keyboard-open",
+      "theme": "dark",
+      "path": "windows/menubar/menubar-keyboard-open-desktop-dark.png",
+      "sha256": "cdad3d435c95a51292664a334a529a3e70928681b4754b6a89ee7245c35ffb01",
+      "run": 47142418561
+    },
+    {
+      "platform": "windows",
+      "case": "menubar/default/keyboard-open",
+      "theme": "light",
+      "path": "windows/menubar/menubar-keyboard-open-desktop-light.png",
+      "sha256": "b3617cd27908f6f70501c91bc72b0d65d14418f6c5e4a345ce958c15c77b64eb",
+      "run": 47142418561
+    },
+    {
+      "platform": "windows",
+      "case": "scroll-area/default/keyboard-scrolled",
+      "theme": "dark",
+      "path": "windows/scroll-area/scroll-area-keyboard-scrolled-desktop-dark.png",
+      "sha256": "9e8dd34262ce37d84d2409cab801b00c02e3994d8975f1cd5aaa30d4d2ff3ebe",
+      "run": 47142418561
+    },
+    {
+      "platform": "windows",
+      "case": "scroll-area/default/keyboard-scrolled",
+      "theme": "light",
+      "path": "windows/scroll-area/scroll-area-keyboard-scrolled-desktop-light.png",
+      "sha256": "b2326284a510d40b35e051b054cbdd23ab64c272e1cb08687cc41496cb88fc65",
+      "run": 47142418561
+    },
+    {
+      "platform": "windows",
+      "case": "sheet/no-close-button/open",
+      "theme": "dark",
+      "path": "windows/sheet/sheet-no-close-button-open-desktop-dark.png",
+      "sha256": "bfc4b81370a0f1545fa5ea10d2b7adcf7a557edfd56fe9368a39509db9ebd30c",
+      "run": 47142418561
+    },
+    {
+      "platform": "windows",
+      "case": "sheet/no-close-button/open",
+      "theme": "light",
+      "path": "windows/sheet/sheet-no-close-button-open-desktop-light.png",
+      "sha256": "40dec19a17ec616b82b5386957951298e60e282b02a6b2bd722df830fca0d221",
+      "run": 47142418561
+    },
+    {
+      "platform": "windows",
+      "case": "toast/default/visible",
+      "theme": "dark",
+      "path": "windows/toast/toast-visible-desktop-dark.png",
+      "sha256": "5c1f55a6d79b09109080095d485655e54f05dbbfe39c9437c6b304d75e7142ab",
+      "run": 47142418561
+    },
+    {
+      "platform": "windows",
+      "case": "toast/default/visible",
+      "theme": "light",
+      "path": "windows/toast/toast-visible-desktop-light.png",
+      "sha256": "29cc61b80298737a6caf0feeb0721e68c974a88cee97b3d918052a89e3531cdb",
+      "run": 47142418561
+    }
+  ],
+  "shadcn_run": {
+    "run": 47148292275,
+    "artifact": 15747751968,
+    "artifact_sha256": "ae22aba365f3679cc675e72b03f55dfc5ecde1529e0c93dbd4ea4f0a0917a6ad",
+    "source": "02a7e9a0e0ca5da4aa16a05810628526dfaa649c",
+    "upstream_revision": "0e5b2e621a9ee4cf6a604bbe6c5c0d5b70561eb4"
+  },
+  "upstream": [
+    {
+      "state": "menubar-keyboard-open",
+      "theme": "dark",
+      "path": "fixtures/native-surfaces/shadcn/menubar-keyboard-open-dark.png",
+      "repeat": "fixtures/native-surfaces/shadcn/menubar-keyboard-open-dark-repeat.png",
+      "sha256": "d43b0cd2422394543f60ab8f87161a602d67f63c0c87751947aac76a39075610"
+    },
+    {
+      "state": "menubar-keyboard-open",
+      "theme": "light",
+      "path": "fixtures/native-surfaces/shadcn/menubar-keyboard-open-light.png",
+      "repeat": "fixtures/native-surfaces/shadcn/menubar-keyboard-open-light-repeat.png",
+      "sha256": "ad06ab741089541832c52cee710740a84c5895f4c992cef96a40a5a52fbe5dd4"
+    },
+    {
+      "state": "scroll-area-keyboard-scrolled",
+      "theme": "dark",
+      "path": "fixtures/native-surfaces/shadcn/scroll-area-keyboard-scrolled-dark.png",
+      "repeat": "fixtures/native-surfaces/shadcn/scroll-area-keyboard-scrolled-dark-repeat.png",
+      "sha256": "6c21441cac3435c1ab130f7d82a6a2d1111bc633e0ddf9746e3e18496babc144"
+    },
+    {
+      "state": "scroll-area-keyboard-scrolled",
+      "theme": "light",
+      "path": "fixtures/native-surfaces/shadcn/scroll-area-keyboard-scrolled-light.png",
+      "repeat": "fixtures/native-surfaces/shadcn/scroll-area-keyboard-scrolled-light-repeat.png",
+      "sha256": "4b74b295f85d9f18c87973a7e6282505238a1411b820bf1811086dc72a9ea2bb"
+    },
+    {
+      "state": "sheet-no-close-button-open",
+      "theme": "dark",
+      "path": "fixtures/native-surfaces/shadcn/sheet-no-close-button-open-dark.png",
+      "repeat": "fixtures/native-surfaces/shadcn/sheet-no-close-button-open-dark-repeat.png",
+      "sha256": "54934daf37f079129a26f939b59902e31c920fa84d6e4caf909f3834df789951"
+    },
+    {
+      "state": "sheet-no-close-button-open",
+      "theme": "light",
+      "path": "fixtures/native-surfaces/shadcn/sheet-no-close-button-open-light.png",
+      "repeat": "fixtures/native-surfaces/shadcn/sheet-no-close-button-open-light-repeat.png",
+      "sha256": "4654da79d065dd20207aa1f07b19a0c3c3585f977df5fdfbbce56a0f3ceddbd0"
+    },
+    {
+      "state": "toast-visible",
+      "theme": "dark",
+      "path": "fixtures/native-surfaces/shadcn/toast-visible-dark.png",
+      "repeat": "fixtures/native-surfaces/shadcn/toast-visible-dark-repeat.png",
+      "sha256": "2096e1cf89f74817651c6eb250e3fc7c982e65d841da54192bfd82ac889bfd29"
+    },
+    {
+      "state": "toast-visible",
+      "theme": "light",
+      "path": "fixtures/native-surfaces/shadcn/toast-visible-light.png",
+      "repeat": "fixtures/native-surfaces/shadcn/toast-visible-light-repeat.png",
+      "sha256": "b06f9653f2517ef05ac7d8a083f7436e7979ca359102b107b8b7b8ff22997786"
+    }
+  ]
+}
