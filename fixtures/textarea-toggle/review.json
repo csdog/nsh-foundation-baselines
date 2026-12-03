@@ -1,0 +1,249 @@
+{
+  "baseline": "cd91dc6afc8837f79c4b0e278f8abf8019f00905",
+  "shadcn": "3d48a3317291a3d33ae3102542b3120973aad043",
+  "captures": {
+    "linux-first": {
+      "artifact": "https://github.com/csdog/nsh-foundation/actions/runs/47097784939/artifacts/15714758170",
+      "archive_sha256": "cc0e176457e7517ea1ce7cc819fa25961e6f5d2acb34ea7d69cbd19f068d3c0e",
+      "source": "e9afb0e137eda9c2767761ba5b6246cea97d1644"
+    },
+    "linux-disabled": {
+      "artifact": "https://github.com/csdog/nsh-foundation/actions/runs/47101829327/artifacts/15718255624",
+      "archive_sha256": "c1b1231c2913d46f8066e0d2e64ee7381b537d9d98bfc0c152a505e075ee2a90",
+      "source": "85eaca1b9550e85458b929a5020ce1bcbdf080b0"
+    },
+    "windows": {
+      "artifact": "https://github.com/csdog/nsh-foundation/actions/runs/47105278605/artifacts/15721750838",
+      "archive_sha256": "1d8d48adccb3b3c543fb0115f53d9a8f5d9942addad5adf1e5b794d9125fa1df",
+      "source": "85eaca1b9550e85458b929a5020ce1bcbdf080b0"
+    },
+    "android": {
+      "artifact": "https://github.com/csdog/nsh-foundation/actions/runs/47105279240/artifacts/15720272630",
+      "archive_sha256": "7a832e58af4c46b41f2c10cb048e6f4ecd4b6c18c46a27b3ce70dac2aa873158",
+      "source": "85eaca1b9550e85458b929a5020ce1bcbdf080b0"
+    },
+    "ios": {
+      "artifact": "https://github.com/csdog/nsh-foundation/actions/runs/47105278794/artifacts/15721518607",
+      "archive_sha256": "255b9ad885c5327864f4ccfe13cfd47405bcf40f6e35640bf51ffda428856a6f",
+      "source": "85eaca1b9550e85458b929a5020ce1bcbdf080b0"
+    }
+  },
+  "originals": [
+    {
+      "path": "linux/textarea/textarea-disabled-desktop-light.png",
+      "dimensions": [
+        384,
+        480
+      ],
+      "sha256": "ff9ac6e70fa5555d2f2800e7ef08c823b717399f0f1f0319fae15baef4be3e8b",
+      "capture": "linux-disabled"
+    },
+    {
+      "path": "windows/textarea/textarea-disabled-desktop-light.png",
+      "dimensions": [
+        384,
+        480
+      ],
+      "sha256": "8f63333aacd5aa530742266ec47905fe539395c5ba0e640ecdc8ea5fbcbd9020",
+      "capture": "windows"
+    },
+    {
+      "path": "android/textarea/textarea-disabled-phone-light.png",
+      "dimensions": [
+        1080,
+        2400
+      ],
+      "sha256": "33e3980b52ce4784596f2e938c0e95a961f7156dd829816daf15545c8ad8f97d",
+      "capture": "android"
+    },
+    {
+      "path": "ios/textarea/textarea-disabled-phone-light.png",
+      "dimensions": [
+        1320,
+        2868
+      ],
+      "sha256": "83dc1aae19acd354f5d2e46e08a1efffa381e7c35e5541e79bbced5510179686",
+      "capture": "ios"
+    },
+    {
+      "path": "linux/textarea/textarea-disabled-desktop-dark.png",
+      "dimensions": [
+        384,
+        480
+      ],
+      "sha256": "ea77fbd9263432dca48ccf0dcdba5cd4ef550ae4ea6e9d0c1aea4cbe2b2658d3",
+      "capture": "linux-disabled"
+    },
+    {
+      "path": "windows/textarea/textarea-disabled-desktop-dark.png",
+      "dimensions": [
+        384,
+        480
+      ],
+      "sha256": "397f3bde1f63db22ba8f7835852d46a5149e5e805cd0877be43e864a6d474915",
+      "capture": "windows"
+    },
+    {
+      "path": "android/textarea/textarea-disabled-phone-dark.png",
+      "dimensions": [
+        1080,
+        2400
+      ],
+      "sha256": "2696fed0ad615c3e4ad4b93c2b2f3453dd12fc014c928a7d52db3b27a570e735",
+      "capture": "android"
+    },
+    {
+      "path": "ios/textarea/textarea-disabled-phone-dark.png",
+      "dimensions": [
+        1320,
+        2868
+      ],
+      "sha256": "42d2a8acd1023439303eb6c9e04589a6c856faa588544e2c1d2878c85b8ff01d",
+      "capture": "ios"
+    },
+    {
+      "path": "linux/textarea/textarea-invalid-desktop-light.png",
+      "dimensions": [
+        384,
+        480
+      ],
+      "sha256": "42fd3270fc0a437d3c4f56b37c8263e1a2811a5eacd72f01c54d051a70c53f55",
+      "capture": "linux-first"
+    },
+    {
+      "path": "windows/textarea/textarea-invalid-desktop-light.png",
+      "dimensions": [
+        384,
+        480
+      ],
+      "sha256": "f9455a6feeeac3f8d79be046755a196e3a9cab77f2ab37e6265301251c260546",
+      "capture": "windows"
+    },
+    {
+      "path": "android/textarea/textarea-invalid-phone-light.png",
+      "dimensions": [
+        1080,
+        2400
+      ],
+      "sha256": "095aef9d0b5c337b48e51b67055c51dfd43281a9f4bb7199d1c6c4792efeac23",
+      "capture": "android"
+    },
+    {
+      "path": "ios/textarea/textarea-invalid-phone-light.png",
+      "dimensions": [
+        1320,
+        2868
+      ],
+      "sha256": "c707adc2d817aff6d15a28bc823ee57e6bad3bb6d07344a0a72841117a1c79ef",
+      "capture": "ios"
+    },
+    {
+      "path": "linux/textarea/textarea-invalid-desktop-dark.png",
+      "dimensions": [
+        384,
+        480
+      ],
+      "sha256": "2fe76ec4d245d14aacf4e98eee72fe23e4c9b66469f85349f732b5afbd156cd8",
+      "capture": "linux-first"
+    },
+    {
+      "path": "windows/textarea/textarea-invalid-desktop-dark.png",
+      "dimensions": [
+        384,
+        480
+      ],
+      "sha256": "00f105fa99109400865dcf01079f739a4c60e0120160a16cd38bf7766679d9e0",
+      "capture": "windows"
+    },
+    {
+      "path": "android/textarea/textarea-invalid-phone-dark.png",
+      "dimensions": [
+        1080,
+        2400
+      ],
+      "sha256": "43a3303d755522df2dc3117213e1bdded9cd8a13796190848d612891b634d781",
+      "capture": "android"
+    },
+    {
+      "path": "ios/textarea/textarea-invalid-phone-dark.png",
+      "dimensions": [
+        1320,
+        2868
+      ],
+      "sha256": "f5c241943ba0093c7a66cad4e6753f16c1a003312640defbc83b686ddc3244c5",
+      "capture": "ios"
+    },
+    {
+      "path": "linux/toggle/toggle-pressed-desktop-light.png",
+      "dimensions": [
+        384,
+        480
+      ],
+      "sha256": "d75f8649be9e98675af6ca47ced0c74ecffeb06e6a4aea92868dabf6719796a0",
+      "capture": "linux-first"
+    },
+    {
+      "path": "windows/toggle/toggle-pressed-desktop-light.png",
+      "dimensions": [
+        384,
+        480
+      ],
+      "sha256": "b20e17c4e94d7249d35f37eafb827205c9309c316bd549e30fbe3f75a2c2eedc",
+      "capture": "windows"
+    },
+    {
+      "path": "android/toggle/toggle-pressed-phone-light.png",
+      "dimensions": [
+        1080,
+        2400
+      ],
+      "sha256": "69aebf7c35972dd2c985ee36097b88cf5a289919dc19bc6a751d7996ef5bc00e",
+      "capture": "android"
+    },
+    {
+      "path": "ios/toggle/toggle-pressed-phone-light.png",
+      "dimensions": [
+        1320,
+        2868
+      ],
+      "sha256": "05a4a7c45b023af1250d35dbcae33c450cd09b5b324b486e6e1eb4f403af5c13",
+      "capture": "ios"
+    },
+    {
+      "path": "linux/toggle/toggle-pressed-desktop-dark.png",
+      "dimensions": [
+        384,
+        480
+      ],
+      "sha256": "93550532653fb8313ffdaaeae6b56a642d0f40f8f727382789bca11fd194dc22",
+      "capture": "linux-first"
+    },
+    {
+      "path": "windows/toggle/toggle-pressed-desktop-dark.png",
+      "dimensions": [
+        384,
+        480
+      ],
+      "sha256": "95db02fa7c3c9e2a97672ff7addc33a43b497668472016456957a73c9a0974fd",
+      "capture": "windows"
+    },
+    {
+      "path": "android/toggle/toggle-pressed-phone-dark.png",
+      "dimensions": [
+        1080,
+        2400
+      ],
+      "sha256": "626e8afc9c755fecbada28610d9b7ef8451c0a3b0a0f8d37b3629fc7e3c12d34",
+      "capture": "android"
+    },
+    {
+      "path": "ios/toggle/toggle-pressed-phone-dark.png",
+      "dimensions": [
+        1320,
+        2868
+      ],
+      "sha256": "83caa6ef97a3b5bbb82af875e065b1e4964b3bb6285ce6970e2d912a04c20552",
+      "capture": "ios"
+    }
+  ]
+}
