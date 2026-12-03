@@ -4,5 +4,5 @@
 
 | 序号 | 变体 / 状态 | 视口 / 主题 | 本端截图 | shadcn 视觉基准 |
 | ---: | --- | --- | --- | --- |
-| 1 | default / next | desktop / light | ![Carousel light](carousel-next-desktop-light.png) | — |
-| 2 | default / next | desktop / dark | ![Carousel dark](carousel-next-desktop-dark.png) | — |
+| 1 | default / next | desktop / light | ![Carousel light](./carousel-next-desktop-light.png) | — |
+| 2 | default / next | desktop / dark | ![Carousel dark](./carousel-next-desktop-dark.png) | — |

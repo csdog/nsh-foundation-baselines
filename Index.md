@@ -14,16 +14,18 @@
 
 [动画基准](./animations/Index.md)
 
-[独立组件夹具 · Dropdown Menu](./fixtures/dropdown-menu/Index.md)
-
-[独立组件夹具 · Form States](./fixtures/form-states/Index.md)
-
 [独立组件夹具 · Button](./fixtures/button/Index.md)
-
-[独立组件夹具 · Web 浮层](./fixtures/overlay-interactions/Index.md)
-
-[独立组件夹具 · Switch](./fixtures/switch/Index.md)
 
 [独立组件夹具 · Checkbox](./fixtures/checkbox/Index.md)
 
 [独立组件夹具 · Dialog](./fixtures/dialog/Index.md)
+
+[独立组件夹具 · Dropdown Menu](./fixtures/dropdown-menu/Index.md)
+
+[独立组件夹具 · Form States](./fixtures/form-states/Index.md)
+
+[独立组件夹具 · Native P5](./fixtures/native-p5/Index.md)
+
+[独立组件夹具 · Overlay Interactions](./fixtures/overlay-interactions/Index.md)
+
+[独立组件夹具 · Switch](./fixtures/switch/Index.md)
