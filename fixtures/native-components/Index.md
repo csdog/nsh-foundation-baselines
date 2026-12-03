@@ -1,0 +1,21 @@
+# Collapsible、Toggle Group、Progress、Alert Dialog、Context Menu 与 Hover Card
+
+原生截图保留组件夹具的完整客户区。桌面为 384×480，Android 为 1080×2400，iOS 为 1320×2868。
+各原生原图均有真实交互与重复采集证据。Windows 浅色 Collapsible 使用两次独立运行的首拍，原流程复拍的 7 像素差异保留在验收记录。桌面对照使用同一 384×480 画布的固定版 shadcn Base Nova。
+
+[原图来源和交互验收](./review.json) · [上游来源](./shadcn/provenance.json) · [依赖锁](./shadcn/package-lock.json)
+
+| 状态与主题 | Linux | Windows | Android | iOS | shadcn Base Nova |
+| --- | --- | --- | --- | --- | --- |
+| Collapsible 展开 · 浅色 | [原图](../../linux/collapsible/collapsible-open-desktop-light.png) | [原图](../../windows/collapsible/collapsible-open-desktop-light.png) | [原图](../../android/collapsible/collapsible-open-phone-light.png) | [原图](../../ios/collapsible/collapsible-open-phone-light.png) | [原图](./shadcn/collapsible-open-light.png) |
+| Collapsible 展开 · 深色 | [原图](../../linux/collapsible/collapsible-open-desktop-dark.png) | [原图](../../windows/collapsible/collapsible-open-desktop-dark.png) | [原图](../../android/collapsible/collapsible-open-phone-dark.png) | [原图](../../ios/collapsible/collapsible-open-phone-dark.png) | [原图](./shadcn/collapsible-open-dark.png) |
+| Toggle Group 选中 Bold · 浅色 | [原图](../../linux/toggle-group/toggle-group-bold-desktop-light.png) | [原图](../../windows/toggle-group/toggle-group-bold-desktop-light.png) | [原图](../../android/toggle-group/toggle-group-bold-phone-light.png) | [原图](../../ios/toggle-group/toggle-group-bold-phone-light.png) | [原图](./shadcn/toggle-group-bold-light.png) |
+| Toggle Group 选中 Bold · 深色 | [原图](../../linux/toggle-group/toggle-group-bold-desktop-dark.png) | [原图](../../windows/toggle-group/toggle-group-bold-desktop-dark.png) | [原图](../../android/toggle-group/toggle-group-bold-phone-dark.png) | [原图](../../ios/toggle-group/toggle-group-bold-phone-dark.png) | [原图](./shadcn/toggle-group-bold-dark.png) |
+| Progress 56% · 浅色 | [原图](../../linux/progress/progress-label-desktop-light.png) | [原图](../../windows/progress/progress-label-desktop-light.png) | [原图](../../android/progress/progress-label-phone-light.png) | [原图](../../ios/progress/progress-label-phone-light.png) | [原图](./shadcn/progress-label-light.png) |
+| Progress 56% · 深色 | [原图](../../linux/progress/progress-label-desktop-dark.png) | [原图](../../windows/progress/progress-label-desktop-dark.png) | [原图](../../android/progress/progress-label-phone-dark.png) | [原图](../../ios/progress/progress-label-phone-dark.png) | [原图](./shadcn/progress-label-dark.png) |
+| Alert Dialog 打开 · 浅色 | [原图](../../linux/alert-dialog/alert-dialog-standalone-open-desktop-light.png) | [原图](../../windows/alert-dialog/alert-dialog-standalone-open-desktop-light.png) | [原图](../../android/alert-dialog/alert-dialog-standalone-open-phone-light.png) | [原图](../../ios/alert-dialog/alert-dialog-standalone-open-phone-light.png) | [原图](./shadcn/alert-dialog-standalone-open-light.png) |
+| Alert Dialog 打开 · 深色 | [原图](../../linux/alert-dialog/alert-dialog-standalone-open-desktop-dark.png) | [原图](../../windows/alert-dialog/alert-dialog-standalone-open-desktop-dark.png) | [原图](../../android/alert-dialog/alert-dialog-standalone-open-phone-dark.png) | [原图](../../ios/alert-dialog/alert-dialog-standalone-open-phone-dark.png) | [原图](./shadcn/alert-dialog-standalone-open-dark.png) |
+| Context Menu 右键打开 · 浅色 | [原图](../../linux/context-menu/context-menu-standalone-open-desktop-light.png) | [原图](../../windows/context-menu/context-menu-standalone-open-desktop-light.png) | — | — | [原图](./shadcn/context-menu-standalone-open-light.png) |
+| Context Menu 右键打开 · 深色 | [原图](../../linux/context-menu/context-menu-standalone-open-desktop-dark.png) | [原图](../../windows/context-menu/context-menu-standalone-open-desktop-dark.png) | — | — | [原图](./shadcn/context-menu-standalone-open-dark.png) |
+| Hover Card 悬停打开 · 浅色 | [原图](../../linux/hover-card/hover-card-standalone-open-desktop-light.png) | [原图](../../windows/hover-card/hover-card-standalone-open-desktop-light.png) | — | — | [原图](./shadcn/hover-card-standalone-open-light.png) |
+| Hover Card 悬停打开 · 深色 | [原图](../../linux/hover-card/hover-card-standalone-open-desktop-dark.png) | [原图](../../windows/hover-card/hover-card-standalone-open-desktop-dark.png) | — | — | [原图](./shadcn/hover-card-standalone-open-dark.png) |
