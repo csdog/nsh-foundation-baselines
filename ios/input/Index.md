@@ -12,3 +12,5 @@
 | 6 | disabled / initial | phone / dark | ![Input dark](../input-disabled-phone-dark.png) | ![shadcn dark](https://github.com/csdog/shadcn-baselines/raw/3d48a3317291a3d33ae3102542b3120973aad043/input/input-disabled-initial-dark.png) |
 | 7 | basic / initial | phone / light | ![Input light](../input-empty-phone-light.png) | ![shadcn light](https://github.com/csdog/shadcn-baselines/raw/3d48a3317291a3d33ae3102542b3120973aad043/input/input-basic-initial-light.png) |
 | 8 | basic / initial | phone / dark | ![Input dark](../input-empty-phone-dark.png) | ![shadcn dark](https://github.com/csdog/shadcn-baselines/raw/3d48a3317291a3d33ae3102542b3120973aad043/input/input-basic-initial-dark.png) |
+| 9 | basic / keyboard-focused-ring | phone / light | ![Input light](../input-keyboard-focus-ring-phone-light.png) | — |
+| 10 | basic / keyboard-focused-ring | phone / dark | ![Input dark](../input-keyboard-focus-ring-phone-dark.png) | — |

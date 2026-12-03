@@ -52,3 +52,18 @@ Android 深色及 iOS 深浅色 Input 的占位文字沿用组件主题色。既
 ## Web 表单交互
 
 独立 Web 夹具记录桌面键盘和手机触屏交互，包含双主题的 32 张首轮原图。 [Web 表单原图与验收记录](./web/Index.md)
+
+## Select 禁用与错误态、iOS Input 键盘焦点
+
+四个原生端各两轮运行禁用、错误两种真实 Select 示例。禁用态核对原生禁用声明与指针输入后仍未展开。错误态在独立画布上保留提示，再验证触发器可展开并选择 Banana。四端各四张首拍与复拍逐字节一致。桌面整幅客户区与固定 shadcn Base Nova 使用 384×480 同尺寸画布，移动端保留各自的 1080×2400 或 1320×2868 完整应用画布。Linux 错误边框比 shadcn 参考低 3 像素。
+
+| 状态与主题 | Linux | Windows | Android | iOS | shadcn Base Nova |
+| --- | --- | --- | --- | --- | --- |
+| Select 禁用 · 浅色 | [原图](../../linux/select-disabled-desktop-light.png) | [原图](../../windows/select-disabled-desktop-light.png) | [原图](../../android/select-disabled-phone-light.png) | [原图](../../ios/select-disabled-phone-light.png) | [原图](./shadcn/select/select-disabled-light.png) |
+| Select 禁用 · 深色 | [原图](../../linux/select-disabled-desktop-dark.png) | [原图](../../windows/select-disabled-desktop-dark.png) | [原图](../../android/select-disabled-phone-dark.png) | [原图](../../ios/select-disabled-phone-dark.png) | [原图](./shadcn/select/select-disabled-dark.png) |
+| Select 错误 · 浅色 | [原图](../../linux/select-invalid-desktop-light.png) | [原图](../../windows/select-invalid-desktop-light.png) | [原图](../../android/select-invalid-phone-light.png) | [原图](../../ios/select-invalid-phone-light.png) | [原图](./shadcn/select/select-invalid-light.png) |
+| Select 错误 · 深色 | [原图](../../linux/select-invalid-desktop-dark.png) | [原图](../../windows/select-invalid-desktop-dark.png) | [原图](../../android/select-invalid-phone-dark.png) | [原图](../../ios/select-invalid-phone-dark.png) | [原图](./shadcn/select/select-invalid-dark.png) |
+
+iPhone 16 Pro Max 模拟器通过 Tab 聚焦空值 Input，四边出现稳定焦点环，同一输入框随后收到字符 7。浅色与深色各保存一张 1320×2868 原图，经独立复拍逐字节核对。 [浅色原图](../../ios/input-keyboard-focus-ring-phone-light.png) · [深色原图](../../ios/input-keyboard-focus-ring-phone-dark.png)
+
+[原图来源及验收记录](./select-and-ios-input-review.json) · [上游来源记录](./shadcn/select/provenance.json) · [上游依赖锁](./shadcn/select/package-lock.json)
