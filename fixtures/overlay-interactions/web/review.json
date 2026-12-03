@@ -1,0 +1,408 @@
+{
+  "schema_version": 1,
+  "status": "approved-for-publication",
+  "fixture": "web-overlay-interactions",
+  "scope": {
+    "platform": "web",
+    "standalone_fixture": true,
+    "default_ci_gate": false
+  },
+  "source": {
+    "repository": "csdog/nsh-foundation",
+    "reviewed_revision": "b5df13c0ec4b0adc8a4ded15bbff76176cdbc913",
+    "reviewed_tree": "ce5fed394be61965803d732db9bb2c866fb91994",
+    "pull_request": 14,
+    "files": {
+      "apps/docs/tests/ui-visual-overlays.tsx": "3ed376b5a5d1a720e35fd49a94585d80533e34a046c23514ee05cb14871a2c63",
+      "scripts/ui-baseline/visual_fixture_web_forms.py": "e1669717c8707c722589efd093e0a9bb0ada485e14aff1bf19945e2e458529b8",
+      "scripts/ui-baseline/web_overlay_states.py": "1a9c85397b05550630695a515ec8a38892bf46d5fee301d526baab9cead76f5a"
+    },
+    "merged_revision": "d28c2e9c4f2969704b139300827a077dfa4e834b",
+    "checks": {
+      "web_static": 46988990018,
+      "four_platform_animation": 46988989858,
+      "android_initial_failed_artifact": 15665940684,
+      "android_exact_tree_retry": 46996376240
+    }
+  },
+  "hosted_archive": {
+    "run_id": 46988988503,
+    "artifact_id": 15664735641,
+    "sha256": "224607597d706b68fbfa41f035aeb01f41f427e5669a1d7038f98db0aab0f865",
+    "baseline_pin": "c3ff03785d1196bc684c8a05e569dd5310bfd583",
+    "report": {
+      "case": "web-overlay-interactions",
+      "status": "review",
+      "checkout_revision": "b5df13c0ec4b0adc8a4ded15bbff76176cdbc913",
+      "package": {
+        "format": "nsh-web-package-v1",
+        "sha256": "d0e9ab56f940fe9c8c097bec1af9507bd4a8a94e59b3077ce7fdbe1cb1ce006e",
+        "files": 133
+      },
+      "scale": 1,
+      "locale": "en-US",
+      "timezone": "UTC",
+      "reduced_motion": true,
+      "input": {
+        "desktop": "keyboard",
+        "phone": "Chromium touch"
+      },
+      "chromium_args": [
+        "--disable-partial-raster"
+      ],
+      "capture_errors": {},
+      "renderer": "Chromium 151.0.7922.34",
+      "captures": {
+        "dialog-close-focused-desktop-dark.png": {
+          "fixture": "dialog",
+          "state": "dialog-close-focused",
+          "profile": "desktop",
+          "theme": "dark",
+          "size": [
+            480,
+            520
+          ],
+          "bounds": [
+            {
+              "x": 0,
+              "y": 0,
+              "width": 480,
+              "height": 520
+            },
+            {
+              "x": 387,
+              "y": 87,
+              "width": 28,
+              "height": 28
+            }
+          ],
+          "sha256": "e192081a9519ce6e84fd3ece1efd8b3bec68d6327f46258932f5d2b83ee49089",
+          "repeat_sha256": "e192081a9519ce6e84fd3ece1efd8b3bec68d6327f46258932f5d2b83ee49089",
+          "same_rgb_pixels": true
+        },
+        "dialog-close-focused-desktop-light.png": {
+          "fixture": "dialog",
+          "state": "dialog-close-focused",
+          "profile": "desktop",
+          "theme": "light",
+          "size": [
+            480,
+            520
+          ],
+          "bounds": [
+            {
+              "x": 0,
+              "y": 0,
+              "width": 480,
+              "height": 520
+            },
+            {
+              "x": 387,
+              "y": 87,
+              "width": 28,
+              "height": 28
+            }
+          ],
+          "sha256": "4fcb5f92b8f886fd34c2257ba7d724cd865f84c84d24d0cd4e9e89b6f29af679",
+          "repeat_sha256": "4fcb5f92b8f886fd34c2257ba7d724cd865f84c84d24d0cd4e9e89b6f29af679",
+          "same_rgb_pixels": true
+        },
+        "dialog-focus-restored-desktop-dark.png": {
+          "fixture": "dialog",
+          "state": "dialog-focus-restored",
+          "profile": "desktop",
+          "theme": "dark",
+          "size": [
+            480,
+            520
+          ],
+          "bounds": [
+            {
+              "x": 188,
+              "y": 244,
+              "width": 104,
+              "height": 32
+            }
+          ],
+          "sha256": "0d321e585f43b55e1f1293ed8bcf015b8db8bfedaa30027db4f050ec7e36fad1",
+          "repeat_sha256": "0d321e585f43b55e1f1293ed8bcf015b8db8bfedaa30027db4f050ec7e36fad1",
+          "same_rgb_pixels": true
+        },
+        "dialog-focus-restored-desktop-light.png": {
+          "fixture": "dialog",
+          "state": "dialog-focus-restored",
+          "profile": "desktop",
+          "theme": "light",
+          "size": [
+            480,
+            520
+          ],
+          "bounds": [
+            {
+              "x": 188,
+              "y": 244,
+              "width": 104,
+              "height": 32
+            }
+          ],
+          "sha256": "9562ed4804258037f3ff8979fdb744c4c16b85723636cf92d6eba851016b447e",
+          "repeat_sha256": "9562ed4804258037f3ff8979fdb744c4c16b85723636cf92d6eba851016b447e",
+          "same_rgb_pixels": true
+        },
+        "dropdown-submenu-open-desktop-dark.png": {
+          "fixture": "dropdown-submenu",
+          "state": "dropdown-submenu-open",
+          "profile": "desktop",
+          "theme": "dark",
+          "size": [
+            480,
+            520
+          ],
+          "bounds": [
+            {
+              "x": 210,
+              "y": 280,
+              "width": 128,
+              "height": 106
+            },
+            {
+              "x": 342,
+              "y": 312,
+              "width": 128,
+              "height": 147
+            },
+            {
+              "x": 347,
+              "y": 317,
+              "width": 118,
+              "height": 32
+            }
+          ],
+          "sha256": "e0c2b493bc701b77faedd3cf2902ca33dd530ae4801f53a0b46f992c7e5f04a0",
+          "repeat_sha256": "e0c2b493bc701b77faedd3cf2902ca33dd530ae4801f53a0b46f992c7e5f04a0",
+          "same_rgb_pixels": true
+        },
+        "dropdown-submenu-open-desktop-light.png": {
+          "fixture": "dropdown-submenu",
+          "state": "dropdown-submenu-open",
+          "profile": "desktop",
+          "theme": "light",
+          "size": [
+            480,
+            520
+          ],
+          "bounds": [
+            {
+              "x": 210,
+              "y": 280,
+              "width": 128,
+              "height": 106
+            },
+            {
+              "x": 342,
+              "y": 312,
+              "width": 128,
+              "height": 147
+            },
+            {
+              "x": 347,
+              "y": 317,
+              "width": 118,
+              "height": 32
+            }
+          ],
+          "sha256": "5bc944993b9a455783c620cd339c667891a94a21f3c7db26289f5c8a1e090b92",
+          "repeat_sha256": "5bc944993b9a455783c620cd339c667891a94a21f3c7db26289f5c8a1e090b92",
+          "same_rgb_pixels": true
+        },
+        "dropdown-submenu-open-phone-dark.png": {
+          "fixture": "dropdown-submenu",
+          "state": "dropdown-submenu-open",
+          "profile": "phone",
+          "theme": "dark",
+          "size": [
+            390,
+            844
+          ],
+          "bounds": [
+            {
+              "x": 0,
+              "y": 665,
+              "width": 390,
+              "height": 179
+            },
+            {
+              "x": 5,
+              "y": 670,
+              "width": 380,
+              "height": 32
+            }
+          ],
+          "sha256": "e1fa212b8fec0f3c5d2cef6a05acb22552f5d515f737be8fbddb265b28892d36",
+          "repeat_sha256": "e1fa212b8fec0f3c5d2cef6a05acb22552f5d515f737be8fbddb265b28892d36",
+          "same_rgb_pixels": true
+        },
+        "dropdown-submenu-open-phone-light.png": {
+          "fixture": "dropdown-submenu",
+          "state": "dropdown-submenu-open",
+          "profile": "phone",
+          "theme": "light",
+          "size": [
+            390,
+            844
+          ],
+          "bounds": [
+            {
+              "x": 0,
+              "y": 665,
+              "width": 390,
+              "height": 179
+            },
+            {
+              "x": 5,
+              "y": 670,
+              "width": 380,
+              "height": 32
+            }
+          ],
+          "sha256": "1f39f55daf71f9b82fc145f880a7112bc84a47fe724b7cb8008300b05d93105d",
+          "repeat_sha256": "1f39f55daf71f9b82fc145f880a7112bc84a47fe724b7cb8008300b05d93105d",
+          "same_rgb_pixels": true
+        },
+        "select-alignment-off-desktop-dark.png": {
+          "fixture": "select-alignment",
+          "state": "select-alignment-off",
+          "profile": "desktop",
+          "theme": "dark",
+          "size": [
+            480,
+            520
+          ],
+          "bounds": [
+            {
+              "x": 90,
+              "y": 274,
+              "width": 300,
+              "height": 32
+            },
+            {
+              "x": 95,
+              "y": 347,
+              "width": 290,
+              "height": 32
+            },
+            {
+              "x": 95,
+              "y": 315,
+              "width": 290,
+              "height": 160
+            }
+          ],
+          "sha256": "6a4827ef22c4b33b0f4bcfed2de086f380734f7f7e43918840b01e1cec02d9f5",
+          "repeat_sha256": "6a4827ef22c4b33b0f4bcfed2de086f380734f7f7e43918840b01e1cec02d9f5",
+          "same_rgb_pixels": true
+        },
+        "select-alignment-off-desktop-light.png": {
+          "fixture": "select-alignment",
+          "state": "select-alignment-off",
+          "profile": "desktop",
+          "theme": "light",
+          "size": [
+            480,
+            520
+          ],
+          "bounds": [
+            {
+              "x": 90,
+              "y": 274,
+              "width": 300,
+              "height": 32
+            },
+            {
+              "x": 95,
+              "y": 347,
+              "width": 290,
+              "height": 32
+            },
+            {
+              "x": 95,
+              "y": 315,
+              "width": 290,
+              "height": 160
+            }
+          ],
+          "sha256": "13cce727cc7e115477c658a4b6d7cb4bafe04a102a2329cfd13b1bb29f67334f",
+          "repeat_sha256": "13cce727cc7e115477c658a4b6d7cb4bafe04a102a2329cfd13b1bb29f67334f",
+          "same_rgb_pixels": true
+        },
+        "select-alignment-on-desktop-dark.png": {
+          "fixture": "select-alignment",
+          "state": "select-alignment-on",
+          "profile": "desktop",
+          "theme": "dark",
+          "size": [
+            480,
+            520
+          ],
+          "bounds": [
+            {
+              "x": 90,
+              "y": 274,
+              "width": 300,
+              "height": 32
+            },
+            {
+              "x": 95,
+              "y": 274,
+              "width": 290,
+              "height": 32
+            },
+            {
+              "x": 95,
+              "y": 242,
+              "width": 290,
+              "height": 160
+            }
+          ],
+          "sha256": "51d35c9d9b5f0bee8c7b9bf2ee1f1d8d11c3678c1e72ed75efefc5214c9c148b",
+          "repeat_sha256": "51d35c9d9b5f0bee8c7b9bf2ee1f1d8d11c3678c1e72ed75efefc5214c9c148b",
+          "same_rgb_pixels": true
+        },
+        "select-alignment-on-desktop-light.png": {
+          "fixture": "select-alignment",
+          "state": "select-alignment-on",
+          "profile": "desktop",
+          "theme": "light",
+          "size": [
+            480,
+            520
+          ],
+          "bounds": [
+            {
+              "x": 90,
+              "y": 274,
+              "width": 300,
+              "height": 32
+            },
+            {
+              "x": 95,
+              "y": 274,
+              "width": 290,
+              "height": 32
+            },
+            {
+              "x": 95,
+              "y": 242,
+              "width": 290,
+              "height": 160
+            }
+          ],
+          "sha256": "fd5ab07b3510be129066a89f279738d873548bdab65a710005b557a24524b81b",
+          "repeat_sha256": "fd5ab07b3510be129066a89f279738d873548bdab65a710005b557a24524b81b",
+          "same_rgb_pixels": true
+        }
+      },
+      "package_stable": true
+    }
+  }
+}
