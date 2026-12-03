@@ -1,0 +1,232 @@
+{
+  "schema_version": 1,
+  "status": "reviewed",
+  "component": "checkbox",
+  "source": {
+    "repository": "csdog/nsh-foundation",
+    "pull_request": 17,
+    "reviewed_revision": "6a671b6387a8c3babd2579d39283457808951e70",
+    "tree": "141f842df3d6aef55ad5e38519f7f25bf9969b52",
+    "merge_revision": "8ecd400e9340be98d91d19cc86d2297c82ecba1e"
+  },
+  "capture_baseline": "215a426708114e674e3a89a97d331348c951b6a5",
+  "shadcn_revision": "3d48a3317291a3d33ae3102542b3120973aad043",
+  "platforms": {
+    "linux": {
+      "run": 47006032327,
+      "job": 143911464380,
+      "artifact": 15672872547,
+      "archive_sha256": "5cf9525132dfa4a902d0124b6a92a5a35b6a7266c7189135ab01647538b4d837",
+      "renderer": "Linux 7.0.0-1018-aws · default device",
+      "tests_per_run": 4,
+      "captures": {
+        "checkbox-unchecked-desktop-light.png": {
+          "case": "checkbox/default/initial",
+          "theme": "light",
+          "profile": "desktop",
+          "extent": [
+            384,
+            480
+          ],
+          "raw_sha256": "798a44ed6a5a858a4b14d06ce4f0dcb769e316096919f7c41874c56611677435",
+          "review_detail": "两次截图像素一致 · 首张基准"
+        },
+        "checkbox-unchecked-desktop-dark.png": {
+          "case": "checkbox/default/initial",
+          "theme": "dark",
+          "profile": "desktop",
+          "extent": [
+            384,
+            480
+          ],
+          "raw_sha256": "7685e20c4018af1eff67d3233ccabacebca8885390e3f1560fbeb4a7b76341d7",
+          "review_detail": "两次截图像素一致 · 首张基准"
+        },
+        "checkbox-disabled-desktop-light.png": {
+          "case": "checkbox/disabled/initial",
+          "theme": "light",
+          "profile": "desktop",
+          "extent": [
+            384,
+            480
+          ],
+          "raw_sha256": "4f092baa9db4ecee0d86bd7174bd766ff0ff8f67edf8fd3a66c63e31b4d44407",
+          "review_detail": "两次截图像素一致 · 首张基准"
+        },
+        "checkbox-disabled-desktop-dark.png": {
+          "case": "checkbox/disabled/initial",
+          "theme": "dark",
+          "profile": "desktop",
+          "extent": [
+            384,
+            480
+          ],
+          "raw_sha256": "549d7cb64fbd5a49ba5a609e71774f1785a44509e13d2f294672aba97279b84d",
+          "review_detail": "两次截图像素一致 · 首张基准"
+        }
+      }
+    },
+    "windows": {
+      "run": 47006032702,
+      "job": 143911401393,
+      "artifact": 15673817890,
+      "archive_sha256": "5fe15b4c645a3b8688b42463b7a2e3cad7188922dde736fdf870d929d94466bc",
+      "renderer": "Windows 2025Server · default device",
+      "tests_per_run": 4,
+      "captures": {
+        "checkbox-unchecked-desktop-light.png": {
+          "case": "checkbox/default/initial",
+          "theme": "light",
+          "profile": "desktop",
+          "extent": [
+            384,
+            480
+          ],
+          "raw_sha256": "7c74134e1ea3bc4e6eba33d72490d8019e445b0ae0d5a2447538373f9ff32291",
+          "review_detail": "两次截图像素一致 · 首张基准"
+        },
+        "checkbox-unchecked-desktop-dark.png": {
+          "case": "checkbox/default/initial",
+          "theme": "dark",
+          "profile": "desktop",
+          "extent": [
+            384,
+            480
+          ],
+          "raw_sha256": "db0943d2630e4c2dde2fd4fa5d624c1bc691ebfb20f67e18737c464688817b3f",
+          "review_detail": "两次截图像素一致 · 首张基准"
+        },
+        "checkbox-disabled-desktop-light.png": {
+          "case": "checkbox/disabled/initial",
+          "theme": "light",
+          "profile": "desktop",
+          "extent": [
+            384,
+            480
+          ],
+          "raw_sha256": "a8020320632a1337cefcb37afb3979b07ef60fb1da80354396e33423b931c057",
+          "review_detail": "两次截图像素一致 · 首张基准"
+        },
+        "checkbox-disabled-desktop-dark.png": {
+          "case": "checkbox/disabled/initial",
+          "theme": "dark",
+          "profile": "desktop",
+          "extent": [
+            384,
+            480
+          ],
+          "raw_sha256": "4722e52d879137d359e21697d309a13cebdb9f2c40896d1fb772f8ca6546b25d",
+          "review_detail": "两次截图像素一致 · 首张基准"
+        }
+      }
+    },
+    "android": {
+      "run": 47006032417,
+      "job": 143911413589,
+      "artifact": 15672988375,
+      "archive_sha256": "9b114f160113c36234ad37b69db4ba3c2147c1b592ebfe15c57d70557ca682eb",
+      "renderer": "Linux 7.0.0-1020-azure · emulator-5554",
+      "tests_per_run": 4,
+      "captures": {
+        "checkbox-unchecked-phone-light.png": {
+          "case": "checkbox/default/initial",
+          "theme": "light",
+          "profile": "phone",
+          "extent": [
+            1080,
+            2400
+          ],
+          "raw_sha256": "1760fd761adf525ac41a44f7546fe7d7da59bf182e5217194a9d6d7fa59b3cac",
+          "review_detail": "两次截图像素一致 · 首张基准"
+        },
+        "checkbox-unchecked-phone-dark.png": {
+          "case": "checkbox/default/initial",
+          "theme": "dark",
+          "profile": "phone",
+          "extent": [
+            1080,
+            2400
+          ],
+          "raw_sha256": "c19310a976f43332925925c7a33a32a7efc2e1422b01e55120af09d1f3a9d447",
+          "review_detail": "两次截图像素一致 · 首张基准"
+        },
+        "checkbox-disabled-phone-light.png": {
+          "case": "checkbox/disabled/initial",
+          "theme": "light",
+          "profile": "phone",
+          "extent": [
+            1080,
+            2400
+          ],
+          "raw_sha256": "1c350a77a77ad6ca154dc9e1122404e6a46e855456748eced6657e26b43a1c77",
+          "review_detail": "两次截图像素一致 · 首张基准"
+        },
+        "checkbox-disabled-phone-dark.png": {
+          "case": "checkbox/disabled/initial",
+          "theme": "dark",
+          "profile": "phone",
+          "extent": [
+            1080,
+            2400
+          ],
+          "raw_sha256": "2307c2a2628680394b4fbbdf6ac6d1721f693b50afa795b467632308c2073876",
+          "review_detail": "两次截图像素一致 · 首张基准"
+        }
+      }
+    },
+    "ios": {
+      "run": 47006032340,
+      "job": 143911379460,
+      "artifact": 15671839324,
+      "archive_sha256": "13d70aec72a22c244bd59bfc7bd95a8646ffc0fcc9ea221a76887955ac787907",
+      "renderer": "Darwin 24.6.0 · iPhone 16 Pro Max",
+      "tests_per_run": 4,
+      "captures": {
+        "checkbox-unchecked-phone-light.png": {
+          "case": "checkbox/default/initial",
+          "theme": "light",
+          "profile": "phone",
+          "extent": [
+            1320,
+            2868
+          ],
+          "raw_sha256": "464ed120a48395594ba536fbefd8344546d21f7a60d9af9cd5171abc89313b27",
+          "review_detail": "两次截图像素一致 · 首张基准"
+        },
+        "checkbox-unchecked-phone-dark.png": {
+          "case": "checkbox/default/initial",
+          "theme": "dark",
+          "profile": "phone",
+          "extent": [
+            1320,
+            2868
+          ],
+          "raw_sha256": "2c36121afbf9b719e403a8fbfe8a179b90d3bff2ecd913892ed8172dec5cadbf",
+          "review_detail": "两次截图像素一致 · 首张基准"
+        },
+        "checkbox-disabled-phone-light.png": {
+          "case": "checkbox/disabled/initial",
+          "theme": "light",
+          "profile": "phone",
+          "extent": [
+            1320,
+            2868
+          ],
+          "raw_sha256": "3b7660ce424267c96a8a4bf35b1da0400d5ea27017b9f1bfe199f9a5c9cb5d84",
+          "review_detail": "两次截图像素一致 · 首张基准"
+        },
+        "checkbox-disabled-phone-dark.png": {
+          "case": "checkbox/disabled/initial",
+          "theme": "dark",
+          "profile": "phone",
+          "extent": [
+            1320,
+            2868
+          ],
+          "raw_sha256": "3982f54b278d6c809aa4c57ec7af1e6a031cf5d0aa3745c93c22093aaaf52d17",
+          "review_detail": "两次截图像素一致 · 首张基准"
+        }
+      }
+    }
+  }
+}
