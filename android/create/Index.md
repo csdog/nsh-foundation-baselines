@@ -4,5 +4,5 @@
 
 | 序号 | 变体 / 状态 | 视口 / 主题 | 本端截图 | shadcn 视觉基准 |
 | ---: | --- | --- | --- | --- |
-| 1 | default / initial | phone / light | ![Create light](../create-phone-light.png) | — |
-| 2 | default / initial | phone / dark | ![Create dark](../create-phone-dark.png) | — |
+| 1 | default / initial | phone / light | ![Create light](create-phone-light.png) | — |
+| 2 | default / initial | phone / dark | ![Create dark](create-phone-dark.png) | — |

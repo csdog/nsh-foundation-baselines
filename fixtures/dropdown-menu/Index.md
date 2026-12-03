@@ -38,10 +38,10 @@ Web 和 shadcn 参考使用相同的 Chromium 151.0.7922.34、画布、菜单状
 
 | 平台 | 原图尺寸 | 浅色 | 深色 |
 | --- | --- | --- | --- |
-| Linux | 384×480 | [浅色](../../linux/dropdown-menu-standalone-submenu-desktop-light.png) | [深色](../../linux/dropdown-menu-standalone-submenu-desktop-dark.png) |
-| Windows | 384×480 | [浅色](../../windows/dropdown-menu-standalone-submenu-desktop-light.png) | [深色](../../windows/dropdown-menu-standalone-submenu-desktop-dark.png) |
-| Android | 1080×2400 | [浅色](../../android/dropdown-menu-standalone-submenu-phone-light.png) | [深色](../../android/dropdown-menu-standalone-submenu-phone-dark.png) |
-| iOS | 1320×2868 | [浅色](../../ios/dropdown-menu-standalone-submenu-phone-light.png) | [深色](../../ios/dropdown-menu-standalone-submenu-phone-dark.png) |
+| Linux | 384×480 | [浅色](../../linux/dropdown-menu/dropdown-menu-standalone-submenu-desktop-light.png) | [深色](../../linux/dropdown-menu/dropdown-menu-standalone-submenu-desktop-dark.png) |
+| Windows | 384×480 | [浅色](../../windows/dropdown-menu/dropdown-menu-standalone-submenu-desktop-light.png) | [深色](../../windows/dropdown-menu/dropdown-menu-standalone-submenu-desktop-dark.png) |
+| Android | 1080×2400 | [浅色](../../android/dropdown-menu/dropdown-menu-standalone-submenu-phone-light.png) | [深色](../../android/dropdown-menu/dropdown-menu-standalone-submenu-phone-dark.png) |
+| iOS | 1320×2868 | [浅色](../../ios/dropdown-menu/dropdown-menu-standalone-submenu-phone-light.png) | [深色](../../ios/dropdown-menu/dropdown-menu-standalone-submenu-phone-dark.png) |
 | shadcn Base Nova | 384×480 | [浅色](./submenu/shadcn/dropdown-menu-submenu-child-open-light.png) | [深色](./submenu/shadcn/dropdown-menu-submenu-child-open-dark.png) |
 
 桌面 NSH 与 shadcn 使用相同的 384×480 画布、(48, 224) 触发器原点和已展开的 Email 子菜单。Linux 的子菜单边界为 (188, 292) 130×147，Windows 为 (180, 292) 128×147，shadcn 为 (172, 289) 125×129。手机原图供触摸路径验收。
