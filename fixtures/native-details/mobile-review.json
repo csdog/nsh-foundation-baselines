@@ -1,0 +1,303 @@
+{
+  "native_originals": 34,
+  "archives": [
+    {
+      "run": {
+        "platform": "ios",
+        "mode": "review",
+        "checkout": "926ea1980c0667cf7ea54e3dcee711d62c49f7cd",
+        "baseline": "1ecd7a6e4a2a4b2ef1b7800ffbd16982b368ea0b",
+        "shadcn": "3d48a3317291a3d33ae3102542b3120973aad043",
+        "renderer": "Darwin 24.6.0 \u00b7 iPhone 16 Pro Max",
+        "build": ""
+      },
+      "artifact": "https://github.com/csdog/nsh-foundation/actions/runs/47224704088/artifacts/15788514496",
+      "archive_sha256": "c5bcd4690fc92356a0d108453e9f8f18d784a699149d1f8ea7f8bf83bf6564ba",
+      "native_junit": {
+        "actual": {
+          "sha256": "38f96a348d7bd709e14d27e911f3ed5b26720bf9e3200747df18f325c083911f",
+          "passed": 6,
+          "tested": 6
+        },
+        "repeat": {
+          "sha256": "a2f9180446567a975f969e0ffc989dc8a25ec4353dbd2cfebe15763aff91b5d0",
+          "passed": 6,
+          "tested": 6
+        }
+      },
+      "captures": {
+        "ios/combobox/combobox-filtered-phone-light.png": {
+          "sha256": "84c83b8716565afe2c304e39ef574c6b0df50c65409fe75aaa7e38fa511b7587",
+          "size": 243609
+        },
+        "ios/combobox/combobox-filtered-phone-dark.png": {
+          "sha256": "3932acd460feba65d0925a2da11801868552daffa3fd6f64e57e99ca720dba5a",
+          "size": 205966
+        },
+        "ios/message-scroller/message-scroller-opening-start-phone-dark.png": {
+          "sha256": "188898185918fded8bf986ed2159857ccfb780aa6fc4a6552641342b0026641a",
+          "size": 333922
+        },
+        "ios/message-scroller/message-scroller-opening-start-phone-light.png": {
+          "sha256": "40943ed44184eaeb2ad54767f722b52890fee2015700afd2be2da16f570dfe45",
+          "size": 304610
+        },
+        "ios/table/table-footer-initial-phone-light.png": {
+          "sha256": "847dc5cbee2bca23f1d12d8419a377b4d4dd8f5d5745c6ce75246b7dcba648e1",
+          "size": 194430
+        },
+        "ios/table/table-footer-initial-phone-dark.png": {
+          "sha256": "6c087984b28ab5380245f4611d4ea7e3e4888f7b93265de88e59f4b4020463a0",
+          "size": 229366
+        }
+      }
+    },
+    {
+      "run": {
+        "platform": "android",
+        "mode": "review",
+        "checkout": "1e9752fdf8b2c67eff26b5d22aafbe911c1d68d2",
+        "baseline": "1ecd7a6e4a2a4b2ef1b7800ffbd16982b368ea0b",
+        "shadcn": "3d48a3317291a3d33ae3102542b3120973aad043",
+        "renderer": "Linux 7.0.0-1018-aws \u00b7 emulator-5554",
+        "build": ""
+      },
+      "artifact": "https://github.com/csdog/nsh-foundation/actions/runs/47221213612/artifacts/15783039496",
+      "archive_sha256": "7acd0edafffd5a14c8fc5d45cc04fc33a1e49f86b3d44aea6024561fbfd84529",
+      "native_junit": {
+        "actual": {
+          "sha256": "328e7393d5ce4309532dca2ba5f1d0ba2e0d8d28b044c7a0d463b1c48c5cd006",
+          "passed": 2,
+          "tested": 2
+        },
+        "repeat": {
+          "sha256": "6dbb291048b30dc168582f4f233ec4064229c0d546d54428e87eb7da2815e118",
+          "passed": 2,
+          "tested": 2
+        }
+      },
+      "captures": {
+        "android/resizable/resizable-handle-dragged-phone-dark.png": {
+          "sha256": "7a08438ec8f0d39528852e9a5be4c9a0d6b2b638ec1cc5fd15766b947ad76b2a",
+          "size": 23600
+        },
+        "android/resizable/resizable-handle-dragged-phone-light.png": {
+          "sha256": "27ac3cb67761736b99862b5a5210d5dba70fe01295ee31f451214cdbfe7fd92e",
+          "size": 23613
+        }
+      }
+    },
+    {
+      "run": {
+        "platform": "android",
+        "mode": "review",
+        "checkout": "97211b7f326809927ef072e136cf00b415a97816",
+        "baseline": "ad34fbad57823456df309870635c6360df2ce4d5",
+        "shadcn": "3d48a3317291a3d33ae3102542b3120973aad043",
+        "renderer": "Linux 7.0.0-1018-aws \u00b7 emulator-5554",
+        "build": ""
+      },
+      "artifact": "https://github.com/csdog/nsh-foundation/actions/runs/47208572284/artifacts/15776603940",
+      "archive_sha256": "65906df2b44df6fa8bd5c7912e1982509d3b52ca69879df3a3025721942995f2",
+      "native_junit": {
+        "actual": {
+          "sha256": "16fbfd11a498f955b95cd4c7accc6c9942753131f42cabedcc378e026b755f7f",
+          "passed": 7,
+          "tested": 8
+        },
+        "repeat": {
+          "sha256": "03462bc8b84342ac455d9195044c7bdf3db04564134dfad457d1f52908edeeb8",
+          "passed": 7,
+          "tested": 8
+        }
+      },
+      "captures": {
+        "android/message-scroller/message-scroller-opening-start-phone-dark.png": {
+          "sha256": "cf257888643c9ed475198cc3377389693804596ca027cc16b584dc920f792317",
+          "size": 128613
+        },
+        "android/message-scroller/message-scroller-opening-start-phone-light.png": {
+          "sha256": "383ace18b04de8882e6549a3546db63262ab62b05dc3d2f2206aaf1b1d0ed090",
+          "size": 127163
+        },
+        "android/scroll-area/scroll-area-touch-scrolled-phone-dark.png": {
+          "sha256": "fdee73cd8a18848dcfc43607f5b7bd089651375394e8420bf6fbbd04780bc857",
+          "size": 45053
+        },
+        "android/scroll-area/scroll-area-touch-scrolled-phone-light.png": {
+          "sha256": "c730d8d1588795e431404f9edbbb0c95b419bc92306d40e72bb6c157f4e4954c",
+          "size": 44925
+        },
+        "android/sidebar/sidebar-mobile-sheet-open-phone-light.png": {
+          "sha256": "3be5d12c03cd2b0f2c821ef52e7f8c3557f7850ea3ca3c97745acc859cabbe51",
+          "size": 118898
+        },
+        "android/sidebar/sidebar-mobile-sheet-open-phone-dark.png": {
+          "sha256": "b677dee2b594b2230c16b0ef12d2ca543b01947ee34a844689ceb13da2a79ad2",
+          "size": 115491
+        }
+      }
+    },
+    {
+      "run": {
+        "platform": "android",
+        "mode": "review",
+        "checkout": "3109f6d079e4dd8847189d3213254e0090f9310a",
+        "baseline": "ad34fbad57823456df309870635c6360df2ce4d5",
+        "shadcn": "3d48a3317291a3d33ae3102542b3120973aad043",
+        "renderer": "Linux 7.0.0-1018-aws \u00b7 emulator-5554",
+        "build": ""
+      },
+      "artifact": "https://github.com/csdog/nsh-foundation/actions/runs/47204708596/artifacts/15775946311",
+      "archive_sha256": "d11d2cd15ed7974db921949bda6d66e6af45d84250ea8372f4808dbfb1dae8ea",
+      "native_junit": {
+        "actual": {
+          "sha256": "42944a777c7bee89a97053ca329f73c81a622c761c3755063aacad0e5b66698a",
+          "passed": 2,
+          "tested": 2
+        },
+        "repeat": {
+          "sha256": "bef0deae161e9a869728d3523bea1e82a2bda6064d9da6f2ff9433e48f17f78e",
+          "passed": 2,
+          "tested": 2
+        }
+      },
+      "captures": {
+        "android/trace/trace-disclosure-open-phone-light.png": {
+          "sha256": "ff2d825e23af05e5398d7cb3221a99528f8b0dceec7905c5d77fe51e3c108695",
+          "size": 30955
+        },
+        "android/trace/trace-disclosure-open-phone-dark.png": {
+          "sha256": "4032eff63ff9f9be089f39c00e47e0dc443fd025cd74da85675a0d35059aea5c",
+          "size": 31560
+        }
+      }
+    },
+    {
+      "run": {
+        "platform": "ios",
+        "mode": "review",
+        "checkout": "69545671fc0f3eb500b8e88a6f99df5da35b6275",
+        "baseline": "ad34fbad57823456df309870635c6360df2ce4d5",
+        "shadcn": "3d48a3317291a3d33ae3102542b3120973aad043",
+        "renderer": "Darwin 24.6.0 \u00b7 default device",
+        "build": ""
+      },
+      "artifact": "https://github.com/csdog/nsh-foundation/actions/runs/47202656478/artifacts/15776683530",
+      "archive_sha256": "5128468f10fa444f686f9cda15e5f3c459de9da66a2e58a88768685ab344a3a0",
+      "native_junit": {
+        "actual": {
+          "sha256": "0508c598bec849e0a02b3717e723899ef800741f886b9dc85478564c6abbfe78",
+          "passed": 10,
+          "tested": 24
+        },
+        "repeat": {
+          "sha256": "8cdbc6bb912182cf0003458d7536deb6fde676ea5e7ba1f466735ac77c9bd81f",
+          "passed": 10,
+          "tested": 24
+        }
+      },
+      "captures": {
+        "ios/navigation-menu/navigation-menu-getting-started-open-phone-dark.png": {
+          "sha256": "f713e8069600e64f4082704e03056aafc43ab682cadd5d1223b6ee29d0abd0e3",
+          "size": 249717
+        },
+        "ios/navigation-menu/navigation-menu-getting-started-open-phone-light.png": {
+          "sha256": "5aac9557ec16d10246c14bf3f0308745b843bcef62ee4fa99cc6d7148b458bfb",
+          "size": 305775
+        },
+        "ios/menubar/menubar-touch-open-phone-dark.png": {
+          "sha256": "6024b843327c4b06ca95e14392bc5bf11cc4bdd7b2c1967f85ac137c03db8797",
+          "size": 219833
+        },
+        "ios/menubar/menubar-touch-open-phone-light.png": {
+          "sha256": "e4bd5d4c204ac95ceb5eacb50d7678a341db66e36c2ab3b4917a5ae50ce65404",
+          "size": 200482
+        },
+        "ios/context-menu/context-menu-touch-open-phone-dark.png": {
+          "sha256": "986ca8fb6088589fca9b958f9fb2abcf5c621ac49f93099ac09182e4e180b3c6",
+          "size": 205248
+        },
+        "ios/context-menu/context-menu-touch-open-phone-light.png": {
+          "sha256": "917c73c70f2b1c83e737c299c27fa248b67728b2a14cf55ffba23e2ab9cf0acc",
+          "size": 183819
+        },
+        "ios/chart/chart-mobile-series-phone-dark.png": {
+          "sha256": "734069669ab31c9d4026b961058d84d0d17b40849626f362c8af66c8e535d83e",
+          "size": 354015
+        },
+        "ios/chart/chart-mobile-series-phone-light.png": {
+          "sha256": "84bc20a045749041d924bc2f6149a1065ce53dbe7bacc30bcb8c2408c085c692",
+          "size": 365598
+        },
+        "ios/hover-card/hover-card-touch-open-phone-light.png": {
+          "sha256": "2af46ddf2d21413d7691ca999f13342ca94305ee65971ac2be2799578d636fff",
+          "size": 259935
+        },
+        "ios/hover-card/hover-card-touch-open-phone-dark.png": {
+          "sha256": "e8a7fe400c1a441b99a6e983fc116d95b5abb3f0eaaaf540bb54f66f176956d8",
+          "size": 229557
+        }
+      }
+    },
+    {
+      "run": {
+        "platform": "ios",
+        "mode": "review",
+        "checkout": "e06583d7c7570dad042065ef01717fd5750d5f16",
+        "baseline": "ad34fbad57823456df309870635c6360df2ce4d5",
+        "shadcn": "3d48a3317291a3d33ae3102542b3120973aad043",
+        "renderer": "Darwin 24.6.0 \u00b7 iPhone 16 Pro Max",
+        "build": ""
+      },
+      "artifact": "https://github.com/csdog/nsh-foundation/actions/runs/47210683335/artifacts/15780390193",
+      "archive_sha256": "2d8fbbdd80e2f700badde77140b478c300eeeeec4d973fc092f071b84b430694",
+      "native_junit": {
+        "actual": {
+          "sha256": "4d860628063445a6b7fb8269d1f43eee1d22c78018c8dd12fb31ef8c6b28d9a6",
+          "passed": 8,
+          "tested": 14
+        },
+        "repeat": {
+          "sha256": "4750949d0a7a60bffba6382b6d7c5deea65498e3be53333700a4f7ca45879a4f",
+          "passed": 8,
+          "tested": 14
+        }
+      },
+      "captures": {
+        "ios/direction/direction-arabic-rtl-phone-light.png": {
+          "sha256": "cee6ea87bbde93c93a0e14e7aa071c85a390fb03799efd15957ad0e361fde7ec",
+          "size": 320297
+        },
+        "ios/direction/direction-arabic-rtl-phone-dark.png": {
+          "sha256": "b0f758393c0ecf4585d98c3a488c501c04cd09711e80d7ad31110a39c14e2132",
+          "size": 312816
+        },
+        "ios/scroll-area/scroll-area-touch-scrolled-phone-dark.png": {
+          "sha256": "375fa553279192b6bb06d6c481e776441e3de710e527e5e5bbd5b45f947900a0",
+          "size": 222090
+        },
+        "ios/scroll-area/scroll-area-touch-scrolled-phone-light.png": {
+          "sha256": "3afd479259d5438efb03853271de72eebffff5df5c49e3dd6e3efbccead3c25d",
+          "size": 181840
+        },
+        "ios/sidebar/sidebar-mobile-sheet-open-phone-light.png": {
+          "sha256": "baafcdbb03232733a8f08abd982a5a2e72ccfcade2c69f96496b823830424c58",
+          "size": 1224170
+        },
+        "ios/sidebar/sidebar-mobile-sheet-open-phone-dark.png": {
+          "sha256": "c7877b5dc710317df00d143b7f17acda0c4ad0c47ca2c5e0dbb15dad520179b2",
+          "size": 1112803
+        },
+        "ios/resizable/resizable-handle-dragged-phone-dark.png": {
+          "sha256": "ff5dde4f1bfa3e1b844a7cbbd445a36bcc3351d5e68ebb9ce248c81f8d2eded0",
+          "size": 197366
+        },
+        "ios/resizable/resizable-handle-dragged-phone-light.png": {
+          "sha256": "f190172805229da94342d416afa211c0d32801e81e09e4563c79dd6e4bdd1746",
+          "size": 161880
+        }
+      }
+    }
+  ]
+}

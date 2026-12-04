@@ -1,0 +1,37 @@
+{
+  "source": "eaf4f492bb3c79aa666e2c7a3e36053d5b6c0b59",
+  "baseline": "1ecd7a6e4a2a4b2ef1b7800ffbd16982b368ea0b",
+  "renderer": "Windows 2025Server \u00b7 default device",
+  "review_archive_sha256": "628ed813f78d0e3de1bc156c69cda827a1d5ef55c29b301e585fb02361159217",
+  "capture_archive_sha256": "0511fd6876a036edfc44f3ab7b326ce49011d9166e92c23b4f36b75b71362d20",
+  "review_runner": "1000010311",
+  "capture_runner": "1000010354",
+  "review_actual_junit_sha256": "13d3a3ab7eef89e2c6848577b702de2f66be639326349f3a4e3e9aa5622a1fc3",
+  "review_repeat_junit_sha256": "87e9a635b7a8072525054a6dbf0296979d5cfffbe97731e11d6fa2a41f330285",
+  "capture_actual_junit_sha256": "1e8371d0526e5735b357386c0e1cd37dd5f901ca1e28d0ca6019d9dc408d0b0e",
+  "captures": {
+    "chart-mobile-series-desktop-dark": {
+      "raw_sha256": "688238a854b65799728bbb3fd53d7f509a8caeb1c4946e2c0dc5980914f6f223",
+      "ordinary_within_job_repeat_changed_pixels": 0,
+      "path": "windows/chart/chart-mobile-series-desktop-dark.png"
+    },
+    "chart-mobile-series-desktop-light": {
+      "raw_sha256": "d7c87fd2e022e72ad936b8296f56a1874da28910d7c8a3747fe1a6b1f390a2d8",
+      "ordinary_within_job_repeat_changed_pixels": 42,
+      "path": "windows/chart/chart-mobile-series-desktop-light.png"
+    },
+    "trace-disclosure-open-desktop-dark": {
+      "raw_sha256": "b96aff0255155e0cd23c5eeec1f15ea7a684089aa6f08f69ce2aced913533ab7",
+      "ordinary_within_job_repeat_changed_pixels": 0,
+      "path": "windows/trace/trace-disclosure-open-desktop-dark.png"
+    },
+    "trace-disclosure-open-desktop-light": {
+      "raw_sha256": "2865bc57e0db0534eed95e0c3834da24807f24da54be09712ee9a97af0701242",
+      "ordinary_within_job_repeat_changed_pixels": 6,
+      "path": "windows/trace/trace-disclosure-open-desktop-light.png"
+    }
+  },
+  "review_artifact": "https://github.com/csdog/nsh-foundation/actions/runs/47227487193/artifacts/15786702953",
+  "capture_artifact": "https://github.com/csdog/nsh-foundation/actions/runs/47233068386/artifacts/15788463485",
+  "approval": "Independent first captures, complete 384x480 originals, identical bytes"
+}

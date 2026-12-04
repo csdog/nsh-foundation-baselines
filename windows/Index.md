@@ -19,7 +19,7 @@
 | 13 | Calendar | [2 张](./calendar/Index.md) | [参考与记录](https://github.com/csdog/shadcn-baselines/blob/3d48a3317291a3d33ae3102542b3120973aad043/calendar/Index.md) |
 | 14 | Card | [2 张](./card/Index.md) | [参考与记录](https://github.com/csdog/shadcn-baselines/blob/3d48a3317291a3d33ae3102542b3120973aad043/card/Index.md) |
 | 15 | Carousel | [2 张](./carousel/Index.md) | [参考与记录](https://github.com/csdog/shadcn-baselines/blob/3d48a3317291a3d33ae3102542b3120973aad043/carousel/Index.md) |
-| 16 | Chart | 待采集 | [参考与记录](https://github.com/csdog/shadcn-baselines/blob/3d48a3317291a3d33ae3102542b3120973aad043/chart/Index.md) |
+| 16 | Chart | [2 张](./chart/Index.md) | [参考与记录](https://github.com/csdog/shadcn-baselines/blob/3d48a3317291a3d33ae3102542b3120973aad043/chart/Index.md) |
 | 17 | Checkbox | [8 张](./checkbox/Index.md) | [参考与记录](https://github.com/csdog/shadcn-baselines/blob/3d48a3317291a3d33ae3102542b3120973aad043/checkbox/Index.md) |
 | 18 | Code Block | [2 张](./code-block/Index.md) | [参考与记录](https://github.com/csdog/shadcn-baselines/blob/3d48a3317291a3d33ae3102542b3120973aad043/code-block/Index.md) |
 | 19 | Collapsible | [2 张](./collapsible/Index.md) | [参考与记录](https://github.com/csdog/shadcn-baselines/blob/3d48a3317291a3d33ae3102542b3120973aad043/collapsible/Index.md) |
@@ -71,5 +71,5 @@
 | 65 | Toggle | [2 张](./toggle/Index.md) | [参考与记录](https://github.com/csdog/shadcn-baselines/blob/3d48a3317291a3d33ae3102542b3120973aad043/toggle/Index.md) |
 | 66 | Toggle Group | [2 张](./toggle-group/Index.md) | [参考与记录](https://github.com/csdog/shadcn-baselines/blob/3d48a3317291a3d33ae3102542b3120973aad043/toggle-group/Index.md) |
 | 67 | Tooltip | [4 张](./tooltip/Index.md) | [参考与记录](https://github.com/csdog/shadcn-baselines/blob/3d48a3317291a3d33ae3102542b3120973aad043/tooltip/Index.md) |
-| 68 | Trace | 待采集 | [参考与记录](https://github.com/csdog/shadcn-baselines/blob/3d48a3317291a3d33ae3102542b3120973aad043/trace/Index.md) |
+| 68 | Trace | [2 张](./trace/Index.md) | [参考与记录](https://github.com/csdog/shadcn-baselines/blob/3d48a3317291a3d33ae3102542b3120973aad043/trace/Index.md) |
 | 69 | Typography | [2 张](./typography/Index.md) | — |

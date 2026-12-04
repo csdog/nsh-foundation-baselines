@@ -46,7 +46,7 @@
 | 40 | Marker | [2 张](./marker/Index.md) | [参考与记录](https://github.com/csdog/shadcn-baselines/blob/3d48a3317291a3d33ae3102542b3120973aad043/marker/Index.md) |
 | 41 | Menubar | [2 张](./menubar/Index.md) | [参考与记录](https://github.com/csdog/shadcn-baselines/blob/3d48a3317291a3d33ae3102542b3120973aad043/menubar/Index.md) |
 | 42 | Message | [2 张](./message/Index.md) | [参考与记录](https://github.com/csdog/shadcn-baselines/blob/3d48a3317291a3d33ae3102542b3120973aad043/message/Index.md) |
-| 43 | Message Scroller | 待采集 | [参考与记录](https://github.com/csdog/shadcn-baselines/blob/3d48a3317291a3d33ae3102542b3120973aad043/message-scroller/Index.md) |
+| 43 | Message Scroller | [2 张](./message-scroller/Index.md) | [参考与记录](https://github.com/csdog/shadcn-baselines/blob/3d48a3317291a3d33ae3102542b3120973aad043/message-scroller/Index.md) |
 | 44 | Native Select | [2 张](./native-select/Index.md) | — |
 | 45 | Navigation Menu | [2 张](./navigation-menu/Index.md) | [参考与记录](https://github.com/csdog/shadcn-baselines/blob/3d48a3317291a3d33ae3102542b3120973aad043/navigation-menu/Index.md) |
 | 46 | Pagination | [2 张](./pagination/Index.md) | [参考与记录](https://github.com/csdog/shadcn-baselines/blob/3d48a3317291a3d33ae3102542b3120973aad043/pagination/Index.md) |
@@ -54,12 +54,12 @@
 | 48 | Progress | [2 张](./progress/Index.md) | [参考与记录](https://github.com/csdog/shadcn-baselines/blob/3d48a3317291a3d33ae3102542b3120973aad043/progress/Index.md) |
 | 49 | Questionnaire | [2 张](./questionnaire/Index.md) | [参考与记录](https://github.com/csdog/shadcn-baselines/blob/3d48a3317291a3d33ae3102542b3120973aad043/questionnaire/Index.md) |
 | 50 | Radio Group | [4 张](./radio-group/Index.md) | [参考与记录](https://github.com/csdog/shadcn-baselines/blob/3d48a3317291a3d33ae3102542b3120973aad043/radio-group/Index.md) |
-| 51 | Resizable | 待采集 | [参考与记录](https://github.com/csdog/shadcn-baselines/blob/3d48a3317291a3d33ae3102542b3120973aad043/resizable/Index.md) |
-| 52 | Scroll Area | 待采集 | [参考与记录](https://github.com/csdog/shadcn-baselines/blob/3d48a3317291a3d33ae3102542b3120973aad043/scroll-area/Index.md) |
+| 51 | Resizable | [2 张](./resizable/Index.md) | [参考与记录](https://github.com/csdog/shadcn-baselines/blob/3d48a3317291a3d33ae3102542b3120973aad043/resizable/Index.md) |
+| 52 | Scroll Area | [2 张](./scroll-area/Index.md) | [参考与记录](https://github.com/csdog/shadcn-baselines/blob/3d48a3317291a3d33ae3102542b3120973aad043/scroll-area/Index.md) |
 | 53 | Select | [10 张](./select/Index.md) | [参考与记录](https://github.com/csdog/shadcn-baselines/blob/3d48a3317291a3d33ae3102542b3120973aad043/select/Index.md) |
 | 54 | Separator | [2 张](./separator/Index.md) | [参考与记录](https://github.com/csdog/shadcn-baselines/blob/3d48a3317291a3d33ae3102542b3120973aad043/separator/Index.md) |
 | 55 | Sheet | [2 张](./sheet/Index.md) | [参考与记录](https://github.com/csdog/shadcn-baselines/blob/3d48a3317291a3d33ae3102542b3120973aad043/sheet/Index.md) |
-| 56 | Sidebar | 待采集 | [参考与记录](https://github.com/csdog/shadcn-baselines/blob/3d48a3317291a3d33ae3102542b3120973aad043/sidebar/Index.md) |
+| 56 | Sidebar | [2 张](./sidebar/Index.md) | [参考与记录](https://github.com/csdog/shadcn-baselines/blob/3d48a3317291a3d33ae3102542b3120973aad043/sidebar/Index.md) |
 | 57 | Skeleton | [2 张](./skeleton/Index.md) | [参考与记录](https://github.com/csdog/shadcn-baselines/blob/3d48a3317291a3d33ae3102542b3120973aad043/skeleton/Index.md) |
 | 58 | Slider | [4 张](./slider/Index.md) | [参考与记录](https://github.com/csdog/shadcn-baselines/blob/3d48a3317291a3d33ae3102542b3120973aad043/slider/Index.md) |
 | 59 | Spinner | [2 张](./spinner/Index.md) | [参考与记录](https://github.com/csdog/shadcn-baselines/blob/3d48a3317291a3d33ae3102542b3120973aad043/spinner/Index.md) |
@@ -71,5 +71,5 @@
 | 65 | Toggle | [2 张](./toggle/Index.md) | [参考与记录](https://github.com/csdog/shadcn-baselines/blob/3d48a3317291a3d33ae3102542b3120973aad043/toggle/Index.md) |
 | 66 | Toggle Group | [2 张](./toggle-group/Index.md) | [参考与记录](https://github.com/csdog/shadcn-baselines/blob/3d48a3317291a3d33ae3102542b3120973aad043/toggle-group/Index.md) |
 | 67 | Tooltip | 待采集 | [参考与记录](https://github.com/csdog/shadcn-baselines/blob/3d48a3317291a3d33ae3102542b3120973aad043/tooltip/Index.md) |
-| 68 | Trace | 待采集 | [参考与记录](https://github.com/csdog/shadcn-baselines/blob/3d48a3317291a3d33ae3102542b3120973aad043/trace/Index.md) |
+| 68 | Trace | [2 张](./trace/Index.md) | [参考与记录](https://github.com/csdog/shadcn-baselines/blob/3d48a3317291a3d33ae3102542b3120973aad043/trace/Index.md) |
 | 69 | Typography | [2 张](./typography/Index.md) | — |
