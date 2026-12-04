@@ -1,6 +1,57 @@
 {
-  "native_originals": 28,
+  "native_originals": 34,
   "archives": [
+    {
+      "run": {
+        "platform": "ios",
+        "mode": "review",
+        "checkout": "926ea1980c0667cf7ea54e3dcee711d62c49f7cd",
+        "baseline": "1ecd7a6e4a2a4b2ef1b7800ffbd16982b368ea0b",
+        "shadcn": "3d48a3317291a3d33ae3102542b3120973aad043",
+        "renderer": "Darwin 24.6.0 \u00b7 iPhone 16 Pro Max",
+        "build": ""
+      },
+      "artifact": "https://github.com/csdog/nsh-foundation/actions/runs/47224704088/artifacts/15788514496",
+      "archive_sha256": "c5bcd4690fc92356a0d108453e9f8f18d784a699149d1f8ea7f8bf83bf6564ba",
+      "native_junit": {
+        "actual": {
+          "sha256": "38f96a348d7bd709e14d27e911f3ed5b26720bf9e3200747df18f325c083911f",
+          "passed": 6,
+          "tested": 6
+        },
+        "repeat": {
+          "sha256": "a2f9180446567a975f969e0ffc989dc8a25ec4353dbd2cfebe15763aff91b5d0",
+          "passed": 6,
+          "tested": 6
+        }
+      },
+      "captures": {
+        "ios/combobox/combobox-filtered-phone-light.png": {
+          "sha256": "84c83b8716565afe2c304e39ef574c6b0df50c65409fe75aaa7e38fa511b7587",
+          "size": 243609
+        },
+        "ios/combobox/combobox-filtered-phone-dark.png": {
+          "sha256": "3932acd460feba65d0925a2da11801868552daffa3fd6f64e57e99ca720dba5a",
+          "size": 205966
+        },
+        "ios/message-scroller/message-scroller-opening-start-phone-dark.png": {
+          "sha256": "188898185918fded8bf986ed2159857ccfb780aa6fc4a6552641342b0026641a",
+          "size": 333922
+        },
+        "ios/message-scroller/message-scroller-opening-start-phone-light.png": {
+          "sha256": "40943ed44184eaeb2ad54767f722b52890fee2015700afd2be2da16f570dfe45",
+          "size": 304610
+        },
+        "ios/table/table-footer-initial-phone-light.png": {
+          "sha256": "847dc5cbee2bca23f1d12d8419a377b4d4dd8f5d5745c6ce75246b7dcba648e1",
+          "size": 194430
+        },
+        "ios/table/table-footer-initial-phone-dark.png": {
+          "sha256": "6c087984b28ab5380245f4611d4ea7e3e4888f7b93265de88e59f4b4020463a0",
+          "size": 229366
+        }
+      }
+    },
     {
       "run": {
         "platform": "android",
