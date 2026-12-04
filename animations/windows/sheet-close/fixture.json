@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "fixture": "sheet-motion",
+  "platform": "windows",
+  "theme": "light",
+  "client_size": [
+    1028,
+    749
+  ],
+  "display": {
+    "width": 1440,
+    "height": 900,
+    "refresh_hz": 64,
+    "dpi": 96
+  },
+  "recorder": "owned-client-dxgi-output-duplication",
+  "source": "1c385d51a086a771cef00a88a98a3bd9447327be",
+  "review": {
+    "run": 47265096469,
+    "attempt": 1,
+    "artifacts": {
+      "first": 15810070267,
+      "repeat": 15810195736,
+      "compare": 15810190926
+    }
+  },
+  "frames": {
+    "open": "eae3d3ad82153561215a3bd7811e5f05bcebee6fc248f929acd9d7035b1d9d90",
+    "closing": "130b7881b04d4f4789124073baf03ea1c0ea44e98cc8f4c0c525666051525393",
+    "settled": "e75f68d0c043b8b5fdf469497f9adf0e23d56a5a54c957331e506de7b76fa1d6"
+  }
+}

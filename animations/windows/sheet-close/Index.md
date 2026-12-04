@@ -1,8 +1,8 @@
 # Windows Sheet 关闭
 
-[动画基准索引](../../Index.md) · [原始归档](https://github.com/csdog/nsh-foundation/actions/runs/47086147649/artifacts/15709664787) · [逐帧差异](./comparison.md) · [来源与完整性记录](./review.json)
+[动画基准索引](../../Index.md) · [首拍原始归档](https://github.com/csdog/nsh-foundation/actions/runs/47265096469/artifacts/15810070267) · [复拍原始归档](https://github.com/csdog/nsh-foundation/actions/runs/47265096469/artifacts/15810195736) · [逐帧差异](./comparison.md) · [来源与完整性记录](./review.json) · [夹具清单](./fixture.json)
 
-在同一 1440×900、64 Hz、96 DPI 显示环境中，从两个独立窗口采集完整 1028×749 客户区。关闭中间帧由原始 WGC 帧和时间戳选取。整图差异为 0.153%，两个端点逐像素一致。归档中的比对报告已写出，随后 Windows 步骤摘要因默认编码失败。
+两个独立托管 Windows Runner 各用一个受管窗口运行同一 Sheet 独立夹具。Desktop Duplication 保存完整 1028×749 客户区，两轮关闭选帧均为各自编号从零开始的第 8 帧。关闭中间帧差异为 0.0692%，展开和关闭稳定帧逐像素一致。下表保存首拍原图，入场过程仍由完整 Sheet 场景单独验收。 [旧文档夹具](https://github.com/csdog/nsh-foundation-baselines/blob/f8ae856f9215bd02ba9e4115f83e674db2ccdb0b/animations/windows/sheet-close/Index.md)
 
 | 阶段 | 原图 |
 | --- | --- |
