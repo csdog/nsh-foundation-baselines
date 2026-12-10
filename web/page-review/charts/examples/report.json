@@ -1,0 +1,5178 @@
+{
+  "desktop-light": {
+    "chart-area-interactive": {
+      "actual": [
+        1336,
+        409
+      ],
+      "reference": [
+        1336,
+        410
+      ],
+      "referenceCropOrigin": [
+        0,
+        1
+      ],
+      "overlap": [
+        1336,
+        409
+      ],
+      "meanRgb": 0.3949
+    },
+    "chart-area-default": {
+      "actual": [
+        419,
+        388
+      ],
+      "reference": [
+        419,
+        389
+      ],
+      "referenceCropOrigin": [
+        0,
+        1
+      ],
+      "overlap": [
+        419,
+        388
+      ],
+      "meanRgb": 0.5759
+    },
+    "chart-area-linear": {
+      "actual": [
+        419,
+        388
+      ],
+      "reference": [
+        420,
+        389
+      ],
+      "referenceCropOrigin": [
+        1,
+        1
+      ],
+      "overlap": [
+        419,
+        388
+      ],
+      "meanRgb": 0.6916
+    },
+    "chart-area-step": {
+      "actual": [
+        419,
+        388
+      ],
+      "reference": [
+        420,
+        389
+      ],
+      "referenceCropOrigin": [
+        0,
+        1
+      ],
+      "overlap": [
+        419,
+        388
+      ],
+      "meanRgb": 0.6199
+    },
+    "chart-area-legend": {
+      "actual": [
+        419,
+        388
+      ],
+      "reference": [
+        419,
+        389
+      ],
+      "referenceCropOrigin": [
+        0,
+        1
+      ],
+      "overlap": [
+        419,
+        388
+      ],
+      "meanRgb": 0.8751
+    },
+    "chart-area-stacked": {
+      "actual": [
+        419,
+        388
+      ],
+      "reference": [
+        420,
+        389
+      ],
+      "referenceCropOrigin": [
+        1,
+        1
+      ],
+      "overlap": [
+        419,
+        388
+      ],
+      "meanRgb": 0.7362
+    },
+    "chart-area-stacked-expand": {
+      "actual": [
+        419,
+        388
+      ],
+      "reference": [
+        420,
+        389
+      ],
+      "referenceCropOrigin": [
+        0,
+        1
+      ],
+      "overlap": [
+        419,
+        388
+      ],
+      "meanRgb": 0.8099
+    },
+    "chart-area-icons": {
+      "actual": [
+        419,
+        388
+      ],
+      "reference": [
+        419,
+        389
+      ],
+      "referenceCropOrigin": [
+        0,
+        1
+      ],
+      "overlap": [
+        419,
+        388
+      ],
+      "meanRgb": 0.8574
+    },
+    "chart-area-gradient": {
+      "actual": [
+        419,
+        388
+      ],
+      "reference": [
+        420,
+        389
+      ],
+      "referenceCropOrigin": [
+        1,
+        1
+      ],
+      "overlap": [
+        419,
+        388
+      ],
+      "meanRgb": 0.8129
+    },
+    "chart-area-axes": {
+      "actual": [
+        419,
+        388
+      ],
+      "reference": [
+        420,
+        389
+      ],
+      "referenceCropOrigin": [
+        0,
+        1
+      ],
+      "overlap": [
+        419,
+        388
+      ],
+      "meanRgb": 0.8191
+    },
+    "chart-bar-interactive": {
+      "actual": [
+        1336,
+        424
+      ],
+      "reference": [
+        1336,
+        424
+      ],
+      "referenceCropOrigin": [
+        0,
+        1
+      ],
+      "overlap": [
+        1336,
+        423
+      ],
+      "meanRgb": 0.9697
+    },
+    "chart-bar-default": {
+      "actual": [
+        419,
+        388
+      ],
+      "reference": [
+        419,
+        389
+      ],
+      "referenceCropOrigin": [
+        0,
+        1
+      ],
+      "overlap": [
+        419,
+        388
+      ],
+      "meanRgb": 1.459
+    },
+    "chart-bar-horizontal": {
+      "actual": [
+        419,
+        388
+      ],
+      "reference": [
+        420,
+        389
+      ],
+      "referenceCropOrigin": [
+        1,
+        1
+      ],
+      "overlap": [
+        419,
+        388
+      ],
+      "meanRgb": 1.4241
+    },
+    "chart-bar-multiple": {
+      "actual": [
+        419,
+        388
+      ],
+      "reference": [
+        420,
+        389
+      ],
+      "referenceCropOrigin": [
+        0,
+        1
+      ],
+      "overlap": [
+        419,
+        388
+      ],
+      "meanRgb": 1.1548
+    },
+    "chart-bar-stacked": {
+      "actual": [
+        419,
+        388
+      ],
+      "reference": [
+        419,
+        389
+      ],
+      "referenceCropOrigin": [
+        0,
+        1
+      ],
+      "overlap": [
+        419,
+        388
+      ],
+      "meanRgb": 1.1078
+    },
+    "chart-bar-label": {
+      "actual": [
+        419,
+        388
+      ],
+      "reference": [
+        420,
+        389
+      ],
+      "referenceCropOrigin": [
+        1,
+        1
+      ],
+      "overlap": [
+        419,
+        388
+      ],
+      "meanRgb": 0.989
+    },
+    "chart-bar-label-custom": {
+      "actual": [
+        419,
+        388
+      ],
+      "reference": [
+        420,
+        389
+      ],
+      "referenceCropOrigin": [
+        0,
+        1
+      ],
+      "overlap": [
+        419,
+        388
+      ],
+      "meanRgb": 1.2795
+    },
+    "chart-bar-mixed": {
+      "actual": [
+        419,
+        388
+      ],
+      "reference": [
+        419,
+        389
+      ],
+      "referenceCropOrigin": [
+        0,
+        1
+      ],
+      "overlap": [
+        419,
+        388
+      ],
+      "meanRgb": 1.3287
+    },
+    "chart-bar-active": {
+      "actual": [
+        419,
+        388
+      ],
+      "reference": [
+        420,
+        389
+      ],
+      "referenceCropOrigin": [
+        1,
+        1
+      ],
+      "overlap": [
+        419,
+        388
+      ],
+      "meanRgb": 2.0321
+    },
+    "chart-bar-negative": {
+      "actual": [
+        419,
+        388
+      ],
+      "reference": [
+        420,
+        389
+      ],
+      "referenceCropOrigin": [
+        0,
+        1
+      ],
+      "overlap": [
+        419,
+        388
+      ],
+      "meanRgb": 0.7629
+    },
+    "chart-line-interactive": {
+      "actual": [
+        1336,
+        424
+      ],
+      "reference": [
+        1336,
+        424
+      ],
+      "referenceCropOrigin": [
+        0,
+        1
+      ],
+      "overlap": [
+        1336,
+        423
+      ],
+      "meanRgb": 0.8578
+    },
+    "chart-line-default": {
+      "actual": [
+        419,
+        388
+      ],
+      "reference": [
+        419,
+        389
+      ],
+      "referenceCropOrigin": [
+        0,
+        1
+      ],
+      "overlap": [
+        419,
+        388
+      ],
+      "meanRgb": 0.9377
+    },
+    "chart-line-linear": {
+      "actual": [
+        419,
+        388
+      ],
+      "reference": [
+        420,
+        389
+      ],
+      "referenceCropOrigin": [
+        1,
+        1
+      ],
+      "overlap": [
+        419,
+        388
+      ],
+      "meanRgb": 1.0356
+    },
+    "chart-line-step": {
+      "actual": [
+        419,
+        388
+      ],
+      "reference": [
+        420,
+        389
+      ],
+      "referenceCropOrigin": [
+        0,
+        1
+      ],
+      "overlap": [
+        419,
+        388
+      ],
+      "meanRgb": 0.9606
+    },
+    "chart-line-multiple": {
+      "actual": [
+        419,
+        388
+      ],
+      "reference": [
+        419,
+        389
+      ],
+      "referenceCropOrigin": [
+        0,
+        1
+      ],
+      "overlap": [
+        419,
+        388
+      ],
+      "meanRgb": 0.6493
+    },
+    "chart-line-dots": {
+      "actual": [
+        419,
+        388
+      ],
+      "reference": [
+        420,
+        389
+      ],
+      "referenceCropOrigin": [
+        1,
+        1
+      ],
+      "overlap": [
+        419,
+        388
+      ],
+      "meanRgb": 1.0417
+    },
+    "chart-line-dots-custom": {
+      "actual": [
+        419,
+        388
+      ],
+      "reference": [
+        420,
+        389
+      ],
+      "referenceCropOrigin": [
+        0,
+        1
+      ],
+      "overlap": [
+        419,
+        388
+      ],
+      "meanRgb": 1.328
+    },
+    "chart-line-dots-colors": {
+      "actual": [
+        419,
+        388
+      ],
+      "reference": [
+        419,
+        389
+      ],
+      "referenceCropOrigin": [
+        0,
+        1
+      ],
+      "overlap": [
+        419,
+        388
+      ],
+      "meanRgb": 0.5918
+    },
+    "chart-line-label": {
+      "actual": [
+        419,
+        388
+      ],
+      "reference": [
+        420,
+        389
+      ],
+      "referenceCropOrigin": [
+        1,
+        1
+      ],
+      "overlap": [
+        419,
+        388
+      ],
+      "meanRgb": 1.2647
+    },
+    "chart-line-label-custom": {
+      "actual": [
+        419,
+        388
+      ],
+      "reference": [
+        420,
+        389
+      ],
+      "referenceCropOrigin": [
+        0,
+        1
+      ],
+      "overlap": [
+        419,
+        388
+      ],
+      "meanRgb": 0.8364
+    },
+    "chart-pie-simple": {
+      "actual": [
+        419,
+        430
+      ],
+      "reference": [
+        419,
+        431
+      ],
+      "referenceCropOrigin": [
+        0,
+        1
+      ],
+      "overlap": [
+        419,
+        430
+      ],
+      "meanRgb": 0.2344
+    },
+    "chart-pie-separator-none": {
+      "actual": [
+        419,
+        430
+      ],
+      "reference": [
+        420,
+        431
+      ],
+      "referenceCropOrigin": [
+        1,
+        1
+      ],
+      "overlap": [
+        419,
+        430
+      ],
+      "meanRgb": 0.4344
+    },
+    "chart-pie-label": {
+      "actual": [
+        419,
+        430
+      ],
+      "reference": [
+        420,
+        431
+      ],
+      "referenceCropOrigin": [
+        0,
+        1
+      ],
+      "overlap": [
+        419,
+        430
+      ],
+      "meanRgb": 0.3051
+    },
+    "chart-pie-label-custom": {
+      "actual": [
+        419,
+        430
+      ],
+      "reference": [
+        419,
+        431
+      ],
+      "referenceCropOrigin": [
+        0,
+        1
+      ],
+      "overlap": [
+        419,
+        430
+      ],
+      "meanRgb": 0.378
+    },
+    "chart-pie-label-list": {
+      "actual": [
+        419,
+        430
+      ],
+      "reference": [
+        420,
+        431
+      ],
+      "referenceCropOrigin": [
+        1,
+        1
+      ],
+      "overlap": [
+        419,
+        430
+      ],
+      "meanRgb": 0.3864
+    },
+    "chart-pie-legend": {
+      "actual": [
+        419,
+        418
+      ],
+      "reference": [
+        420,
+        419
+      ],
+      "referenceCropOrigin": [
+        0,
+        1
+      ],
+      "overlap": [
+        419,
+        418
+      ],
+      "meanRgb": 0.4862
+    },
+    "chart-pie-donut": {
+      "actual": [
+        419,
+        430
+      ],
+      "reference": [
+        419,
+        431
+      ],
+      "referenceCropOrigin": [
+        0,
+        1
+      ],
+      "overlap": [
+        419,
+        430
+      ],
+      "meanRgb": 0.3009
+    },
+    "chart-pie-donut-active": {
+      "actual": [
+        419,
+        430
+      ],
+      "reference": [
+        420,
+        431
+      ],
+      "referenceCropOrigin": [
+        1,
+        1
+      ],
+      "overlap": [
+        419,
+        430
+      ],
+      "meanRgb": 0.4226
+    },
+    "chart-pie-donut-text": {
+      "actual": [
+        419,
+        430
+      ],
+      "reference": [
+        420,
+        431
+      ],
+      "referenceCropOrigin": [
+        0,
+        1
+      ],
+      "overlap": [
+        419,
+        430
+      ],
+      "meanRgb": 0.5528
+    },
+    "chart-pie-stacked": {
+      "actual": [
+        419,
+        430
+      ],
+      "reference": [
+        419,
+        431
+      ],
+      "referenceCropOrigin": [
+        0,
+        1
+      ],
+      "overlap": [
+        419,
+        430
+      ],
+      "meanRgb": 0.334
+    },
+    "chart-pie-interactive": {
+      "actual": [
+        419,
+        458
+      ],
+      "reference": [
+        420,
+        459
+      ],
+      "referenceCropOrigin": [
+        1,
+        1
+      ],
+      "overlap": [
+        419,
+        458
+      ],
+      "meanRgb": 0.9196
+    },
+    "chart-radar-default": {
+      "actual": [
+        419,
+        447
+      ],
+      "reference": [
+        419,
+        447
+      ],
+      "referenceCropOrigin": [
+        0,
+        1
+      ],
+      "overlap": [
+        419,
+        446
+      ],
+      "meanRgb": 0.5928
+    },
+    "chart-radar-dots": {
+      "actual": [
+        419,
+        431
+      ],
+      "reference": [
+        420,
+        431
+      ],
+      "referenceCropOrigin": [
+        1,
+        1
+      ],
+      "overlap": [
+        419,
+        430
+      ],
+      "meanRgb": 0.7247
+    },
+    "chart-radar-lines-only": {
+      "actual": [
+        419,
+        447
+      ],
+      "reference": [
+        420,
+        447
+      ],
+      "referenceCropOrigin": [
+        0,
+        1
+      ],
+      "overlap": [
+        419,
+        446
+      ],
+      "meanRgb": 0.6768
+    },
+    "chart-radar-label-custom": {
+      "actual": [
+        419,
+        447
+      ],
+      "reference": [
+        419,
+        447
+      ],
+      "referenceCropOrigin": [
+        0,
+        1
+      ],
+      "overlap": [
+        419,
+        446
+      ],
+      "meanRgb": 1.305
+    },
+    "chart-radar-grid-custom": {
+      "actual": [
+        419,
+        447
+      ],
+      "reference": [
+        420,
+        447
+      ],
+      "referenceCropOrigin": [
+        1,
+        1
+      ],
+      "overlap": [
+        419,
+        446
+      ],
+      "meanRgb": 0.8901
+    },
+    "chart-radar-grid-none": {
+      "actual": [
+        419,
+        447
+      ],
+      "reference": [
+        420,
+        447
+      ],
+      "referenceCropOrigin": [
+        0,
+        1
+      ],
+      "overlap": [
+        419,
+        446
+      ],
+      "meanRgb": 0.6795
+    },
+    "chart-radar-grid-circle": {
+      "actual": [
+        419,
+        447
+      ],
+      "reference": [
+        419,
+        447
+      ],
+      "referenceCropOrigin": [
+        0,
+        1
+      ],
+      "overlap": [
+        419,
+        446
+      ],
+      "meanRgb": 0.6943
+    },
+    "chart-radar-grid-circle-no-lines": {
+      "actual": [
+        419,
+        447
+      ],
+      "reference": [
+        420,
+        447
+      ],
+      "referenceCropOrigin": [
+        1,
+        1
+      ],
+      "overlap": [
+        419,
+        446
+      ],
+      "meanRgb": 0.8237
+    },
+    "chart-radar-grid-circle-fill": {
+      "actual": [
+        419,
+        447
+      ],
+      "reference": [
+        420,
+        447
+      ],
+      "referenceCropOrigin": [
+        0,
+        1
+      ],
+      "overlap": [
+        419,
+        446
+      ],
+      "meanRgb": 0.8206
+    },
+    "chart-radar-grid-fill": {
+      "actual": [
+        419,
+        447
+      ],
+      "reference": [
+        419,
+        447
+      ],
+      "referenceCropOrigin": [
+        0,
+        1
+      ],
+      "overlap": [
+        419,
+        446
+      ],
+      "meanRgb": 0.7085
+    },
+    "chart-radar-multiple": {
+      "actual": [
+        419,
+        447
+      ],
+      "reference": [
+        420,
+        447
+      ],
+      "referenceCropOrigin": [
+        1,
+        1
+      ],
+      "overlap": [
+        419,
+        446
+      ],
+      "meanRgb": 0.7352
+    },
+    "chart-radar-legend": {
+      "actual": [
+        419,
+        447
+      ],
+      "reference": [
+        420,
+        447
+      ],
+      "referenceCropOrigin": [
+        0,
+        1
+      ],
+      "overlap": [
+        419,
+        446
+      ],
+      "meanRgb": 0.8674
+    },
+    "chart-radial-simple": {
+      "actual": [
+        419,
+        430
+      ],
+      "reference": [
+        419,
+        431
+      ],
+      "referenceCropOrigin": [
+        0,
+        1
+      ],
+      "overlap": [
+        419,
+        430
+      ],
+      "meanRgb": 0.4067
+    },
+    "chart-radial-label": {
+      "actual": [
+        419,
+        430
+      ],
+      "reference": [
+        420,
+        431
+      ],
+      "referenceCropOrigin": [
+        1,
+        1
+      ],
+      "overlap": [
+        419,
+        430
+      ],
+      "meanRgb": 0.8261
+    },
+    "chart-radial-grid": {
+      "actual": [
+        419,
+        430
+      ],
+      "reference": [
+        420,
+        431
+      ],
+      "referenceCropOrigin": [
+        0,
+        1
+      ],
+      "overlap": [
+        419,
+        430
+      ],
+      "meanRgb": 0.4386
+    },
+    "chart-radial-text": {
+      "actual": [
+        419,
+        430
+      ],
+      "reference": [
+        419,
+        431
+      ],
+      "referenceCropOrigin": [
+        0,
+        1
+      ],
+      "overlap": [
+        419,
+        430
+      ],
+      "meanRgb": 0.5136
+    },
+    "chart-radial-shape": {
+      "actual": [
+        419,
+        430
+      ],
+      "reference": [
+        420,
+        431
+      ],
+      "referenceCropOrigin": [
+        1,
+        1
+      ],
+      "overlap": [
+        419,
+        430
+      ],
+      "meanRgb": 0.6005
+    },
+    "chart-radial-stacked": {
+      "actual": [
+        419,
+        430
+      ],
+      "reference": [
+        420,
+        431
+      ],
+      "referenceCropOrigin": [
+        0,
+        1
+      ],
+      "overlap": [
+        419,
+        430
+      ],
+      "meanRgb": 0.619
+    },
+    "chart-tooltip-default": {
+      "actual": [
+        419,
+        327
+      ],
+      "reference": [
+        419,
+        327
+      ],
+      "referenceCropOrigin": [
+        0,
+        1
+      ],
+      "overlap": [
+        419,
+        326
+      ],
+      "meanRgb": 1.1258
+    },
+    "chart-tooltip-indicator-line": {
+      "actual": [
+        419,
+        327
+      ],
+      "reference": [
+        420,
+        327
+      ],
+      "referenceCropOrigin": [
+        1,
+        1
+      ],
+      "overlap": [
+        419,
+        326
+      ],
+      "meanRgb": 1.1688
+    },
+    "chart-tooltip-indicator-none": {
+      "actual": [
+        419,
+        327
+      ],
+      "reference": [
+        420,
+        327
+      ],
+      "referenceCropOrigin": [
+        0,
+        1
+      ],
+      "overlap": [
+        419,
+        326
+      ],
+      "meanRgb": 1.0907
+    },
+    "chart-tooltip-label-custom": {
+      "actual": [
+        419,
+        327
+      ],
+      "reference": [
+        419,
+        327
+      ],
+      "referenceCropOrigin": [
+        0,
+        1
+      ],
+      "overlap": [
+        419,
+        326
+      ],
+      "meanRgb": 1.1929
+    },
+    "chart-tooltip-label-formatter": {
+      "actual": [
+        419,
+        327
+      ],
+      "reference": [
+        420,
+        327
+      ],
+      "referenceCropOrigin": [
+        1,
+        1
+      ],
+      "overlap": [
+        419,
+        326
+      ],
+      "meanRgb": 1.1854
+    },
+    "chart-tooltip-label-none": {
+      "actual": [
+        419,
+        327
+      ],
+      "reference": [
+        420,
+        327
+      ],
+      "referenceCropOrigin": [
+        0,
+        1
+      ],
+      "overlap": [
+        419,
+        326
+      ],
+      "meanRgb": 1.0202
+    },
+    "chart-tooltip-formatter": {
+      "actual": [
+        419,
+        327
+      ],
+      "reference": [
+        419,
+        327
+      ],
+      "referenceCropOrigin": [
+        0,
+        1
+      ],
+      "overlap": [
+        419,
+        326
+      ],
+      "meanRgb": 1.1821
+    },
+    "chart-tooltip-icons": {
+      "actual": [
+        419,
+        327
+      ],
+      "reference": [
+        420,
+        327
+      ],
+      "referenceCropOrigin": [
+        1,
+        1
+      ],
+      "overlap": [
+        419,
+        326
+      ],
+      "meanRgb": 1.0586
+    },
+    "chart-tooltip-advanced": {
+      "actual": [
+        419,
+        327
+      ],
+      "reference": [
+        420,
+        327
+      ],
+      "referenceCropOrigin": [
+        0,
+        1
+      ],
+      "overlap": [
+        419,
+        326
+      ],
+      "meanRgb": 1.3934
+    }
+  },
+  "desktop-dark": {
+    "chart-area-interactive": {
+      "actual": [
+        1336,
+        409
+      ],
+      "reference": [
+        1336,
+        410
+      ],
+      "referenceCropOrigin": [
+        0,
+        1
+      ],
+      "overlap": [
+        1336,
+        409
+      ],
+      "meanRgb": 0.4534
+    },
+    "chart-area-default": {
+      "actual": [
+        419,
+        388
+      ],
+      "reference": [
+        419,
+        389
+      ],
+      "referenceCropOrigin": [
+        0,
+        1
+      ],
+      "overlap": [
+        419,
+        388
+      ],
+      "meanRgb": 0.8654
+    },
+    "chart-area-linear": {
+      "actual": [
+        419,
+        388
+      ],
+      "reference": [
+        420,
+        389
+      ],
+      "referenceCropOrigin": [
+        1,
+        1
+      ],
+      "overlap": [
+        419,
+        388
+      ],
+      "meanRgb": 0.9791
+    },
+    "chart-area-step": {
+      "actual": [
+        419,
+        388
+      ],
+      "reference": [
+        420,
+        389
+      ],
+      "referenceCropOrigin": [
+        0,
+        1
+      ],
+      "overlap": [
+        419,
+        388
+      ],
+      "meanRgb": 0.8833
+    },
+    "chart-area-legend": {
+      "actual": [
+        419,
+        388
+      ],
+      "reference": [
+        419,
+        389
+      ],
+      "referenceCropOrigin": [
+        0,
+        1
+      ],
+      "overlap": [
+        419,
+        388
+      ],
+      "meanRgb": 1.0894
+    },
+    "chart-area-stacked": {
+      "actual": [
+        419,
+        388
+      ],
+      "reference": [
+        420,
+        389
+      ],
+      "referenceCropOrigin": [
+        1,
+        1
+      ],
+      "overlap": [
+        419,
+        388
+      ],
+      "meanRgb": 1.0457
+    },
+    "chart-area-stacked-expand": {
+      "actual": [
+        419,
+        388
+      ],
+      "reference": [
+        420,
+        389
+      ],
+      "referenceCropOrigin": [
+        0,
+        1
+      ],
+      "overlap": [
+        419,
+        388
+      ],
+      "meanRgb": 1.1418
+    },
+    "chart-area-icons": {
+      "actual": [
+        419,
+        388
+      ],
+      "reference": [
+        419,
+        389
+      ],
+      "referenceCropOrigin": [
+        0,
+        1
+      ],
+      "overlap": [
+        419,
+        388
+      ],
+      "meanRgb": 1.0733
+    },
+    "chart-area-gradient": {
+      "actual": [
+        419,
+        388
+      ],
+      "reference": [
+        420,
+        389
+      ],
+      "referenceCropOrigin": [
+        1,
+        1
+      ],
+      "overlap": [
+        419,
+        388
+      ],
+      "meanRgb": 0.8549
+    },
+    "chart-area-axes": {
+      "actual": [
+        419,
+        388
+      ],
+      "reference": [
+        420,
+        389
+      ],
+      "referenceCropOrigin": [
+        0,
+        1
+      ],
+      "overlap": [
+        419,
+        388
+      ],
+      "meanRgb": 1.0524
+    },
+    "chart-bar-interactive": {
+      "actual": [
+        1336,
+        424
+      ],
+      "reference": [
+        1336,
+        424
+      ],
+      "referenceCropOrigin": [
+        0,
+        1
+      ],
+      "overlap": [
+        1336,
+        423
+      ],
+      "meanRgb": 0.9416
+    },
+    "chart-bar-default": {
+      "actual": [
+        419,
+        388
+      ],
+      "reference": [
+        419,
+        389
+      ],
+      "referenceCropOrigin": [
+        0,
+        1
+      ],
+      "overlap": [
+        419,
+        388
+      ],
+      "meanRgb": 1.9492
+    },
+    "chart-bar-horizontal": {
+      "actual": [
+        419,
+        388
+      ],
+      "reference": [
+        420,
+        389
+      ],
+      "referenceCropOrigin": [
+        1,
+        1
+      ],
+      "overlap": [
+        419,
+        388
+      ],
+      "meanRgb": 1.944
+    },
+    "chart-bar-multiple": {
+      "actual": [
+        419,
+        388
+      ],
+      "reference": [
+        420,
+        389
+      ],
+      "referenceCropOrigin": [
+        0,
+        1
+      ],
+      "overlap": [
+        419,
+        388
+      ],
+      "meanRgb": 1.1751
+    },
+    "chart-bar-stacked": {
+      "actual": [
+        419,
+        388
+      ],
+      "reference": [
+        419,
+        389
+      ],
+      "referenceCropOrigin": [
+        0,
+        1
+      ],
+      "overlap": [
+        419,
+        388
+      ],
+      "meanRgb": 1.1794
+    },
+    "chart-bar-label": {
+      "actual": [
+        419,
+        388
+      ],
+      "reference": [
+        420,
+        389
+      ],
+      "referenceCropOrigin": [
+        1,
+        1
+      ],
+      "overlap": [
+        419,
+        388
+      ],
+      "meanRgb": 0.9704
+    },
+    "chart-bar-label-custom": {
+      "actual": [
+        419,
+        388
+      ],
+      "reference": [
+        420,
+        389
+      ],
+      "referenceCropOrigin": [
+        0,
+        1
+      ],
+      "overlap": [
+        419,
+        388
+      ],
+      "meanRgb": 1.1939
+    },
+    "chart-bar-mixed": {
+      "actual": [
+        419,
+        388
+      ],
+      "reference": [
+        419,
+        389
+      ],
+      "referenceCropOrigin": [
+        0,
+        1
+      ],
+      "overlap": [
+        419,
+        388
+      ],
+      "meanRgb": 1.2478
+    },
+    "chart-bar-active": {
+      "actual": [
+        419,
+        388
+      ],
+      "reference": [
+        420,
+        389
+      ],
+      "referenceCropOrigin": [
+        1,
+        1
+      ],
+      "overlap": [
+        419,
+        388
+      ],
+      "meanRgb": 1.789
+    },
+    "chart-bar-negative": {
+      "actual": [
+        419,
+        388
+      ],
+      "reference": [
+        420,
+        389
+      ],
+      "referenceCropOrigin": [
+        0,
+        1
+      ],
+      "overlap": [
+        419,
+        388
+      ],
+      "meanRgb": 1.0974
+    },
+    "chart-line-interactive": {
+      "actual": [
+        1336,
+        424
+      ],
+      "reference": [
+        1336,
+        424
+      ],
+      "referenceCropOrigin": [
+        0,
+        1
+      ],
+      "overlap": [
+        1336,
+        423
+      ],
+      "meanRgb": 0.9544
+    },
+    "chart-line-default": {
+      "actual": [
+        419,
+        388
+      ],
+      "reference": [
+        419,
+        389
+      ],
+      "referenceCropOrigin": [
+        0,
+        1
+      ],
+      "overlap": [
+        419,
+        388
+      ],
+      "meanRgb": 0.9514
+    },
+    "chart-line-linear": {
+      "actual": [
+        419,
+        388
+      ],
+      "reference": [
+        420,
+        389
+      ],
+      "referenceCropOrigin": [
+        1,
+        1
+      ],
+      "overlap": [
+        419,
+        388
+      ],
+      "meanRgb": 1.0171
+    },
+    "chart-line-step": {
+      "actual": [
+        419,
+        388
+      ],
+      "reference": [
+        420,
+        389
+      ],
+      "referenceCropOrigin": [
+        0,
+        1
+      ],
+      "overlap": [
+        419,
+        388
+      ],
+      "meanRgb": 0.9138
+    },
+    "chart-line-multiple": {
+      "actual": [
+        419,
+        388
+      ],
+      "reference": [
+        419,
+        389
+      ],
+      "referenceCropOrigin": [
+        0,
+        1
+      ],
+      "overlap": [
+        419,
+        388
+      ],
+      "meanRgb": 0.6352
+    },
+    "chart-line-dots": {
+      "actual": [
+        419,
+        388
+      ],
+      "reference": [
+        420,
+        389
+      ],
+      "referenceCropOrigin": [
+        1,
+        1
+      ],
+      "overlap": [
+        419,
+        388
+      ],
+      "meanRgb": 1.0644
+    },
+    "chart-line-dots-custom": {
+      "actual": [
+        419,
+        388
+      ],
+      "reference": [
+        420,
+        389
+      ],
+      "referenceCropOrigin": [
+        0,
+        1
+      ],
+      "overlap": [
+        419,
+        388
+      ],
+      "meanRgb": 1.4493
+    },
+    "chart-line-dots-colors": {
+      "actual": [
+        419,
+        388
+      ],
+      "reference": [
+        419,
+        389
+      ],
+      "referenceCropOrigin": [
+        0,
+        1
+      ],
+      "overlap": [
+        419,
+        388
+      ],
+      "meanRgb": 0.528
+    },
+    "chart-line-label": {
+      "actual": [
+        419,
+        388
+      ],
+      "reference": [
+        420,
+        389
+      ],
+      "referenceCropOrigin": [
+        1,
+        1
+      ],
+      "overlap": [
+        419,
+        388
+      ],
+      "meanRgb": 1.279
+    },
+    "chart-line-label-custom": {
+      "actual": [
+        419,
+        388
+      ],
+      "reference": [
+        420,
+        389
+      ],
+      "referenceCropOrigin": [
+        0,
+        1
+      ],
+      "overlap": [
+        419,
+        388
+      ],
+      "meanRgb": 0.7188
+    },
+    "chart-pie-simple": {
+      "actual": [
+        419,
+        430
+      ],
+      "reference": [
+        419,
+        431
+      ],
+      "referenceCropOrigin": [
+        0,
+        1
+      ],
+      "overlap": [
+        419,
+        430
+      ],
+      "meanRgb": 0.2228
+    },
+    "chart-pie-separator-none": {
+      "actual": [
+        419,
+        430
+      ],
+      "reference": [
+        420,
+        431
+      ],
+      "referenceCropOrigin": [
+        1,
+        1
+      ],
+      "overlap": [
+        419,
+        430
+      ],
+      "meanRgb": 0.4257
+    },
+    "chart-pie-label": {
+      "actual": [
+        419,
+        430
+      ],
+      "reference": [
+        420,
+        431
+      ],
+      "referenceCropOrigin": [
+        0,
+        1
+      ],
+      "overlap": [
+        419,
+        430
+      ],
+      "meanRgb": 0.2721
+    },
+    "chart-pie-label-custom": {
+      "actual": [
+        419,
+        430
+      ],
+      "reference": [
+        419,
+        431
+      ],
+      "referenceCropOrigin": [
+        0,
+        1
+      ],
+      "overlap": [
+        419,
+        430
+      ],
+      "meanRgb": 0.3364
+    },
+    "chart-pie-label-list": {
+      "actual": [
+        419,
+        430
+      ],
+      "reference": [
+        420,
+        431
+      ],
+      "referenceCropOrigin": [
+        1,
+        1
+      ],
+      "overlap": [
+        419,
+        430
+      ],
+      "meanRgb": 0.3847
+    },
+    "chart-pie-legend": {
+      "actual": [
+        419,
+        418
+      ],
+      "reference": [
+        420,
+        419
+      ],
+      "referenceCropOrigin": [
+        0,
+        1
+      ],
+      "overlap": [
+        419,
+        418
+      ],
+      "meanRgb": 0.4464
+    },
+    "chart-pie-donut": {
+      "actual": [
+        419,
+        430
+      ],
+      "reference": [
+        419,
+        431
+      ],
+      "referenceCropOrigin": [
+        0,
+        1
+      ],
+      "overlap": [
+        419,
+        430
+      ],
+      "meanRgb": 0.285
+    },
+    "chart-pie-donut-active": {
+      "actual": [
+        419,
+        430
+      ],
+      "reference": [
+        420,
+        431
+      ],
+      "referenceCropOrigin": [
+        1,
+        1
+      ],
+      "overlap": [
+        419,
+        430
+      ],
+      "meanRgb": 0.4342
+    },
+    "chart-pie-donut-text": {
+      "actual": [
+        419,
+        430
+      ],
+      "reference": [
+        420,
+        431
+      ],
+      "referenceCropOrigin": [
+        0,
+        1
+      ],
+      "overlap": [
+        419,
+        430
+      ],
+      "meanRgb": 0.4716
+    },
+    "chart-pie-stacked": {
+      "actual": [
+        419,
+        430
+      ],
+      "reference": [
+        419,
+        431
+      ],
+      "referenceCropOrigin": [
+        0,
+        1
+      ],
+      "overlap": [
+        419,
+        430
+      ],
+      "meanRgb": 0.297
+    },
+    "chart-pie-interactive": {
+      "actual": [
+        419,
+        458
+      ],
+      "reference": [
+        420,
+        459
+      ],
+      "referenceCropOrigin": [
+        1,
+        1
+      ],
+      "overlap": [
+        419,
+        458
+      ],
+      "meanRgb": 0.9133
+    },
+    "chart-radar-default": {
+      "actual": [
+        419,
+        447
+      ],
+      "reference": [
+        419,
+        447
+      ],
+      "referenceCropOrigin": [
+        0,
+        1
+      ],
+      "overlap": [
+        419,
+        446
+      ],
+      "meanRgb": 0.6264
+    },
+    "chart-radar-dots": {
+      "actual": [
+        419,
+        431
+      ],
+      "reference": [
+        420,
+        431
+      ],
+      "referenceCropOrigin": [
+        1,
+        1
+      ],
+      "overlap": [
+        419,
+        430
+      ],
+      "meanRgb": 0.7931
+    },
+    "chart-radar-lines-only": {
+      "actual": [
+        419,
+        447
+      ],
+      "reference": [
+        420,
+        447
+      ],
+      "referenceCropOrigin": [
+        0,
+        1
+      ],
+      "overlap": [
+        419,
+        446
+      ],
+      "meanRgb": 0.6392
+    },
+    "chart-radar-label-custom": {
+      "actual": [
+        419,
+        447
+      ],
+      "reference": [
+        419,
+        447
+      ],
+      "referenceCropOrigin": [
+        0,
+        1
+      ],
+      "overlap": [
+        419,
+        446
+      ],
+      "meanRgb": 1.7673
+    },
+    "chart-radar-grid-custom": {
+      "actual": [
+        419,
+        447
+      ],
+      "reference": [
+        420,
+        447
+      ],
+      "referenceCropOrigin": [
+        1,
+        1
+      ],
+      "overlap": [
+        419,
+        446
+      ],
+      "meanRgb": 0.9131
+    },
+    "chart-radar-grid-none": {
+      "actual": [
+        419,
+        447
+      ],
+      "reference": [
+        420,
+        447
+      ],
+      "referenceCropOrigin": [
+        0,
+        1
+      ],
+      "overlap": [
+        419,
+        446
+      ],
+      "meanRgb": 0.7161
+    },
+    "chart-radar-grid-circle": {
+      "actual": [
+        419,
+        447
+      ],
+      "reference": [
+        419,
+        447
+      ],
+      "referenceCropOrigin": [
+        0,
+        1
+      ],
+      "overlap": [
+        419,
+        446
+      ],
+      "meanRgb": 0.7326
+    },
+    "chart-radar-grid-circle-no-lines": {
+      "actual": [
+        419,
+        447
+      ],
+      "reference": [
+        420,
+        447
+      ],
+      "referenceCropOrigin": [
+        1,
+        1
+      ],
+      "overlap": [
+        419,
+        446
+      ],
+      "meanRgb": 0.8713
+    },
+    "chart-radar-grid-circle-fill": {
+      "actual": [
+        419,
+        447
+      ],
+      "reference": [
+        420,
+        447
+      ],
+      "referenceCropOrigin": [
+        0,
+        1
+      ],
+      "overlap": [
+        419,
+        446
+      ],
+      "meanRgb": 0.9505
+    },
+    "chart-radar-grid-fill": {
+      "actual": [
+        419,
+        447
+      ],
+      "reference": [
+        419,
+        447
+      ],
+      "referenceCropOrigin": [
+        0,
+        1
+      ],
+      "overlap": [
+        419,
+        446
+      ],
+      "meanRgb": 0.8088
+    },
+    "chart-radar-multiple": {
+      "actual": [
+        419,
+        447
+      ],
+      "reference": [
+        420,
+        447
+      ],
+      "referenceCropOrigin": [
+        1,
+        1
+      ],
+      "overlap": [
+        419,
+        446
+      ],
+      "meanRgb": 0.7461
+    },
+    "chart-radar-legend": {
+      "actual": [
+        419,
+        447
+      ],
+      "reference": [
+        420,
+        447
+      ],
+      "referenceCropOrigin": [
+        0,
+        1
+      ],
+      "overlap": [
+        419,
+        446
+      ],
+      "meanRgb": 0.8626
+    },
+    "chart-radial-simple": {
+      "actual": [
+        419,
+        430
+      ],
+      "reference": [
+        419,
+        431
+      ],
+      "referenceCropOrigin": [
+        0,
+        1
+      ],
+      "overlap": [
+        419,
+        430
+      ],
+      "meanRgb": 0.3602
+    },
+    "chart-radial-label": {
+      "actual": [
+        419,
+        430
+      ],
+      "reference": [
+        420,
+        431
+      ],
+      "referenceCropOrigin": [
+        1,
+        1
+      ],
+      "overlap": [
+        419,
+        430
+      ],
+      "meanRgb": 0.7956
+    },
+    "chart-radial-grid": {
+      "actual": [
+        419,
+        430
+      ],
+      "reference": [
+        420,
+        431
+      ],
+      "referenceCropOrigin": [
+        0,
+        1
+      ],
+      "overlap": [
+        419,
+        430
+      ],
+      "meanRgb": 0.3956
+    },
+    "chart-radial-text": {
+      "actual": [
+        419,
+        430
+      ],
+      "reference": [
+        419,
+        431
+      ],
+      "referenceCropOrigin": [
+        0,
+        1
+      ],
+      "overlap": [
+        419,
+        430
+      ],
+      "meanRgb": 0.4378
+    },
+    "chart-radial-shape": {
+      "actual": [
+        419,
+        430
+      ],
+      "reference": [
+        420,
+        431
+      ],
+      "referenceCropOrigin": [
+        1,
+        1
+      ],
+      "overlap": [
+        419,
+        430
+      ],
+      "meanRgb": 0.5384
+    },
+    "chart-radial-stacked": {
+      "actual": [
+        419,
+        430
+      ],
+      "reference": [
+        420,
+        431
+      ],
+      "referenceCropOrigin": [
+        0,
+        1
+      ],
+      "overlap": [
+        419,
+        430
+      ],
+      "meanRgb": 0.5564
+    },
+    "chart-tooltip-default": {
+      "actual": [
+        419,
+        327
+      ],
+      "reference": [
+        419,
+        327
+      ],
+      "referenceCropOrigin": [
+        0,
+        1
+      ],
+      "overlap": [
+        419,
+        326
+      ],
+      "meanRgb": 1.301
+    },
+    "chart-tooltip-indicator-line": {
+      "actual": [
+        419,
+        327
+      ],
+      "reference": [
+        420,
+        327
+      ],
+      "referenceCropOrigin": [
+        1,
+        1
+      ],
+      "overlap": [
+        419,
+        326
+      ],
+      "meanRgb": 1.3636
+    },
+    "chart-tooltip-indicator-none": {
+      "actual": [
+        419,
+        327
+      ],
+      "reference": [
+        420,
+        327
+      ],
+      "referenceCropOrigin": [
+        0,
+        1
+      ],
+      "overlap": [
+        419,
+        326
+      ],
+      "meanRgb": 1.2613
+    },
+    "chart-tooltip-label-custom": {
+      "actual": [
+        419,
+        327
+      ],
+      "reference": [
+        419,
+        327
+      ],
+      "referenceCropOrigin": [
+        0,
+        1
+      ],
+      "overlap": [
+        419,
+        326
+      ],
+      "meanRgb": 1.3649
+    },
+    "chart-tooltip-label-formatter": {
+      "actual": [
+        419,
+        327
+      ],
+      "reference": [
+        420,
+        327
+      ],
+      "referenceCropOrigin": [
+        1,
+        1
+      ],
+      "overlap": [
+        419,
+        326
+      ],
+      "meanRgb": 1.3774
+    },
+    "chart-tooltip-label-none": {
+      "actual": [
+        419,
+        327
+      ],
+      "reference": [
+        420,
+        327
+      ],
+      "referenceCropOrigin": [
+        0,
+        1
+      ],
+      "overlap": [
+        419,
+        326
+      ],
+      "meanRgb": 1.2181
+    },
+    "chart-tooltip-formatter": {
+      "actual": [
+        419,
+        327
+      ],
+      "reference": [
+        419,
+        327
+      ],
+      "referenceCropOrigin": [
+        0,
+        1
+      ],
+      "overlap": [
+        419,
+        326
+      ],
+      "meanRgb": 1.3927
+    },
+    "chart-tooltip-icons": {
+      "actual": [
+        419,
+        327
+      ],
+      "reference": [
+        420,
+        327
+      ],
+      "referenceCropOrigin": [
+        1,
+        1
+      ],
+      "overlap": [
+        419,
+        326
+      ],
+      "meanRgb": 1.302
+    },
+    "chart-tooltip-advanced": {
+      "actual": [
+        419,
+        327
+      ],
+      "reference": [
+        420,
+        327
+      ],
+      "referenceCropOrigin": [
+        0,
+        1
+      ],
+      "overlap": [
+        419,
+        326
+      ],
+      "meanRgb": 1.5609
+    }
+  },
+  "phone-light": {
+    "chart-area-interactive": {
+      "actual": [
+        342,
+        401
+      ],
+      "reference": [
+        342,
+        401
+      ],
+      "referenceCropOrigin": [
+        0,
+        0
+      ],
+      "overlap": [
+        342,
+        401
+      ],
+      "meanRgb": 0.5978
+    },
+    "chart-area-default": {
+      "actual": [
+        342,
+        344
+      ],
+      "reference": [
+        342,
+        345
+      ],
+      "referenceCropOrigin": [
+        0,
+        0
+      ],
+      "overlap": [
+        342,
+        344
+      ],
+      "meanRgb": 0.8231
+    },
+    "chart-area-linear": {
+      "actual": [
+        342,
+        344
+      ],
+      "reference": [
+        342,
+        345
+      ],
+      "referenceCropOrigin": [
+        0,
+        0
+      ],
+      "overlap": [
+        342,
+        344
+      ],
+      "meanRgb": 0.9038
+    },
+    "chart-area-step": {
+      "actual": [
+        342,
+        344
+      ],
+      "reference": [
+        342,
+        345
+      ],
+      "referenceCropOrigin": [
+        0,
+        0
+      ],
+      "overlap": [
+        342,
+        344
+      ],
+      "meanRgb": 0.8874
+    },
+    "chart-area-legend": {
+      "actual": [
+        342,
+        344
+      ],
+      "reference": [
+        342,
+        345
+      ],
+      "referenceCropOrigin": [
+        0,
+        0
+      ],
+      "overlap": [
+        342,
+        344
+      ],
+      "meanRgb": 1.2633
+    },
+    "chart-area-stacked": {
+      "actual": [
+        342,
+        344
+      ],
+      "reference": [
+        342,
+        345
+      ],
+      "referenceCropOrigin": [
+        0,
+        0
+      ],
+      "overlap": [
+        342,
+        344
+      ],
+      "meanRgb": 0.9585
+    },
+    "chart-area-stacked-expand": {
+      "actual": [
+        342,
+        344
+      ],
+      "reference": [
+        342,
+        345
+      ],
+      "referenceCropOrigin": [
+        0,
+        0
+      ],
+      "overlap": [
+        342,
+        344
+      ],
+      "meanRgb": 1.1493
+    },
+    "chart-area-icons": {
+      "actual": [
+        342,
+        344
+      ],
+      "reference": [
+        342,
+        345
+      ],
+      "referenceCropOrigin": [
+        0,
+        0
+      ],
+      "overlap": [
+        342,
+        344
+      ],
+      "meanRgb": 1.2459
+    },
+    "chart-area-gradient": {
+      "actual": [
+        342,
+        344
+      ],
+      "reference": [
+        342,
+        345
+      ],
+      "referenceCropOrigin": [
+        0,
+        0
+      ],
+      "overlap": [
+        342,
+        344
+      ],
+      "meanRgb": 1.0332
+    },
+    "chart-area-axes": {
+      "actual": [
+        342,
+        344
+      ],
+      "reference": [
+        342,
+        345
+      ],
+      "referenceCropOrigin": [
+        0,
+        0
+      ],
+      "overlap": [
+        342,
+        344
+      ],
+      "meanRgb": 1.0068
+    },
+    "chart-bar-interactive": {
+      "actual": [
+        342,
+        424
+      ],
+      "reference": [
+        342,
+        424
+      ],
+      "referenceCropOrigin": [
+        0,
+        0
+      ],
+      "overlap": [
+        342,
+        424
+      ],
+      "meanRgb": 1.2124
+    },
+    "chart-bar-default": {
+      "actual": [
+        342,
+        344
+      ],
+      "reference": [
+        342,
+        345
+      ],
+      "referenceCropOrigin": [
+        0,
+        0
+      ],
+      "overlap": [
+        342,
+        344
+      ],
+      "meanRgb": 0.8258
+    },
+    "chart-bar-horizontal": {
+      "actual": [
+        342,
+        344
+      ],
+      "reference": [
+        342,
+        345
+      ],
+      "referenceCropOrigin": [
+        0,
+        0
+      ],
+      "overlap": [
+        342,
+        344
+      ],
+      "meanRgb": 1.877
+    },
+    "chart-bar-multiple": {
+      "actual": [
+        342,
+        344
+      ],
+      "reference": [
+        342,
+        345
+      ],
+      "referenceCropOrigin": [
+        0,
+        0
+      ],
+      "overlap": [
+        342,
+        344
+      ],
+      "meanRgb": 0.897
+    },
+    "chart-bar-stacked": {
+      "actual": [
+        342,
+        344
+      ],
+      "reference": [
+        342,
+        345
+      ],
+      "referenceCropOrigin": [
+        0,
+        0
+      ],
+      "overlap": [
+        342,
+        344
+      ],
+      "meanRgb": 1.2081
+    },
+    "chart-bar-label": {
+      "actual": [
+        342,
+        344
+      ],
+      "reference": [
+        342,
+        345
+      ],
+      "referenceCropOrigin": [
+        0,
+        0
+      ],
+      "overlap": [
+        342,
+        344
+      ],
+      "meanRgb": 1.4582
+    },
+    "chart-bar-label-custom": {
+      "actual": [
+        342,
+        344
+      ],
+      "reference": [
+        342,
+        345
+      ],
+      "referenceCropOrigin": [
+        0,
+        0
+      ],
+      "overlap": [
+        342,
+        344
+      ],
+      "meanRgb": 2.0202
+    },
+    "chart-bar-mixed": {
+      "actual": [
+        342,
+        344
+      ],
+      "reference": [
+        342,
+        345
+      ],
+      "referenceCropOrigin": [
+        0,
+        0
+      ],
+      "overlap": [
+        342,
+        344
+      ],
+      "meanRgb": 1.6751
+    },
+    "chart-bar-active": {
+      "actual": [
+        342,
+        344
+      ],
+      "reference": [
+        342,
+        345
+      ],
+      "referenceCropOrigin": [
+        0,
+        0
+      ],
+      "overlap": [
+        342,
+        344
+      ],
+      "meanRgb": 1.3145
+    },
+    "chart-bar-negative": {
+      "actual": [
+        342,
+        344
+      ],
+      "reference": [
+        342,
+        345
+      ],
+      "referenceCropOrigin": [
+        0,
+        0
+      ],
+      "overlap": [
+        342,
+        344
+      ],
+      "meanRgb": 0.9564
+    },
+    "chart-line-interactive": {
+      "actual": [
+        342,
+        440
+      ],
+      "reference": [
+        342,
+        440
+      ],
+      "referenceCropOrigin": [
+        0,
+        0
+      ],
+      "overlap": [
+        342,
+        440
+      ],
+      "meanRgb": 1.2828
+    },
+    "chart-line-default": {
+      "actual": [
+        342,
+        344
+      ],
+      "reference": [
+        342,
+        345
+      ],
+      "referenceCropOrigin": [
+        0,
+        0
+      ],
+      "overlap": [
+        342,
+        344
+      ],
+      "meanRgb": 0.742
+    },
+    "chart-line-linear": {
+      "actual": [
+        342,
+        344
+      ],
+      "reference": [
+        342,
+        345
+      ],
+      "referenceCropOrigin": [
+        0,
+        0
+      ],
+      "overlap": [
+        342,
+        344
+      ],
+      "meanRgb": 0.8011
+    },
+    "chart-line-step": {
+      "actual": [
+        342,
+        344
+      ],
+      "reference": [
+        342,
+        345
+      ],
+      "referenceCropOrigin": [
+        0,
+        0
+      ],
+      "overlap": [
+        342,
+        344
+      ],
+      "meanRgb": 0.7811
+    },
+    "chart-line-multiple": {
+      "actual": [
+        342,
+        344
+      ],
+      "reference": [
+        342,
+        345
+      ],
+      "referenceCropOrigin": [
+        0,
+        0
+      ],
+      "overlap": [
+        342,
+        344
+      ],
+      "meanRgb": 0.9012
+    },
+    "chart-line-dots": {
+      "actual": [
+        342,
+        344
+      ],
+      "reference": [
+        342,
+        345
+      ],
+      "referenceCropOrigin": [
+        0,
+        0
+      ],
+      "overlap": [
+        342,
+        344
+      ],
+      "meanRgb": 0.807
+    },
+    "chart-line-dots-custom": {
+      "actual": [
+        342,
+        344
+      ],
+      "reference": [
+        342,
+        345
+      ],
+      "referenceCropOrigin": [
+        0,
+        0
+      ],
+      "overlap": [
+        342,
+        344
+      ],
+      "meanRgb": 1.2789
+    },
+    "chart-line-dots-colors": {
+      "actual": [
+        342,
+        344
+      ],
+      "reference": [
+        342,
+        345
+      ],
+      "referenceCropOrigin": [
+        0,
+        0
+      ],
+      "overlap": [
+        342,
+        344
+      ],
+      "meanRgb": 0.7878
+    },
+    "chart-line-label": {
+      "actual": [
+        342,
+        344
+      ],
+      "reference": [
+        342,
+        345
+      ],
+      "referenceCropOrigin": [
+        0,
+        0
+      ],
+      "overlap": [
+        342,
+        344
+      ],
+      "meanRgb": 1.004
+    },
+    "chart-line-label-custom": {
+      "actual": [
+        342,
+        344
+      ],
+      "reference": [
+        342,
+        345
+      ],
+      "referenceCropOrigin": [
+        0,
+        0
+      ],
+      "overlap": [
+        342,
+        344
+      ],
+      "meanRgb": 1.0415
+    },
+    "chart-pie-simple": {
+      "actual": [
+        342,
+        430
+      ],
+      "reference": [
+        342,
+        430
+      ],
+      "referenceCropOrigin": [
+        0,
+        0
+      ],
+      "overlap": [
+        342,
+        430
+      ],
+      "meanRgb": 0.7589
+    },
+    "chart-pie-separator-none": {
+      "actual": [
+        342,
+        430
+      ],
+      "reference": [
+        342,
+        430
+      ],
+      "referenceCropOrigin": [
+        0,
+        0
+      ],
+      "overlap": [
+        342,
+        430
+      ],
+      "meanRgb": 0.9302
+    },
+    "chart-pie-label": {
+      "actual": [
+        342,
+        430
+      ],
+      "reference": [
+        342,
+        430
+      ],
+      "referenceCropOrigin": [
+        0,
+        0
+      ],
+      "overlap": [
+        342,
+        430
+      ],
+      "meanRgb": 0.8469
+    },
+    "chart-pie-label-custom": {
+      "actual": [
+        342,
+        430
+      ],
+      "reference": [
+        342,
+        430
+      ],
+      "referenceCropOrigin": [
+        0,
+        0
+      ],
+      "overlap": [
+        342,
+        430
+      ],
+      "meanRgb": 0.9333
+    },
+    "chart-pie-label-list": {
+      "actual": [
+        342,
+        430
+      ],
+      "reference": [
+        342,
+        430
+      ],
+      "referenceCropOrigin": [
+        0,
+        0
+      ],
+      "overlap": [
+        342,
+        430
+      ],
+      "meanRgb": 0.8696
+    },
+    "chart-pie-legend": {
+      "actual": [
+        342,
+        410
+      ],
+      "reference": [
+        342,
+        410
+      ],
+      "referenceCropOrigin": [
+        0,
+        0
+      ],
+      "overlap": [
+        342,
+        410
+      ],
+      "meanRgb": 0.6205
+    },
+    "chart-pie-donut": {
+      "actual": [
+        342,
+        430
+      ],
+      "reference": [
+        342,
+        430
+      ],
+      "referenceCropOrigin": [
+        0,
+        0
+      ],
+      "overlap": [
+        342,
+        430
+      ],
+      "meanRgb": 0.8375
+    },
+    "chart-pie-donut-active": {
+      "actual": [
+        342,
+        430
+      ],
+      "reference": [
+        342,
+        430
+      ],
+      "referenceCropOrigin": [
+        0,
+        0
+      ],
+      "overlap": [
+        342,
+        430
+      ],
+      "meanRgb": 0.9145
+    },
+    "chart-pie-donut-text": {
+      "actual": [
+        342,
+        430
+      ],
+      "reference": [
+        342,
+        430
+      ],
+      "referenceCropOrigin": [
+        0,
+        0
+      ],
+      "overlap": [
+        342,
+        430
+      ],
+      "meanRgb": 1.1256
+    },
+    "chart-pie-stacked": {
+      "actual": [
+        342,
+        430
+      ],
+      "reference": [
+        342,
+        430
+      ],
+      "referenceCropOrigin": [
+        0,
+        0
+      ],
+      "overlap": [
+        342,
+        430
+      ],
+      "meanRgb": 0.8819
+    },
+    "chart-pie-interactive": {
+      "actual": [
+        342,
+        450
+      ],
+      "reference": [
+        342,
+        450
+      ],
+      "referenceCropOrigin": [
+        0,
+        0
+      ],
+      "overlap": [
+        342,
+        450
+      ],
+      "meanRgb": 1.0418
+    },
+    "chart-radar-default": {
+      "actual": [
+        342,
+        447
+      ],
+      "reference": [
+        342,
+        446
+      ],
+      "referenceCropOrigin": [
+        0,
+        0
+      ],
+      "overlap": [
+        342,
+        446
+      ],
+      "meanRgb": 1.1332
+    },
+    "chart-radar-dots": {
+      "actual": [
+        342,
+        431
+      ],
+      "reference": [
+        342,
+        430
+      ],
+      "referenceCropOrigin": [
+        0,
+        0
+      ],
+      "overlap": [
+        342,
+        430
+      ],
+      "meanRgb": 1.2372
+    },
+    "chart-radar-lines-only": {
+      "actual": [
+        342,
+        447
+      ],
+      "reference": [
+        342,
+        446
+      ],
+      "referenceCropOrigin": [
+        0,
+        0
+      ],
+      "overlap": [
+        342,
+        446
+      ],
+      "meanRgb": 1.2366
+    },
+    "chart-radar-label-custom": {
+      "actual": [
+        342,
+        447
+      ],
+      "reference": [
+        342,
+        446
+      ],
+      "referenceCropOrigin": [
+        0,
+        0
+      ],
+      "overlap": [
+        342,
+        446
+      ],
+      "meanRgb": 2.0059
+    },
+    "chart-radar-grid-custom": {
+      "actual": [
+        342,
+        447
+      ],
+      "reference": [
+        342,
+        446
+      ],
+      "referenceCropOrigin": [
+        0,
+        0
+      ],
+      "overlap": [
+        342,
+        446
+      ],
+      "meanRgb": 1.4248
+    },
+    "chart-radar-grid-none": {
+      "actual": [
+        342,
+        447
+      ],
+      "reference": [
+        342,
+        446
+      ],
+      "referenceCropOrigin": [
+        0,
+        0
+      ],
+      "overlap": [
+        342,
+        446
+      ],
+      "meanRgb": 1.2389
+    },
+    "chart-radar-grid-circle": {
+      "actual": [
+        342,
+        447
+      ],
+      "reference": [
+        342,
+        446
+      ],
+      "referenceCropOrigin": [
+        0,
+        0
+      ],
+      "overlap": [
+        342,
+        446
+      ],
+      "meanRgb": 1.2566
+    },
+    "chart-radar-grid-circle-no-lines": {
+      "actual": [
+        342,
+        447
+      ],
+      "reference": [
+        342,
+        446
+      ],
+      "referenceCropOrigin": [
+        0,
+        0
+      ],
+      "overlap": [
+        342,
+        446
+      ],
+      "meanRgb": 1.3425
+    },
+    "chart-radar-grid-circle-fill": {
+      "actual": [
+        342,
+        447
+      ],
+      "reference": [
+        342,
+        446
+      ],
+      "referenceCropOrigin": [
+        0,
+        0
+      ],
+      "overlap": [
+        342,
+        446
+      ],
+      "meanRgb": 1.412
+    },
+    "chart-radar-grid-fill": {
+      "actual": [
+        342,
+        447
+      ],
+      "reference": [
+        342,
+        446
+      ],
+      "referenceCropOrigin": [
+        0,
+        0
+      ],
+      "overlap": [
+        342,
+        446
+      ],
+      "meanRgb": 1.2742
+    },
+    "chart-radar-multiple": {
+      "actual": [
+        342,
+        447
+      ],
+      "reference": [
+        342,
+        446
+      ],
+      "referenceCropOrigin": [
+        0,
+        0
+      ],
+      "overlap": [
+        342,
+        446
+      ],
+      "meanRgb": 1.2346
+    },
+    "chart-radar-legend": {
+      "actual": [
+        342,
+        447
+      ],
+      "reference": [
+        342,
+        446
+      ],
+      "referenceCropOrigin": [
+        0,
+        0
+      ],
+      "overlap": [
+        342,
+        446
+      ],
+      "meanRgb": 1.4817
+    },
+    "chart-radial-simple": {
+      "actual": [
+        342,
+        430
+      ],
+      "reference": [
+        342,
+        430
+      ],
+      "referenceCropOrigin": [
+        0,
+        0
+      ],
+      "overlap": [
+        342,
+        430
+      ],
+      "meanRgb": 0.97
+    },
+    "chart-radial-label": {
+      "actual": [
+        342,
+        430
+      ],
+      "reference": [
+        342,
+        430
+      ],
+      "referenceCropOrigin": [
+        0,
+        0
+      ],
+      "overlap": [
+        342,
+        430
+      ],
+      "meanRgb": 1.4116
+    },
+    "chart-radial-grid": {
+      "actual": [
+        342,
+        430
+      ],
+      "reference": [
+        342,
+        430
+      ],
+      "referenceCropOrigin": [
+        0,
+        0
+      ],
+      "overlap": [
+        342,
+        430
+      ],
+      "meanRgb": 1.0115
+    },
+    "chart-radial-text": {
+      "actual": [
+        342,
+        430
+      ],
+      "reference": [
+        342,
+        430
+      ],
+      "referenceCropOrigin": [
+        0,
+        0
+      ],
+      "overlap": [
+        342,
+        430
+      ],
+      "meanRgb": 1.0901
+    },
+    "chart-radial-shape": {
+      "actual": [
+        342,
+        430
+      ],
+      "reference": [
+        342,
+        430
+      ],
+      "referenceCropOrigin": [
+        0,
+        0
+      ],
+      "overlap": [
+        342,
+        430
+      ],
+      "meanRgb": 1.1242
+    },
+    "chart-radial-stacked": {
+      "actual": [
+        342,
+        430
+      ],
+      "reference": [
+        342,
+        430
+      ],
+      "referenceCropOrigin": [
+        0,
+        0
+      ],
+      "overlap": [
+        342,
+        430
+      ],
+      "meanRgb": 1.0798
+    },
+    "chart-tooltip-default": {
+      "actual": [
+        342,
+        283
+      ],
+      "reference": [
+        342,
+        283
+      ],
+      "referenceCropOrigin": [
+        0,
+        0
+      ],
+      "overlap": [
+        342,
+        283
+      ],
+      "meanRgb": 1.3341
+    },
+    "chart-tooltip-indicator-line": {
+      "actual": [
+        342,
+        283
+      ],
+      "reference": [
+        342,
+        283
+      ],
+      "referenceCropOrigin": [
+        0,
+        0
+      ],
+      "overlap": [
+        342,
+        283
+      ],
+      "meanRgb": 1.312
+    },
+    "chart-tooltip-indicator-none": {
+      "actual": [
+        342,
+        283
+      ],
+      "reference": [
+        342,
+        283
+      ],
+      "referenceCropOrigin": [
+        0,
+        0
+      ],
+      "overlap": [
+        342,
+        283
+      ],
+      "meanRgb": 1.2845
+    },
+    "chart-tooltip-label-custom": {
+      "actual": [
+        342,
+        283
+      ],
+      "reference": [
+        342,
+        283
+      ],
+      "referenceCropOrigin": [
+        0,
+        0
+      ],
+      "overlap": [
+        342,
+        283
+      ],
+      "meanRgb": 1.4293
+    },
+    "chart-tooltip-label-formatter": {
+      "actual": [
+        342,
+        283
+      ],
+      "reference": [
+        342,
+        283
+      ],
+      "referenceCropOrigin": [
+        0,
+        0
+      ],
+      "overlap": [
+        342,
+        283
+      ],
+      "meanRgb": 1.3361
+    },
+    "chart-tooltip-label-none": {
+      "actual": [
+        342,
+        283
+      ],
+      "reference": [
+        342,
+        283
+      ],
+      "referenceCropOrigin": [
+        0,
+        0
+      ],
+      "overlap": [
+        342,
+        283
+      ],
+      "meanRgb": 1.1631
+    },
+    "chart-tooltip-formatter": {
+      "actual": [
+        342,
+        283
+      ],
+      "reference": [
+        342,
+        283
+      ],
+      "referenceCropOrigin": [
+        0,
+        0
+      ],
+      "overlap": [
+        342,
+        283
+      ],
+      "meanRgb": 1.4164
+    },
+    "chart-tooltip-icons": {
+      "actual": [
+        342,
+        283
+      ],
+      "reference": [
+        342,
+        283
+      ],
+      "referenceCropOrigin": [
+        0,
+        0
+      ],
+      "overlap": [
+        342,
+        283
+      ],
+      "meanRgb": 1.1443
+    },
+    "chart-tooltip-advanced": {
+      "actual": [
+        342,
+        283
+      ],
+      "reference": [
+        342,
+        283
+      ],
+      "referenceCropOrigin": [
+        0,
+        0
+      ],
+      "overlap": [
+        342,
+        283
+      ],
+      "meanRgb": 1.6833
+    }
+  },
+  "phone-dark": {
+    "chart-area-interactive": {
+      "actual": [
+        342,
+        401
+      ],
+      "reference": [
+        342,
+        401
+      ],
+      "referenceCropOrigin": [
+        0,
+        0
+      ],
+      "overlap": [
+        342,
+        401
+      ],
+      "meanRgb": 0.7114
+    },
+    "chart-area-default": {
+      "actual": [
+        342,
+        344
+      ],
+      "reference": [
+        342,
+        345
+      ],
+      "referenceCropOrigin": [
+        0,
+        0
+      ],
+      "overlap": [
+        342,
+        344
+      ],
+      "meanRgb": 1.0065
+    },
+    "chart-area-linear": {
+      "actual": [
+        342,
+        344
+      ],
+      "reference": [
+        342,
+        345
+      ],
+      "referenceCropOrigin": [
+        0,
+        0
+      ],
+      "overlap": [
+        342,
+        344
+      ],
+      "meanRgb": 1.0585
+    },
+    "chart-area-step": {
+      "actual": [
+        342,
+        344
+      ],
+      "reference": [
+        342,
+        345
+      ],
+      "referenceCropOrigin": [
+        0,
+        0
+      ],
+      "overlap": [
+        342,
+        344
+      ],
+      "meanRgb": 1.0427
+    },
+    "chart-area-legend": {
+      "actual": [
+        342,
+        344
+      ],
+      "reference": [
+        342,
+        345
+      ],
+      "referenceCropOrigin": [
+        0,
+        0
+      ],
+      "overlap": [
+        342,
+        344
+      ],
+      "meanRgb": 1.3662
+    },
+    "chart-area-stacked": {
+      "actual": [
+        342,
+        344
+      ],
+      "reference": [
+        342,
+        345
+      ],
+      "referenceCropOrigin": [
+        0,
+        0
+      ],
+      "overlap": [
+        342,
+        344
+      ],
+      "meanRgb": 1.1321
+    },
+    "chart-area-stacked-expand": {
+      "actual": [
+        342,
+        344
+      ],
+      "reference": [
+        342,
+        345
+      ],
+      "referenceCropOrigin": [
+        0,
+        0
+      ],
+      "overlap": [
+        342,
+        344
+      ],
+      "meanRgb": 1.3443
+    },
+    "chart-area-icons": {
+      "actual": [
+        342,
+        344
+      ],
+      "reference": [
+        342,
+        345
+      ],
+      "referenceCropOrigin": [
+        0,
+        0
+      ],
+      "overlap": [
+        342,
+        344
+      ],
+      "meanRgb": 1.3363
+    },
+    "chart-area-gradient": {
+      "actual": [
+        342,
+        344
+      ],
+      "reference": [
+        342,
+        345
+      ],
+      "referenceCropOrigin": [
+        0,
+        0
+      ],
+      "overlap": [
+        342,
+        344
+      ],
+      "meanRgb": 0.9929
+    },
+    "chart-area-axes": {
+      "actual": [
+        342,
+        344
+      ],
+      "reference": [
+        342,
+        345
+      ],
+      "referenceCropOrigin": [
+        0,
+        0
+      ],
+      "overlap": [
+        342,
+        344
+      ],
+      "meanRgb": 1.2267
+    },
+    "chart-bar-interactive": {
+      "actual": [
+        342,
+        424
+      ],
+      "reference": [
+        342,
+        424
+      ],
+      "referenceCropOrigin": [
+        0,
+        0
+      ],
+      "overlap": [
+        342,
+        424
+      ],
+      "meanRgb": 1.1555
+    },
+    "chart-bar-default": {
+      "actual": [
+        342,
+        344
+      ],
+      "reference": [
+        342,
+        345
+      ],
+      "referenceCropOrigin": [
+        0,
+        0
+      ],
+      "overlap": [
+        342,
+        344
+      ],
+      "meanRgb": 1.3629
+    },
+    "chart-bar-horizontal": {
+      "actual": [
+        342,
+        344
+      ],
+      "reference": [
+        342,
+        345
+      ],
+      "referenceCropOrigin": [
+        0,
+        0
+      ],
+      "overlap": [
+        342,
+        344
+      ],
+      "meanRgb": 2.5839
+    },
+    "chart-bar-multiple": {
+      "actual": [
+        342,
+        344
+      ],
+      "reference": [
+        342,
+        345
+      ],
+      "referenceCropOrigin": [
+        0,
+        0
+      ],
+      "overlap": [
+        342,
+        344
+      ],
+      "meanRgb": 1.0705
+    },
+    "chart-bar-stacked": {
+      "actual": [
+        342,
+        344
+      ],
+      "reference": [
+        342,
+        345
+      ],
+      "referenceCropOrigin": [
+        0,
+        0
+      ],
+      "overlap": [
+        342,
+        344
+      ],
+      "meanRgb": 1.2943
+    },
+    "chart-bar-label": {
+      "actual": [
+        342,
+        344
+      ],
+      "reference": [
+        342,
+        345
+      ],
+      "referenceCropOrigin": [
+        0,
+        0
+      ],
+      "overlap": [
+        342,
+        344
+      ],
+      "meanRgb": 1.6841
+    },
+    "chart-bar-label-custom": {
+      "actual": [
+        342,
+        344
+      ],
+      "reference": [
+        342,
+        345
+      ],
+      "referenceCropOrigin": [
+        0,
+        0
+      ],
+      "overlap": [
+        342,
+        344
+      ],
+      "meanRgb": 1.922
+    },
+    "chart-bar-mixed": {
+      "actual": [
+        342,
+        344
+      ],
+      "reference": [
+        342,
+        345
+      ],
+      "referenceCropOrigin": [
+        0,
+        0
+      ],
+      "overlap": [
+        342,
+        344
+      ],
+      "meanRgb": 1.5848
+    },
+    "chart-bar-active": {
+      "actual": [
+        342,
+        344
+      ],
+      "reference": [
+        342,
+        345
+      ],
+      "referenceCropOrigin": [
+        0,
+        0
+      ],
+      "overlap": [
+        342,
+        344
+      ],
+      "meanRgb": 1.169
+    },
+    "chart-bar-negative": {
+      "actual": [
+        342,
+        344
+      ],
+      "reference": [
+        342,
+        345
+      ],
+      "referenceCropOrigin": [
+        0,
+        0
+      ],
+      "overlap": [
+        342,
+        344
+      ],
+      "meanRgb": 1.3387
+    },
+    "chart-line-interactive": {
+      "actual": [
+        342,
+        440
+      ],
+      "reference": [
+        342,
+        440
+      ],
+      "referenceCropOrigin": [
+        0,
+        0
+      ],
+      "overlap": [
+        342,
+        440
+      ],
+      "meanRgb": 1.6844
+    },
+    "chart-line-default": {
+      "actual": [
+        342,
+        344
+      ],
+      "reference": [
+        342,
+        345
+      ],
+      "referenceCropOrigin": [
+        0,
+        0
+      ],
+      "overlap": [
+        342,
+        344
+      ],
+      "meanRgb": 0.7048
+    },
+    "chart-line-linear": {
+      "actual": [
+        342,
+        344
+      ],
+      "reference": [
+        342,
+        345
+      ],
+      "referenceCropOrigin": [
+        0,
+        0
+      ],
+      "overlap": [
+        342,
+        344
+      ],
+      "meanRgb": 0.698
+    },
+    "chart-line-step": {
+      "actual": [
+        342,
+        344
+      ],
+      "reference": [
+        342,
+        345
+      ],
+      "referenceCropOrigin": [
+        0,
+        0
+      ],
+      "overlap": [
+        342,
+        344
+      ],
+      "meanRgb": 0.6778
+    },
+    "chart-line-multiple": {
+      "actual": [
+        342,
+        344
+      ],
+      "reference": [
+        342,
+        345
+      ],
+      "referenceCropOrigin": [
+        0,
+        0
+      ],
+      "overlap": [
+        342,
+        344
+      ],
+      "meanRgb": 0.8533
+    },
+    "chart-line-dots": {
+      "actual": [
+        342,
+        344
+      ],
+      "reference": [
+        342,
+        345
+      ],
+      "referenceCropOrigin": [
+        0,
+        0
+      ],
+      "overlap": [
+        342,
+        344
+      ],
+      "meanRgb": 0.7558
+    },
+    "chart-line-dots-custom": {
+      "actual": [
+        342,
+        344
+      ],
+      "reference": [
+        342,
+        345
+      ],
+      "referenceCropOrigin": [
+        0,
+        0
+      ],
+      "overlap": [
+        342,
+        344
+      ],
+      "meanRgb": 1.3902
+    },
+    "chart-line-dots-colors": {
+      "actual": [
+        342,
+        344
+      ],
+      "reference": [
+        342,
+        345
+      ],
+      "referenceCropOrigin": [
+        0,
+        0
+      ],
+      "overlap": [
+        342,
+        344
+      ],
+      "meanRgb": 0.7007
+    },
+    "chart-line-label": {
+      "actual": [
+        342,
+        344
+      ],
+      "reference": [
+        342,
+        345
+      ],
+      "referenceCropOrigin": [
+        0,
+        0
+      ],
+      "overlap": [
+        342,
+        344
+      ],
+      "meanRgb": 0.9256
+    },
+    "chart-line-label-custom": {
+      "actual": [
+        342,
+        344
+      ],
+      "reference": [
+        342,
+        345
+      ],
+      "referenceCropOrigin": [
+        0,
+        0
+      ],
+      "overlap": [
+        342,
+        344
+      ],
+      "meanRgb": 0.8797
+    },
+    "chart-pie-simple": {
+      "actual": [
+        342,
+        430
+      ],
+      "reference": [
+        342,
+        430
+      ],
+      "referenceCropOrigin": [
+        0,
+        0
+      ],
+      "overlap": [
+        342,
+        430
+      ],
+      "meanRgb": 0.692
+    },
+    "chart-pie-separator-none": {
+      "actual": [
+        342,
+        430
+      ],
+      "reference": [
+        342,
+        430
+      ],
+      "referenceCropOrigin": [
+        0,
+        0
+      ],
+      "overlap": [
+        342,
+        430
+      ],
+      "meanRgb": 0.8398
+    },
+    "chart-pie-label": {
+      "actual": [
+        342,
+        430
+      ],
+      "reference": [
+        342,
+        430
+      ],
+      "referenceCropOrigin": [
+        0,
+        0
+      ],
+      "overlap": [
+        342,
+        430
+      ],
+      "meanRgb": 0.7546
+    },
+    "chart-pie-label-custom": {
+      "actual": [
+        342,
+        430
+      ],
+      "reference": [
+        342,
+        430
+      ],
+      "referenceCropOrigin": [
+        0,
+        0
+      ],
+      "overlap": [
+        342,
+        430
+      ],
+      "meanRgb": 0.8293
+    },
+    "chart-pie-label-list": {
+      "actual": [
+        342,
+        430
+      ],
+      "reference": [
+        342,
+        430
+      ],
+      "referenceCropOrigin": [
+        0,
+        0
+      ],
+      "overlap": [
+        342,
+        430
+      ],
+      "meanRgb": 0.7872
+    },
+    "chart-pie-legend": {
+      "actual": [
+        342,
+        410
+      ],
+      "reference": [
+        342,
+        410
+      ],
+      "referenceCropOrigin": [
+        0,
+        0
+      ],
+      "overlap": [
+        342,
+        410
+      ],
+      "meanRgb": 0.5582
+    },
+    "chart-pie-donut": {
+      "actual": [
+        342,
+        430
+      ],
+      "reference": [
+        342,
+        430
+      ],
+      "referenceCropOrigin": [
+        0,
+        0
+      ],
+      "overlap": [
+        342,
+        430
+      ],
+      "meanRgb": 0.768
+    },
+    "chart-pie-donut-active": {
+      "actual": [
+        342,
+        430
+      ],
+      "reference": [
+        342,
+        430
+      ],
+      "referenceCropOrigin": [
+        0,
+        0
+      ],
+      "overlap": [
+        342,
+        430
+      ],
+      "meanRgb": 0.846
+    },
+    "chart-pie-donut-text": {
+      "actual": [
+        342,
+        430
+      ],
+      "reference": [
+        342,
+        430
+      ],
+      "referenceCropOrigin": [
+        0,
+        0
+      ],
+      "overlap": [
+        342,
+        430
+      ],
+      "meanRgb": 0.9723
+    },
+    "chart-pie-stacked": {
+      "actual": [
+        342,
+        430
+      ],
+      "reference": [
+        342,
+        430
+      ],
+      "referenceCropOrigin": [
+        0,
+        0
+      ],
+      "overlap": [
+        342,
+        430
+      ],
+      "meanRgb": 0.7841
+    },
+    "chart-pie-interactive": {
+      "actual": [
+        342,
+        450
+      ],
+      "reference": [
+        342,
+        450
+      ],
+      "referenceCropOrigin": [
+        0,
+        0
+      ],
+      "overlap": [
+        342,
+        450
+      ],
+      "meanRgb": 1.0102
+    },
+    "chart-radar-default": {
+      "actual": [
+        342,
+        447
+      ],
+      "reference": [
+        342,
+        446
+      ],
+      "referenceCropOrigin": [
+        0,
+        0
+      ],
+      "overlap": [
+        342,
+        446
+      ],
+      "meanRgb": 1.1599
+    },
+    "chart-radar-dots": {
+      "actual": [
+        342,
+        431
+      ],
+      "reference": [
+        342,
+        430
+      ],
+      "referenceCropOrigin": [
+        0,
+        0
+      ],
+      "overlap": [
+        342,
+        430
+      ],
+      "meanRgb": 1.2787
+    },
+    "chart-radar-lines-only": {
+      "actual": [
+        342,
+        447
+      ],
+      "reference": [
+        342,
+        446
+      ],
+      "referenceCropOrigin": [
+        0,
+        0
+      ],
+      "overlap": [
+        342,
+        446
+      ],
+      "meanRgb": 1.1766
+    },
+    "chart-radar-label-custom": {
+      "actual": [
+        342,
+        447
+      ],
+      "reference": [
+        342,
+        446
+      ],
+      "referenceCropOrigin": [
+        0,
+        0
+      ],
+      "overlap": [
+        342,
+        446
+      ],
+      "meanRgb": 2.5591
+    },
+    "chart-radar-grid-custom": {
+      "actual": [
+        342,
+        447
+      ],
+      "reference": [
+        342,
+        446
+      ],
+      "referenceCropOrigin": [
+        0,
+        0
+      ],
+      "overlap": [
+        342,
+        446
+      ],
+      "meanRgb": 1.4113
+    },
+    "chart-radar-grid-none": {
+      "actual": [
+        342,
+        447
+      ],
+      "reference": [
+        342,
+        446
+      ],
+      "referenceCropOrigin": [
+        0,
+        0
+      ],
+      "overlap": [
+        342,
+        446
+      ],
+      "meanRgb": 1.2726
+    },
+    "chart-radar-grid-circle": {
+      "actual": [
+        342,
+        447
+      ],
+      "reference": [
+        342,
+        446
+      ],
+      "referenceCropOrigin": [
+        0,
+        0
+      ],
+      "overlap": [
+        342,
+        446
+      ],
+      "meanRgb": 1.2902
+    },
+    "chart-radar-grid-circle-no-lines": {
+      "actual": [
+        342,
+        447
+      ],
+      "reference": [
+        342,
+        446
+      ],
+      "referenceCropOrigin": [
+        0,
+        0
+      ],
+      "overlap": [
+        342,
+        446
+      ],
+      "meanRgb": 1.3594
+    },
+    "chart-radar-grid-circle-fill": {
+      "actual": [
+        342,
+        447
+      ],
+      "reference": [
+        342,
+        446
+      ],
+      "referenceCropOrigin": [
+        0,
+        0
+      ],
+      "overlap": [
+        342,
+        446
+      ],
+      "meanRgb": 1.5566
+    },
+    "chart-radar-grid-fill": {
+      "actual": [
+        342,
+        447
+      ],
+      "reference": [
+        342,
+        446
+      ],
+      "referenceCropOrigin": [
+        0,
+        0
+      ],
+      "overlap": [
+        342,
+        446
+      ],
+      "meanRgb": 1.3867
+    },
+    "chart-radar-multiple": {
+      "actual": [
+        342,
+        447
+      ],
+      "reference": [
+        342,
+        446
+      ],
+      "referenceCropOrigin": [
+        0,
+        0
+      ],
+      "overlap": [
+        342,
+        446
+      ],
+      "meanRgb": 1.206
+    },
+    "chart-radar-legend": {
+      "actual": [
+        342,
+        447
+      ],
+      "reference": [
+        342,
+        446
+      ],
+      "referenceCropOrigin": [
+        0,
+        0
+      ],
+      "overlap": [
+        342,
+        446
+      ],
+      "meanRgb": 1.4677
+    },
+    "chart-radial-simple": {
+      "actual": [
+        342,
+        430
+      ],
+      "reference": [
+        342,
+        430
+      ],
+      "referenceCropOrigin": [
+        0,
+        0
+      ],
+      "overlap": [
+        342,
+        430
+      ],
+      "meanRgb": 0.8612
+    },
+    "chart-radial-label": {
+      "actual": [
+        342,
+        430
+      ],
+      "reference": [
+        342,
+        430
+      ],
+      "referenceCropOrigin": [
+        0,
+        0
+      ],
+      "overlap": [
+        342,
+        430
+      ],
+      "meanRgb": 1.2941
+    },
+    "chart-radial-grid": {
+      "actual": [
+        342,
+        430
+      ],
+      "reference": [
+        342,
+        430
+      ],
+      "referenceCropOrigin": [
+        0,
+        0
+      ],
+      "overlap": [
+        342,
+        430
+      ],
+      "meanRgb": 0.9056
+    },
+    "chart-radial-text": {
+      "actual": [
+        342,
+        430
+      ],
+      "reference": [
+        342,
+        430
+      ],
+      "referenceCropOrigin": [
+        0,
+        0
+      ],
+      "overlap": [
+        342,
+        430
+      ],
+      "meanRgb": 0.9414
+    },
+    "chart-radial-shape": {
+      "actual": [
+        342,
+        430
+      ],
+      "reference": [
+        342,
+        430
+      ],
+      "referenceCropOrigin": [
+        0,
+        0
+      ],
+      "overlap": [
+        342,
+        430
+      ],
+      "meanRgb": 0.9635
+    },
+    "chart-radial-stacked": {
+      "actual": [
+        342,
+        430
+      ],
+      "reference": [
+        342,
+        430
+      ],
+      "referenceCropOrigin": [
+        0,
+        0
+      ],
+      "overlap": [
+        342,
+        430
+      ],
+      "meanRgb": 0.959
+    },
+    "chart-tooltip-default": {
+      "actual": [
+        342,
+        283
+      ],
+      "reference": [
+        342,
+        283
+      ],
+      "referenceCropOrigin": [
+        0,
+        0
+      ],
+      "overlap": [
+        342,
+        283
+      ],
+      "meanRgb": 1.4185
+    },
+    "chart-tooltip-indicator-line": {
+      "actual": [
+        342,
+        283
+      ],
+      "reference": [
+        342,
+        283
+      ],
+      "referenceCropOrigin": [
+        0,
+        0
+      ],
+      "overlap": [
+        342,
+        283
+      ],
+      "meanRgb": 1.3904
+    },
+    "chart-tooltip-indicator-none": {
+      "actual": [
+        342,
+        283
+      ],
+      "reference": [
+        342,
+        283
+      ],
+      "referenceCropOrigin": [
+        0,
+        0
+      ],
+      "overlap": [
+        342,
+        283
+      ],
+      "meanRgb": 1.3626
+    },
+    "chart-tooltip-label-custom": {
+      "actual": [
+        342,
+        283
+      ],
+      "reference": [
+        342,
+        283
+      ],
+      "referenceCropOrigin": [
+        0,
+        0
+      ],
+      "overlap": [
+        342,
+        283
+      ],
+      "meanRgb": 1.5093
+    },
+    "chart-tooltip-label-formatter": {
+      "actual": [
+        342,
+        283
+      ],
+      "reference": [
+        342,
+        283
+      ],
+      "referenceCropOrigin": [
+        0,
+        0
+      ],
+      "overlap": [
+        342,
+        283
+      ],
+      "meanRgb": 1.4106
+    },
+    "chart-tooltip-label-none": {
+      "actual": [
+        342,
+        283
+      ],
+      "reference": [
+        342,
+        283
+      ],
+      "referenceCropOrigin": [
+        0,
+        0
+      ],
+      "overlap": [
+        342,
+        283
+      ],
+      "meanRgb": 1.2676
+    },
+    "chart-tooltip-formatter": {
+      "actual": [
+        342,
+        283
+      ],
+      "reference": [
+        342,
+        283
+      ],
+      "referenceCropOrigin": [
+        0,
+        0
+      ],
+      "overlap": [
+        342,
+        283
+      ],
+      "meanRgb": 1.5317
+    },
+    "chart-tooltip-icons": {
+      "actual": [
+        342,
+        283
+      ],
+      "reference": [
+        342,
+        283
+      ],
+      "referenceCropOrigin": [
+        0,
+        0
+      ],
+      "overlap": [
+        342,
+        283
+      ],
+      "meanRgb": 1.2677
+    },
+    "chart-tooltip-advanced": {
+      "actual": [
+        342,
+        283
+      ],
+      "reference": [
+        342,
+        283
+      ],
+      "referenceCropOrigin": [
+        0,
+        0
+      ],
+      "overlap": [
+        342,
+        283
+      ],
+      "meanRgb": 1.7505
+    }
+  }
+}

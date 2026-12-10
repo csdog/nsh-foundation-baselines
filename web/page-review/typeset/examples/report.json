@@ -1,0 +1,5150 @@
+{
+  "docs-desktop-light": {
+    "preview": {
+      "actual": [
+        800,
+        5176
+      ],
+      "reference": [
+        800,
+        5176
+      ],
+      "meanRgb": 2.6918
+    },
+    "components": {
+      "01-h1": {
+        "actual": [
+          556,
+          35
+        ],
+        "reference": [
+          556,
+          35
+        ],
+        "meanRgb": 3.8918,
+        "referencePositionMeanRgb": 3.8918
+      },
+      "02-p": {
+        "actual": [
+          556,
+          105
+        ],
+        "reference": [
+          556,
+          106
+        ],
+        "meanRgb": 13.4517,
+        "referencePositionMeanRgb": 11.126
+      },
+      "03-p": {
+        "actual": [
+          556,
+          27
+        ],
+        "reference": [
+          556,
+          28
+        ],
+        "meanRgb": 5.4753,
+        "referencePositionMeanRgb": 5.2798
+      },
+      "04-ul": {
+        "actual": [
+          556,
+          172
+        ],
+        "reference": [
+          556,
+          174
+        ],
+        "meanRgb": 3.9854,
+        "referencePositionMeanRgb": 3.9396
+      },
+      "05-p": {
+        "actual": [
+          556,
+          79
+        ],
+        "reference": [
+          556,
+          79
+        ],
+        "meanRgb": 16.2037,
+        "referencePositionMeanRgb": 10.112
+      },
+      "06-h2": {
+        "actual": [
+          556,
+          27
+        ],
+        "reference": [
+          556,
+          27
+        ],
+        "meanRgb": 1.0224,
+        "referencePositionMeanRgb": 1.0224
+      },
+      "07-p": {
+        "actual": [
+          556,
+          27
+        ],
+        "reference": [
+          556,
+          28
+        ],
+        "meanRgb": 2.8525,
+        "referencePositionMeanRgb": 2.7506
+      },
+      "08-ol": {
+        "actual": [
+          556,
+          120
+        ],
+        "reference": [
+          556,
+          121
+        ],
+        "meanRgb": 4.6299,
+        "referencePositionMeanRgb": 4.5916
+      },
+      "09-pre": {
+        "actual": [
+          556,
+          393
+        ],
+        "reference": [
+          556,
+          395
+        ],
+        "meanRgb": 1.7482,
+        "referencePositionMeanRgb": 5.7069
+      },
+      "10-pre": {
+        "actual": [
+          556,
+          276
+        ],
+        "reference": [
+          556,
+          276
+        ],
+        "meanRgb": 2.3732,
+        "referencePositionMeanRgb": 2.3732
+      },
+      "11-blockquote": {
+        "actual": [
+          556,
+          131
+        ],
+        "reference": [
+          556,
+          132
+        ],
+        "meanRgb": 5.7525,
+        "referencePositionMeanRgb": 5.7096
+      },
+      "12-p": {
+        "actual": [
+          556,
+          79
+        ],
+        "reference": [
+          556,
+          80
+        ],
+        "meanRgb": 6.2651,
+        "referencePositionMeanRgb": 6.1868
+      },
+      "13-h2": {
+        "actual": [
+          556,
+          27
+        ],
+        "reference": [
+          556,
+          27
+        ],
+        "meanRgb": 6.1523,
+        "referencePositionMeanRgb": 1.6837
+      },
+      "14-p": {
+        "actual": [
+          556,
+          53
+        ],
+        "reference": [
+          556,
+          53
+        ],
+        "meanRgb": 14.5151,
+        "referencePositionMeanRgb": 15.5736
+      },
+      "15-h3": {
+        "actual": [
+          556,
+          25
+        ],
+        "reference": [
+          556,
+          26
+        ],
+        "meanRgb": 3.2524,
+        "referencePositionMeanRgb": 0.7126
+      },
+      "16-p": {
+        "actual": [
+          556,
+          27
+        ],
+        "reference": [
+          556,
+          27
+        ],
+        "meanRgb": 16.5247,
+        "referencePositionMeanRgb": 9.0476
+      },
+      "17-ul": {
+        "actual": [
+          556,
+          233
+        ],
+        "reference": [
+          556,
+          233
+        ],
+        "meanRgb": 9.5139,
+        "referencePositionMeanRgb": 6.4785
+      },
+      "18-pre": {
+        "actual": [
+          556,
+          295
+        ],
+        "reference": [
+          556,
+          296
+        ],
+        "meanRgb": 3.8737,
+        "referencePositionMeanRgb": 4.7766
+      },
+      "19-h3": {
+        "actual": [
+          556,
+          25
+        ],
+        "reference": [
+          556,
+          25
+        ],
+        "meanRgb": 1.1189,
+        "referencePositionMeanRgb": 1.1189
+      },
+      "20-p": {
+        "actual": [
+          556,
+          79
+        ],
+        "reference": [
+          556,
+          80
+        ],
+        "meanRgb": 5.0584,
+        "referencePositionMeanRgb": 4.9952
+      },
+      "21-blockquote": {
+        "actual": [
+          556,
+          79
+        ],
+        "reference": [
+          556,
+          79
+        ],
+        "meanRgb": 14.5825,
+        "referencePositionMeanRgb": 5.8527
+      },
+      "22-pre": {
+        "actual": [
+          556,
+          295
+        ],
+        "reference": [
+          556,
+          296
+        ],
+        "meanRgb": 5.9519,
+        "referencePositionMeanRgb": 1.7243
+      },
+      "23-h3": {
+        "actual": [
+          556,
+          25
+        ],
+        "reference": [
+          556,
+          26
+        ],
+        "meanRgb": 12.7208,
+        "referencePositionMeanRgb": 3.285
+      },
+      "24-p": {
+        "actual": [
+          556,
+          79
+        ],
+        "reference": [
+          556,
+          80
+        ],
+        "meanRgb": 10.588,
+        "referencePositionMeanRgb": 11.9749
+      },
+      "25-pre": {
+        "actual": [
+          556,
+          177
+        ],
+        "reference": [
+          556,
+          179
+        ],
+        "meanRgb": 5.226,
+        "referencePositionMeanRgb": 1.6074
+      },
+      "26-hr": {
+        "actual": [
+          556,
+          1
+        ],
+        "reference": [
+          556,
+          2
+        ],
+        "meanRgb": 0.0468,
+        "referencePositionMeanRgb": 0.0234
+      },
+      "27-h2": {
+        "actual": [
+          556,
+          27
+        ],
+        "reference": [
+          556,
+          27
+        ],
+        "meanRgb": 1.4684,
+        "referencePositionMeanRgb": 1.4684
+      },
+      "28-h3": {
+        "actual": [
+          556,
+          25
+        ],
+        "reference": [
+          556,
+          26
+        ],
+        "meanRgb": 7.5004,
+        "referencePositionMeanRgb": 2.0154
+      },
+      "29-p": {
+        "actual": [
+          556,
+          53
+        ],
+        "reference": [
+          556,
+          53
+        ],
+        "meanRgb": 15.4342,
+        "referencePositionMeanRgb": 5.6353
+      },
+      "30-table": {
+        "actual": [
+          556,
+          386
+        ],
+        "reference": [
+          556,
+          386
+        ],
+        "meanRgb": 6.0752,
+        "referencePositionMeanRgb": 6.0752
+      },
+      "31-h2": {
+        "actual": [
+          556,
+          27
+        ],
+        "reference": [
+          556,
+          27
+        ],
+        "meanRgb": 1.8454,
+        "referencePositionMeanRgb": 1.8454
+      },
+      "32-p": {
+        "actual": [
+          556,
+          53
+        ],
+        "reference": [
+          556,
+          54
+        ],
+        "meanRgb": 4.8048,
+        "referencePositionMeanRgb": 4.7158
+      },
+      "33-ul": {
+        "actual": [
+          556,
+          146
+        ],
+        "reference": [
+          556,
+          147
+        ],
+        "meanRgb": 12.8479,
+        "referencePositionMeanRgb": 5.8937
+      },
+      "34-p": {
+        "actual": [
+          556,
+          53
+        ],
+        "reference": [
+          556,
+          53
+        ],
+        "meanRgb": 15.9542,
+        "referencePositionMeanRgb": 4.6879
+      },
+      "35-pre": {
+        "actual": [
+          556,
+          99
+        ],
+        "reference": [
+          556,
+          99
+        ],
+        "meanRgb": 2.2533,
+        "referencePositionMeanRgb": 2.2533
+      },
+      "36-hr": {
+        "actual": [
+          556,
+          1
+        ],
+        "reference": [
+          556,
+          2
+        ],
+        "meanRgb": 25.9532,
+        "referencePositionMeanRgb": 0.0234
+      },
+      "37-h2": {
+        "actual": [
+          556,
+          27
+        ],
+        "reference": [
+          556,
+          27
+        ],
+        "meanRgb": 2.107,
+        "referencePositionMeanRgb": 0.7302
+      },
+      "38-p": {
+        "actual": [
+          556,
+          53
+        ],
+        "reference": [
+          556,
+          54
+        ],
+        "meanRgb": 6.2929,
+        "referencePositionMeanRgb": 6.1764
+      },
+      "39-h3": {
+        "actual": [
+          556,
+          25
+        ],
+        "reference": [
+          556,
+          25
+        ],
+        "meanRgb": 0.959,
+        "referencePositionMeanRgb": 0.959
+      },
+      "40-p": {
+        "actual": [
+          556,
+          27
+        ],
+        "reference": [
+          556,
+          27
+        ],
+        "meanRgb": 2.8843,
+        "referencePositionMeanRgb": 2.8843
+      },
+      "41-math": {
+        "actual": [
+          556,
+          44
+        ],
+        "reference": [
+          556,
+          45
+        ],
+        "meanRgb": 4.3828,
+        "referencePositionMeanRgb": 2.6246
+      },
+      "42-p": {
+        "actual": [
+          556,
+          53
+        ],
+        "reference": [
+          556,
+          54
+        ],
+        "meanRgb": 4.881,
+        "referencePositionMeanRgb": 4.7906
+      },
+      "43-h3": {
+        "actual": [
+          556,
+          25
+        ],
+        "reference": [
+          556,
+          25
+        ],
+        "meanRgb": 1.0857,
+        "referencePositionMeanRgb": 1.0857
+      },
+      "44-p": {
+        "actual": [
+          556,
+          27
+        ],
+        "reference": [
+          556,
+          27
+        ],
+        "meanRgb": 6.6242,
+        "referencePositionMeanRgb": 6.6242
+      },
+      "45-math": {
+        "actual": [
+          556,
+          28
+        ],
+        "reference": [
+          556,
+          29
+        ],
+        "meanRgb": 5.8449,
+        "referencePositionMeanRgb": 2.6441
+      }
+    }
+  },
+  "docs-desktop-dark": {
+    "preview": {
+      "actual": [
+        800,
+        5176
+      ],
+      "reference": [
+        800,
+        5176
+      ],
+      "meanRgb": 2.5561
+    },
+    "components": {
+      "01-h1": {
+        "actual": [
+          556,
+          35
+        ],
+        "reference": [
+          556,
+          35
+        ],
+        "meanRgb": 3.7231,
+        "referencePositionMeanRgb": 3.7231
+      },
+      "02-p": {
+        "actual": [
+          556,
+          105
+        ],
+        "reference": [
+          556,
+          106
+        ],
+        "meanRgb": 13.0305,
+        "referencePositionMeanRgb": 10.769
+      },
+      "03-p": {
+        "actual": [
+          556,
+          27
+        ],
+        "reference": [
+          556,
+          28
+        ],
+        "meanRgb": 5.2664,
+        "referencePositionMeanRgb": 5.0783
+      },
+      "04-ul": {
+        "actual": [
+          556,
+          172
+        ],
+        "reference": [
+          556,
+          174
+        ],
+        "meanRgb": 3.8193,
+        "referencePositionMeanRgb": 3.7754
+      },
+      "05-p": {
+        "actual": [
+          556,
+          79
+        ],
+        "reference": [
+          556,
+          79
+        ],
+        "meanRgb": 15.6601,
+        "referencePositionMeanRgb": 9.73
+      },
+      "06-h2": {
+        "actual": [
+          556,
+          27
+        ],
+        "reference": [
+          556,
+          27
+        ],
+        "meanRgb": 0.9726,
+        "referencePositionMeanRgb": 0.9726
+      },
+      "07-p": {
+        "actual": [
+          556,
+          27
+        ],
+        "reference": [
+          556,
+          28
+        ],
+        "meanRgb": 2.7328,
+        "referencePositionMeanRgb": 2.6352
+      },
+      "08-ol": {
+        "actual": [
+          556,
+          120
+        ],
+        "reference": [
+          556,
+          121
+        ],
+        "meanRgb": 4.4811,
+        "referencePositionMeanRgb": 4.4441
+      },
+      "09-pre": {
+        "actual": [
+          556,
+          393
+        ],
+        "reference": [
+          556,
+          395
+        ],
+        "meanRgb": 1.6529,
+        "referencePositionMeanRgb": 5.1664
+      },
+      "10-pre": {
+        "actual": [
+          556,
+          276
+        ],
+        "reference": [
+          556,
+          276
+        ],
+        "meanRgb": 2.163,
+        "referencePositionMeanRgb": 2.163
+      },
+      "11-blockquote": {
+        "actual": [
+          556,
+          131
+        ],
+        "reference": [
+          556,
+          132
+        ],
+        "meanRgb": 5.5301,
+        "referencePositionMeanRgb": 5.4889
+      },
+      "12-p": {
+        "actual": [
+          556,
+          79
+        ],
+        "reference": [
+          556,
+          80
+        ],
+        "meanRgb": 5.9938,
+        "referencePositionMeanRgb": 5.9189
+      },
+      "13-h2": {
+        "actual": [
+          556,
+          27
+        ],
+        "reference": [
+          556,
+          27
+        ],
+        "meanRgb": 5.8596,
+        "referencePositionMeanRgb": 1.623
+      },
+      "14-p": {
+        "actual": [
+          556,
+          53
+        ],
+        "reference": [
+          556,
+          53
+        ],
+        "meanRgb": 14.0392,
+        "referencePositionMeanRgb": 15.0949
+      },
+      "15-h3": {
+        "actual": [
+          556,
+          25
+        ],
+        "reference": [
+          556,
+          26
+        ],
+        "meanRgb": 3.1032,
+        "referencePositionMeanRgb": 0.6744
+      },
+      "16-p": {
+        "actual": [
+          556,
+          27
+        ],
+        "reference": [
+          556,
+          27
+        ],
+        "meanRgb": 16.0578,
+        "referencePositionMeanRgb": 8.7655
+      },
+      "17-ul": {
+        "actual": [
+          556,
+          233
+        ],
+        "reference": [
+          556,
+          233
+        ],
+        "meanRgb": 9.207,
+        "referencePositionMeanRgb": 6.2564
+      },
+      "18-pre": {
+        "actual": [
+          556,
+          295
+        ],
+        "reference": [
+          556,
+          296
+        ],
+        "meanRgb": 3.5795,
+        "referencePositionMeanRgb": 4.338
+      },
+      "19-h3": {
+        "actual": [
+          556,
+          25
+        ],
+        "reference": [
+          556,
+          25
+        ],
+        "meanRgb": 1.0638,
+        "referencePositionMeanRgb": 1.0638
+      },
+      "20-p": {
+        "actual": [
+          556,
+          79
+        ],
+        "reference": [
+          556,
+          80
+        ],
+        "meanRgb": 4.8504,
+        "referencePositionMeanRgb": 4.7898
+      },
+      "21-blockquote": {
+        "actual": [
+          556,
+          79
+        ],
+        "reference": [
+          556,
+          79
+        ],
+        "meanRgb": 14.1719,
+        "referencePositionMeanRgb": 5.6264
+      },
+      "22-pre": {
+        "actual": [
+          556,
+          295
+        ],
+        "reference": [
+          556,
+          296
+        ],
+        "meanRgb": 5.4589,
+        "referencePositionMeanRgb": 1.581
+      },
+      "23-h3": {
+        "actual": [
+          556,
+          25
+        ],
+        "reference": [
+          556,
+          26
+        ],
+        "meanRgb": 12.0902,
+        "referencePositionMeanRgb": 3.0887
+      },
+      "24-p": {
+        "actual": [
+          556,
+          79
+        ],
+        "reference": [
+          556,
+          80
+        ],
+        "meanRgb": 10.2683,
+        "referencePositionMeanRgb": 11.6013
+      },
+      "25-pre": {
+        "actual": [
+          556,
+          177
+        ],
+        "reference": [
+          556,
+          179
+        ],
+        "meanRgb": 4.8405,
+        "referencePositionMeanRgb": 1.4787
+      },
+      "26-hr": {
+        "actual": [
+          556,
+          1
+        ],
+        "reference": [
+          556,
+          2
+        ],
+        "meanRgb": 0.7086,
+        "referencePositionMeanRgb": 0.3543
+      },
+      "27-h2": {
+        "actual": [
+          556,
+          27
+        ],
+        "reference": [
+          556,
+          27
+        ],
+        "meanRgb": 1.4042,
+        "referencePositionMeanRgb": 1.4042
+      },
+      "28-h3": {
+        "actual": [
+          556,
+          25
+        ],
+        "reference": [
+          556,
+          26
+        ],
+        "meanRgb": 7.1525,
+        "referencePositionMeanRgb": 1.903
+      },
+      "29-p": {
+        "actual": [
+          556,
+          53
+        ],
+        "reference": [
+          556,
+          53
+        ],
+        "meanRgb": 14.951,
+        "referencePositionMeanRgb": 5.4367
+      },
+      "30-table": {
+        "actual": [
+          556,
+          386
+        ],
+        "reference": [
+          556,
+          386
+        ],
+        "meanRgb": 5.8631,
+        "referencePositionMeanRgb": 5.8631
+      },
+      "31-h2": {
+        "actual": [
+          556,
+          27
+        ],
+        "reference": [
+          556,
+          27
+        ],
+        "meanRgb": 1.7724,
+        "referencePositionMeanRgb": 1.7724
+      },
+      "32-p": {
+        "actual": [
+          556,
+          53
+        ],
+        "reference": [
+          556,
+          54
+        ],
+        "meanRgb": 4.6317,
+        "referencePositionMeanRgb": 4.546
+      },
+      "33-ul": {
+        "actual": [
+          556,
+          146
+        ],
+        "reference": [
+          556,
+          147
+        ],
+        "meanRgb": 12.4496,
+        "referencePositionMeanRgb": 5.6839
+      },
+      "34-p": {
+        "actual": [
+          556,
+          53
+        ],
+        "reference": [
+          556,
+          53
+        ],
+        "meanRgb": 15.5095,
+        "referencePositionMeanRgb": 4.4903
+      },
+      "35-pre": {
+        "actual": [
+          556,
+          99
+        ],
+        "reference": [
+          556,
+          99
+        ],
+        "meanRgb": 2.0614,
+        "referencePositionMeanRgb": 2.0614
+      },
+      "36-hr": {
+        "actual": [
+          556,
+          1
+        ],
+        "reference": [
+          556,
+          2
+        ],
+        "meanRgb": 23.9568,
+        "referencePositionMeanRgb": 0.3543
+      },
+      "37-h2": {
+        "actual": [
+          556,
+          27
+        ],
+        "reference": [
+          556,
+          27
+        ],
+        "meanRgb": 2.0087,
+        "referencePositionMeanRgb": 0.7023
+      },
+      "38-p": {
+        "actual": [
+          556,
+          53
+        ],
+        "reference": [
+          556,
+          54
+        ],
+        "meanRgb": 6.1272,
+        "referencePositionMeanRgb": 6.0137
+      },
+      "39-h3": {
+        "actual": [
+          556,
+          25
+        ],
+        "reference": [
+          556,
+          25
+        ],
+        "meanRgb": 0.8966,
+        "referencePositionMeanRgb": 0.8966
+      },
+      "40-p": {
+        "actual": [
+          556,
+          27
+        ],
+        "reference": [
+          556,
+          27
+        ],
+        "meanRgb": 2.7514,
+        "referencePositionMeanRgb": 2.7514
+      },
+      "41-math": {
+        "actual": [
+          556,
+          44
+        ],
+        "reference": [
+          556,
+          45
+        ],
+        "meanRgb": 4.3473,
+        "referencePositionMeanRgb": 2.5462
+      },
+      "42-p": {
+        "actual": [
+          556,
+          53
+        ],
+        "reference": [
+          556,
+          54
+        ],
+        "meanRgb": 4.6775,
+        "referencePositionMeanRgb": 4.5909
+      },
+      "43-h3": {
+        "actual": [
+          556,
+          25
+        ],
+        "reference": [
+          556,
+          25
+        ],
+        "meanRgb": 1.0268,
+        "referencePositionMeanRgb": 1.0268
+      },
+      "44-p": {
+        "actual": [
+          556,
+          27
+        ],
+        "reference": [
+          556,
+          27
+        ],
+        "meanRgb": 6.3585,
+        "referencePositionMeanRgb": 6.3585
+      },
+      "45-math": {
+        "actual": [
+          556,
+          28
+        ],
+        "reference": [
+          556,
+          29
+        ],
+        "meanRgb": 6.1017,
+        "referencePositionMeanRgb": 2.6431
+      }
+    }
+  },
+  "docs-phone-light": {
+    "preview": {
+      "actual": [
+        358,
+        7432
+      ],
+      "reference": [
+        358,
+        7432
+      ],
+      "meanRgb": 3.7185
+    },
+    "components": {
+      "01-h1": {
+        "actual": [
+          310,
+          77
+        ],
+        "reference": [
+          310,
+          77
+        ],
+        "meanRgb": 13.1187,
+        "referencePositionMeanRgb": 3.6203
+      },
+      "02-p": {
+        "actual": [
+          310,
+          207
+        ],
+        "reference": [
+          310,
+          208
+        ],
+        "meanRgb": 5.9681,
+        "referencePositionMeanRgb": 5.9394
+      },
+      "03-p": {
+        "actual": [
+          310,
+          60
+        ],
+        "reference": [
+          310,
+          60
+        ],
+        "meanRgb": 9.6247,
+        "referencePositionMeanRgb": 12.9703
+      },
+      "04-ul": {
+        "actual": [
+          310,
+          341
+        ],
+        "reference": [
+          310,
+          343
+        ],
+        "meanRgb": 5.5227,
+        "referencePositionMeanRgb": 5.4905
+      },
+      "05-p": {
+        "actual": [
+          310,
+          178
+        ],
+        "reference": [
+          310,
+          178
+        ],
+        "meanRgb": 8.1281,
+        "referencePositionMeanRgb": 16.5137
+      },
+      "06-h2": {
+        "actual": [
+          310,
+          30
+        ],
+        "reference": [
+          310,
+          31
+        ],
+        "meanRgb": 7.6401,
+        "referencePositionMeanRgb": 1.8911
+      },
+      "07-p": {
+        "actual": [
+          310,
+          30
+        ],
+        "reference": [
+          310,
+          31
+        ],
+        "meanRgb": 5.4554,
+        "referencePositionMeanRgb": 5.2794
+      },
+      "08-ol": {
+        "actual": [
+          310,
+          253
+        ],
+        "reference": [
+          310,
+          254
+        ],
+        "meanRgb": 8.2338,
+        "referencePositionMeanRgb": 8.2014
+      },
+      "09-pre": {
+        "actual": [
+          310,
+          443
+        ],
+        "reference": [
+          310,
+          444
+        ],
+        "meanRgb": 2.2669,
+        "referencePositionMeanRgb": 2.2832
+      },
+      "10-pre": {
+        "actual": [
+          310,
+          310
+        ],
+        "reference": [
+          310,
+          311
+        ],
+        "meanRgb": 1.2908,
+        "referencePositionMeanRgb": 1.3172
+      },
+      "11-blockquote": {
+        "actual": [
+          310,
+          295
+        ],
+        "reference": [
+          310,
+          297
+        ],
+        "meanRgb": 5.6128,
+        "referencePositionMeanRgb": 5.5756
+      },
+      "12-p": {
+        "actual": [
+          310,
+          178
+        ],
+        "reference": [
+          310,
+          178
+        ],
+        "meanRgb": 13.125,
+        "referencePositionMeanRgb": 12.5823
+      },
+      "13-h2": {
+        "actual": [
+          310,
+          30
+        ],
+        "reference": [
+          310,
+          30
+        ],
+        "meanRgb": 3.3125,
+        "referencePositionMeanRgb": 3.3125
+      },
+      "14-p": {
+        "actual": [
+          310,
+          119
+        ],
+        "reference": [
+          310,
+          119
+        ],
+        "meanRgb": 6.2796,
+        "referencePositionMeanRgb": 6.2796
+      },
+      "15-h3": {
+        "actual": [
+          310,
+          28
+        ],
+        "reference": [
+          310,
+          28
+        ],
+        "meanRgb": 1.3097,
+        "referencePositionMeanRgb": 1.3097
+      },
+      "16-p": {
+        "actual": [
+          310,
+          60
+        ],
+        "reference": [
+          310,
+          60
+        ],
+        "meanRgb": 5.6557,
+        "referencePositionMeanRgb": 5.6557
+      },
+      "17-ul": {
+        "actual": [
+          310,
+          380
+        ],
+        "reference": [
+          310,
+          380
+        ],
+        "meanRgb": 11.8082,
+        "referencePositionMeanRgb": 8.9091
+      },
+      "18-pre": {
+        "actual": [
+          310,
+          332
+        ],
+        "reference": [
+          310,
+          333
+        ],
+        "meanRgb": 1.6062,
+        "referencePositionMeanRgb": 1.6299
+      },
+      "19-h3": {
+        "actual": [
+          310,
+          28
+        ],
+        "reference": [
+          310,
+          29
+        ],
+        "meanRgb": 8.8734,
+        "referencePositionMeanRgb": 1.8675
+      },
+      "20-p": {
+        "actual": [
+          310,
+          148
+        ],
+        "reference": [
+          310,
+          148
+        ],
+        "meanRgb": 13.6328,
+        "referencePositionMeanRgb": 11.0567
+      },
+      "21-blockquote": {
+        "actual": [
+          310,
+          147
+        ],
+        "reference": [
+          310,
+          149
+        ],
+        "meanRgb": 5.4128,
+        "referencePositionMeanRgb": 5.3413
+      },
+      "22-pre": {
+        "actual": [
+          310,
+          332
+        ],
+        "reference": [
+          310,
+          333
+        ],
+        "meanRgb": 0.0316,
+        "referencePositionMeanRgb": 0.0601
+      },
+      "23-h3": {
+        "actual": [
+          310,
+          28
+        ],
+        "reference": [
+          310,
+          28
+        ],
+        "meanRgb": 6.0557,
+        "referencePositionMeanRgb": 6.0557
+      },
+      "24-p": {
+        "actual": [
+          310,
+          148
+        ],
+        "reference": [
+          310,
+          149
+        ],
+        "meanRgb": 6.3715,
+        "referencePositionMeanRgb": 6.3287
+      },
+      "25-pre": {
+        "actual": [
+          310,
+          200
+        ],
+        "reference": [
+          310,
+          200
+        ],
+        "meanRgb": 7.1268,
+        "referencePositionMeanRgb": 0.0527
+      },
+      "26-hr": {
+        "actual": [
+          310,
+          1
+        ],
+        "reference": [
+          310,
+          2
+        ],
+        "meanRgb": 0.0,
+        "referencePositionMeanRgb": 0.0
+      },
+      "27-h2": {
+        "actual": [
+          310,
+          30
+        ],
+        "reference": [
+          310,
+          31
+        ],
+        "meanRgb": 11.0514,
+        "referencePositionMeanRgb": 2.7314
+      },
+      "28-h3": {
+        "actual": [
+          310,
+          28
+        ],
+        "reference": [
+          310,
+          28
+        ],
+        "meanRgb": 3.7186,
+        "referencePositionMeanRgb": 3.7186
+      },
+      "29-p": {
+        "actual": [
+          310,
+          89
+        ],
+        "reference": [
+          310,
+          90
+        ],
+        "meanRgb": 5.9662,
+        "referencePositionMeanRgb": 5.9
+      },
+      "30-table": {
+        "actual": [
+          334,
+          712
+        ],
+        "reference": [
+          334,
+          712
+        ],
+        "meanRgb": 1.1412,
+        "referencePositionMeanRgb": 1.1412
+      },
+      "31-h2": {
+        "actual": [
+          310,
+          30
+        ],
+        "reference": [
+          310,
+          31
+        ],
+        "meanRgb": 13.9983,
+        "referencePositionMeanRgb": 3.5544
+      },
+      "32-p": {
+        "actual": [
+          310,
+          89
+        ],
+        "reference": [
+          310,
+          90
+        ],
+        "meanRgb": 10.8144,
+        "referencePositionMeanRgb": 10.6943
+      },
+      "33-ul": {
+        "actual": [
+          310,
+          282
+        ],
+        "reference": [
+          310,
+          284
+        ],
+        "meanRgb": 5.315,
+        "referencePositionMeanRgb": 5.2776
+      },
+      "34-p": {
+        "actual": [
+          310,
+          89
+        ],
+        "reference": [
+          310,
+          89
+        ],
+        "meanRgb": 15.5134,
+        "referencePositionMeanRgb": 10.642
+      },
+      "35-pre": {
+        "actual": [
+          310,
+          111
+        ],
+        "reference": [
+          310,
+          111
+        ],
+        "meanRgb": 11.614,
+        "referencePositionMeanRgb": 0.3472
+      },
+      "36-hr": {
+        "actual": [
+          310,
+          1
+        ],
+        "reference": [
+          310,
+          2
+        ],
+        "meanRgb": 0.0,
+        "referencePositionMeanRgb": 0.0
+      },
+      "37-h2": {
+        "actual": [
+          310,
+          30
+        ],
+        "reference": [
+          310,
+          31
+        ],
+        "meanRgb": 3.9382,
+        "referencePositionMeanRgb": 1.3649
+      },
+      "38-p": {
+        "actual": [
+          310,
+          119
+        ],
+        "reference": [
+          310,
+          119
+        ],
+        "meanRgb": 11.4801,
+        "referencePositionMeanRgb": 9.7661
+      },
+      "39-h3": {
+        "actual": [
+          310,
+          28
+        ],
+        "reference": [
+          310,
+          28
+        ],
+        "meanRgb": 1.7011,
+        "referencePositionMeanRgb": 1.7011
+      },
+      "40-p": {
+        "actual": [
+          310,
+          30
+        ],
+        "reference": [
+          310,
+          30
+        ],
+        "meanRgb": 18.2411,
+        "referencePositionMeanRgb": 5.5249
+      },
+      "41-math": {
+        "actual": [
+          310,
+          50
+        ],
+        "reference": [
+          310,
+          50
+        ],
+        "meanRgb": 3.7761,
+        "referencePositionMeanRgb": 3.7761
+      },
+      "42-p": {
+        "actual": [
+          310,
+          89
+        ],
+        "reference": [
+          310,
+          90
+        ],
+        "meanRgb": 6.1187,
+        "referencePositionMeanRgb": 6.0507
+      },
+      "43-h3": {
+        "actual": [
+          310,
+          28
+        ],
+        "reference": [
+          310,
+          29
+        ],
+        "meanRgb": 6.3377,
+        "referencePositionMeanRgb": 1.8591
+      },
+      "44-p": {
+        "actual": [
+          310,
+          60
+        ],
+        "reference": [
+          310,
+          60
+        ],
+        "meanRgb": 13.4414,
+        "referencePositionMeanRgb": 12.9438
+      },
+      "45-math": {
+        "actual": [
+          310,
+          32
+        ],
+        "reference": [
+          310,
+          32
+        ],
+        "meanRgb": 7.551,
+        "referencePositionMeanRgb": 7.551
+      }
+    }
+  },
+  "docs-phone-dark": {
+    "preview": {
+      "actual": [
+        358,
+        7432
+      ],
+      "reference": [
+        358,
+        7432
+      ],
+      "meanRgb": 3.5865
+    },
+    "components": {
+      "01-h1": {
+        "actual": [
+          310,
+          77
+        ],
+        "reference": [
+          310,
+          77
+        ],
+        "meanRgb": 12.4196,
+        "referencePositionMeanRgb": 3.4315
+      },
+      "02-p": {
+        "actual": [
+          310,
+          207
+        ],
+        "reference": [
+          310,
+          208
+        ],
+        "meanRgb": 5.7108,
+        "referencePositionMeanRgb": 5.6833
+      },
+      "03-p": {
+        "actual": [
+          310,
+          60
+        ],
+        "reference": [
+          310,
+          60
+        ],
+        "meanRgb": 9.2802,
+        "referencePositionMeanRgb": 12.3928
+      },
+      "04-ul": {
+        "actual": [
+          310,
+          341
+        ],
+        "reference": [
+          310,
+          343
+        ],
+        "meanRgb": 5.2886,
+        "referencePositionMeanRgb": 5.2578
+      },
+      "05-p": {
+        "actual": [
+          310,
+          178
+        ],
+        "reference": [
+          310,
+          178
+        ],
+        "meanRgb": 7.7829,
+        "referencePositionMeanRgb": 15.8439
+      },
+      "06-h2": {
+        "actual": [
+          310,
+          30
+        ],
+        "reference": [
+          310,
+          31
+        ],
+        "meanRgb": 7.2389,
+        "referencePositionMeanRgb": 1.7853
+      },
+      "07-p": {
+        "actual": [
+          310,
+          30
+        ],
+        "reference": [
+          310,
+          31
+        ],
+        "meanRgb": 5.2301,
+        "referencePositionMeanRgb": 5.0614
+      },
+      "08-ol": {
+        "actual": [
+          310,
+          253
+        ],
+        "reference": [
+          310,
+          254
+        ],
+        "meanRgb": 7.9525,
+        "referencePositionMeanRgb": 7.9212
+      },
+      "09-pre": {
+        "actual": [
+          310,
+          443
+        ],
+        "reference": [
+          310,
+          444
+        ],
+        "meanRgb": 2.0645,
+        "referencePositionMeanRgb": 2.1197
+      },
+      "10-pre": {
+        "actual": [
+          310,
+          310
+        ],
+        "reference": [
+          310,
+          311
+        ],
+        "meanRgb": 1.2133,
+        "referencePositionMeanRgb": 1.2948
+      },
+      "11-blockquote": {
+        "actual": [
+          310,
+          295
+        ],
+        "reference": [
+          310,
+          297
+        ],
+        "meanRgb": 5.3344,
+        "referencePositionMeanRgb": 5.299
+      },
+      "12-p": {
+        "actual": [
+          310,
+          178
+        ],
+        "reference": [
+          310,
+          178
+        ],
+        "meanRgb": 12.6224,
+        "referencePositionMeanRgb": 12.0245
+      },
+      "13-h2": {
+        "actual": [
+          310,
+          30
+        ],
+        "reference": [
+          310,
+          30
+        ],
+        "meanRgb": 3.1482,
+        "referencePositionMeanRgb": 3.1482
+      },
+      "14-p": {
+        "actual": [
+          310,
+          119
+        ],
+        "reference": [
+          310,
+          119
+        ],
+        "meanRgb": 6.0172,
+        "referencePositionMeanRgb": 6.0172
+      },
+      "15-h3": {
+        "actual": [
+          310,
+          28
+        ],
+        "reference": [
+          310,
+          28
+        ],
+        "meanRgb": 1.2399,
+        "referencePositionMeanRgb": 1.2399
+      },
+      "16-p": {
+        "actual": [
+          310,
+          60
+        ],
+        "reference": [
+          310,
+          60
+        ],
+        "meanRgb": 5.3304,
+        "referencePositionMeanRgb": 5.3304
+      },
+      "17-ul": {
+        "actual": [
+          310,
+          380
+        ],
+        "reference": [
+          310,
+          380
+        ],
+        "meanRgb": 11.3581,
+        "referencePositionMeanRgb": 8.5397
+      },
+      "18-pre": {
+        "actual": [
+          310,
+          332
+        ],
+        "reference": [
+          310,
+          333
+        ],
+        "meanRgb": 1.4914,
+        "referencePositionMeanRgb": 1.5667
+      },
+      "19-h3": {
+        "actual": [
+          310,
+          28
+        ],
+        "reference": [
+          310,
+          29
+        ],
+        "meanRgb": 8.4318,
+        "referencePositionMeanRgb": 1.7894
+      },
+      "20-p": {
+        "actual": [
+          310,
+          148
+        ],
+        "reference": [
+          310,
+          148
+        ],
+        "meanRgb": 13.1342,
+        "referencePositionMeanRgb": 10.629
+      },
+      "21-blockquote": {
+        "actual": [
+          310,
+          147
+        ],
+        "reference": [
+          310,
+          149
+        ],
+        "meanRgb": 5.1808,
+        "referencePositionMeanRgb": 5.1123
+      },
+      "22-pre": {
+        "actual": [
+          310,
+          332
+        ],
+        "reference": [
+          310,
+          333
+        ],
+        "meanRgb": 0.0888,
+        "referencePositionMeanRgb": 0.1683
+      },
+      "23-h3": {
+        "actual": [
+          310,
+          28
+        ],
+        "reference": [
+          310,
+          28
+        ],
+        "meanRgb": 5.7577,
+        "referencePositionMeanRgb": 5.7577
+      },
+      "24-p": {
+        "actual": [
+          310,
+          148
+        ],
+        "reference": [
+          310,
+          149
+        ],
+        "meanRgb": 6.0344,
+        "referencePositionMeanRgb": 5.9939
+      },
+      "25-pre": {
+        "actual": [
+          310,
+          200
+        ],
+        "reference": [
+          310,
+          200
+        ],
+        "meanRgb": 6.3514,
+        "referencePositionMeanRgb": 0.1477
+      },
+      "26-hr": {
+        "actual": [
+          310,
+          1
+        ],
+        "reference": [
+          310,
+          2
+        ],
+        "meanRgb": 0.6667,
+        "referencePositionMeanRgb": 0.3333
+      },
+      "27-h2": {
+        "actual": [
+          310,
+          30
+        ],
+        "reference": [
+          310,
+          31
+        ],
+        "meanRgb": 10.4726,
+        "referencePositionMeanRgb": 2.6021
+      },
+      "28-h3": {
+        "actual": [
+          310,
+          28
+        ],
+        "reference": [
+          310,
+          28
+        ],
+        "meanRgb": 3.5747,
+        "referencePositionMeanRgb": 3.5747
+      },
+      "29-p": {
+        "actual": [
+          310,
+          89
+        ],
+        "reference": [
+          310,
+          90
+        ],
+        "meanRgb": 5.7125,
+        "referencePositionMeanRgb": 5.6491
+      },
+      "30-table": {
+        "actual": [
+          334,
+          712
+        ],
+        "reference": [
+          334,
+          712
+        ],
+        "meanRgb": 1.1735,
+        "referencePositionMeanRgb": 1.1735
+      },
+      "31-h2": {
+        "actual": [
+          310,
+          30
+        ],
+        "reference": [
+          310,
+          31
+        ],
+        "meanRgb": 13.2583,
+        "referencePositionMeanRgb": 3.346
+      },
+      "32-p": {
+        "actual": [
+          310,
+          89
+        ],
+        "reference": [
+          310,
+          90
+        ],
+        "meanRgb": 10.365,
+        "referencePositionMeanRgb": 10.2498
+      },
+      "33-ul": {
+        "actual": [
+          310,
+          282
+        ],
+        "reference": [
+          310,
+          284
+        ],
+        "meanRgb": 5.0812,
+        "referencePositionMeanRgb": 5.0454
+      },
+      "34-p": {
+        "actual": [
+          310,
+          89
+        ],
+        "reference": [
+          310,
+          89
+        ],
+        "meanRgb": 14.9698,
+        "referencePositionMeanRgb": 10.256
+      },
+      "35-pre": {
+        "actual": [
+          310,
+          111
+        ],
+        "reference": [
+          310,
+          111
+        ],
+        "meanRgb": 10.345,
+        "referencePositionMeanRgb": 0.491
+      },
+      "36-hr": {
+        "actual": [
+          310,
+          1
+        ],
+        "reference": [
+          310,
+          2
+        ],
+        "meanRgb": 0.6667,
+        "referencePositionMeanRgb": 0.3333
+      },
+      "37-h2": {
+        "actual": [
+          310,
+          30
+        ],
+        "reference": [
+          310,
+          31
+        ],
+        "meanRgb": 3.7409,
+        "referencePositionMeanRgb": 1.2976
+      },
+      "38-p": {
+        "actual": [
+          310,
+          119
+        ],
+        "reference": [
+          310,
+          119
+        ],
+        "meanRgb": 11.102,
+        "referencePositionMeanRgb": 9.8765
+      },
+      "39-h3": {
+        "actual": [
+          310,
+          28
+        ],
+        "reference": [
+          310,
+          28
+        ],
+        "meanRgb": 1.6158,
+        "referencePositionMeanRgb": 1.6158
+      },
+      "40-p": {
+        "actual": [
+          310,
+          30
+        ],
+        "reference": [
+          310,
+          30
+        ],
+        "meanRgb": 17.608,
+        "referencePositionMeanRgb": 5.2401
+      },
+      "41-math": {
+        "actual": [
+          310,
+          50
+        ],
+        "reference": [
+          310,
+          50
+        ],
+        "meanRgb": 3.621,
+        "referencePositionMeanRgb": 3.621
+      },
+      "42-p": {
+        "actual": [
+          310,
+          89
+        ],
+        "reference": [
+          310,
+          90
+        ],
+        "meanRgb": 5.8553,
+        "referencePositionMeanRgb": 5.7902
+      },
+      "43-h3": {
+        "actual": [
+          310,
+          28
+        ],
+        "reference": [
+          310,
+          29
+        ],
+        "meanRgb": 6.0003,
+        "referencePositionMeanRgb": 1.7556
+      },
+      "44-p": {
+        "actual": [
+          310,
+          60
+        ],
+        "reference": [
+          310,
+          60
+        ],
+        "meanRgb": 12.9649,
+        "referencePositionMeanRgb": 12.452
+      },
+      "45-math": {
+        "actual": [
+          310,
+          32
+        ],
+        "reference": [
+          310,
+          32
+        ],
+        "meanRgb": 7.4611,
+        "referencePositionMeanRgb": 7.4611
+      }
+    }
+  },
+  "chat-desktop-light": {
+    "preview": {
+      "actual": [
+        800,
+        1480
+      ],
+      "reference": [
+        800,
+        1480
+      ],
+      "meanRgb": 2.0509
+    },
+    "components": {
+      "01-p": {
+        "actual": [
+          556,
+          79
+        ],
+        "reference": [
+          556,
+          79
+        ],
+        "meanRgb": 15.7794,
+        "referencePositionMeanRgb": 8.4477
+      },
+      "02-h3": {
+        "actual": [
+          556,
+          25
+        ],
+        "reference": [
+          556,
+          26
+        ],
+        "meanRgb": 6.8349,
+        "referencePositionMeanRgb": 1.5932
+      },
+      "03-p": {
+        "actual": [
+          556,
+          27
+        ],
+        "reference": [
+          556,
+          27
+        ],
+        "meanRgb": 18.2512,
+        "referencePositionMeanRgb": 5.9294
+      },
+      "04-pre": {
+        "actual": [
+          556,
+          40
+        ],
+        "reference": [
+          556,
+          40
+        ],
+        "meanRgb": 1.8819,
+        "referencePositionMeanRgb": 1.8819
+      },
+      "05-ul": {
+        "actual": [
+          556,
+          60
+        ],
+        "reference": [
+          556,
+          61
+        ],
+        "meanRgb": 18.9556,
+        "referencePositionMeanRgb": 5.6718
+      },
+      "06-h3": {
+        "actual": [
+          556,
+          25
+        ],
+        "reference": [
+          556,
+          25
+        ],
+        "meanRgb": 11.8515,
+        "referencePositionMeanRgb": 2.9058
+      },
+      "07-table": {
+        "actual": [
+          556,
+          203
+        ],
+        "reference": [
+          556,
+          205
+        ],
+        "meanRgb": 9.5066,
+        "referencePositionMeanRgb": 3.2113
+      },
+      "08-p": {
+        "actual": [
+          556,
+          53
+        ],
+        "reference": [
+          556,
+          53
+        ],
+        "meanRgb": 20.0498,
+        "referencePositionMeanRgb": 7.2209
+      },
+      "09-pre": {
+        "actual": [
+          556,
+          139
+        ],
+        "reference": [
+          556,
+          139
+        ],
+        "meanRgb": 2.2413,
+        "referencePositionMeanRgb": 2.2413
+      },
+      "10-h3": {
+        "actual": [
+          556,
+          25
+        ],
+        "reference": [
+          556,
+          25
+        ],
+        "meanRgb": 2.4825,
+        "referencePositionMeanRgb": 2.4825
+      },
+      "11-p": {
+        "actual": [
+          556,
+          27
+        ],
+        "reference": [
+          556,
+          27
+        ],
+        "meanRgb": 5.5421,
+        "referencePositionMeanRgb": 5.5421
+      },
+      "12-pre": {
+        "actual": [
+          556,
+          79
+        ],
+        "reference": [
+          556,
+          80
+        ],
+        "meanRgb": 6.7799,
+        "referencePositionMeanRgb": 1.7657
+      },
+      "13-blockquote": {
+        "actual": [
+          556,
+          79
+        ],
+        "reference": [
+          556,
+          79
+        ],
+        "meanRgb": 12.5686,
+        "referencePositionMeanRgb": 7.5884
+      },
+      "14-p": {
+        "actual": [
+          556,
+          53
+        ],
+        "reference": [
+          556,
+          54
+        ],
+        "meanRgb": 4.5051,
+        "referencePositionMeanRgb": 4.4217
+      }
+    }
+  },
+  "chat-desktop-dark": {
+    "preview": {
+      "actual": [
+        800,
+        1480
+      ],
+      "reference": [
+        800,
+        1480
+      ],
+      "meanRgb": 1.9723
+    },
+    "components": {
+      "01-p": {
+        "actual": [
+          556,
+          79
+        ],
+        "reference": [
+          556,
+          79
+        ],
+        "meanRgb": 15.3276,
+        "referencePositionMeanRgb": 8.1406
+      },
+      "02-h3": {
+        "actual": [
+          556,
+          25
+        ],
+        "reference": [
+          556,
+          26
+        ],
+        "meanRgb": 6.4912,
+        "referencePositionMeanRgb": 1.4991
+      },
+      "03-p": {
+        "actual": [
+          556,
+          27
+        ],
+        "reference": [
+          556,
+          27
+        ],
+        "meanRgb": 17.7412,
+        "referencePositionMeanRgb": 5.6841
+      },
+      "04-pre": {
+        "actual": [
+          556,
+          40
+        ],
+        "reference": [
+          556,
+          40
+        ],
+        "meanRgb": 1.7155,
+        "referencePositionMeanRgb": 1.7155
+      },
+      "05-ul": {
+        "actual": [
+          556,
+          60
+        ],
+        "reference": [
+          556,
+          61
+        ],
+        "meanRgb": 18.3629,
+        "referencePositionMeanRgb": 5.4477
+      },
+      "06-h3": {
+        "actual": [
+          556,
+          25
+        ],
+        "reference": [
+          556,
+          25
+        ],
+        "meanRgb": 11.2668,
+        "referencePositionMeanRgb": 2.7422
+      },
+      "07-table": {
+        "actual": [
+          556,
+          203
+        ],
+        "reference": [
+          556,
+          205
+        ],
+        "meanRgb": 9.2421,
+        "referencePositionMeanRgb": 3.1153
+      },
+      "08-p": {
+        "actual": [
+          556,
+          53
+        ],
+        "reference": [
+          556,
+          53
+        ],
+        "meanRgb": 19.3935,
+        "referencePositionMeanRgb": 7.0358
+      },
+      "09-pre": {
+        "actual": [
+          556,
+          139
+        ],
+        "reference": [
+          556,
+          139
+        ],
+        "meanRgb": 2.1808,
+        "referencePositionMeanRgb": 2.1808
+      },
+      "10-h3": {
+        "actual": [
+          556,
+          25
+        ],
+        "reference": [
+          556,
+          25
+        ],
+        "meanRgb": 2.3513,
+        "referencePositionMeanRgb": 2.3513
+      },
+      "11-p": {
+        "actual": [
+          556,
+          27
+        ],
+        "reference": [
+          556,
+          27
+        ],
+        "meanRgb": 5.3177,
+        "referencePositionMeanRgb": 5.3177
+      },
+      "12-pre": {
+        "actual": [
+          556,
+          79
+        ],
+        "reference": [
+          556,
+          80
+        ],
+        "meanRgb": 6.3528,
+        "referencePositionMeanRgb": 1.8497
+      },
+      "13-blockquote": {
+        "actual": [
+          556,
+          79
+        ],
+        "reference": [
+          556,
+          79
+        ],
+        "meanRgb": 12.1958,
+        "referencePositionMeanRgb": 7.3336
+      },
+      "14-p": {
+        "actual": [
+          556,
+          53
+        ],
+        "reference": [
+          556,
+          54
+        ],
+        "meanRgb": 4.3239,
+        "referencePositionMeanRgb": 4.2439
+      }
+    }
+  },
+  "chat-phone-light": {
+    "preview": {
+      "actual": [
+        358,
+        2142
+      ],
+      "reference": [
+        358,
+        2142
+      ],
+      "meanRgb": 3.9098
+    },
+    "components": {
+      "01-p": {
+        "actual": [
+          310,
+          178
+        ],
+        "reference": [
+          310,
+          178
+        ],
+        "meanRgb": 11.9393,
+        "referencePositionMeanRgb": 10.8099
+      },
+      "02-h3": {
+        "actual": [
+          310,
+          28
+        ],
+        "reference": [
+          310,
+          29
+        ],
+        "meanRgb": 12.3801,
+        "referencePositionMeanRgb": 2.8204
+      },
+      "03-p": {
+        "actual": [
+          310,
+          60
+        ],
+        "reference": [
+          310,
+          60
+        ],
+        "meanRgb": 12.1589,
+        "referencePositionMeanRgb": 10.871
+      },
+      "04-pre": {
+        "actual": [
+          310,
+          46
+        ],
+        "reference": [
+          310,
+          45
+        ],
+        "meanRgb": 11.0713,
+        "referencePositionMeanRgb": 0.0118
+      },
+      "05-ul": {
+        "actual": [
+          310,
+          185
+        ],
+        "reference": [
+          310,
+          187
+        ],
+        "meanRgb": 3.9866,
+        "referencePositionMeanRgb": 3.944
+      },
+      "06-h3": {
+        "actual": [
+          310,
+          28
+        ],
+        "reference": [
+          310,
+          28
+        ],
+        "meanRgb": 5.1534,
+        "referencePositionMeanRgb": 5.1534
+      },
+      "07-table": {
+        "actual": [
+          310,
+          355
+        ],
+        "reference": [
+          310,
+          356
+        ],
+        "meanRgb": 10.8938,
+        "referencePositionMeanRgb": 3.6794
+      },
+      "08-p": {
+        "actual": [
+          310,
+          148
+        ],
+        "reference": [
+          310,
+          149
+        ],
+        "meanRgb": 6.1406,
+        "referencePositionMeanRgb": 6.0994
+      },
+      "09-pre": {
+        "actual": [
+          310,
+          155
+        ],
+        "reference": [
+          310,
+          156
+        ],
+        "meanRgb": 0.068,
+        "referencePositionMeanRgb": 0.1283
+      },
+      "10-h3": {
+        "actual": [
+          310,
+          28
+        ],
+        "reference": [
+          310,
+          28
+        ],
+        "meanRgb": 4.4251,
+        "referencePositionMeanRgb": 4.4251
+      },
+      "11-p": {
+        "actual": [
+          310,
+          60
+        ],
+        "reference": [
+          310,
+          60
+        ],
+        "meanRgb": 5.2943,
+        "referencePositionMeanRgb": 5.2943
+      },
+      "12-pre": {
+        "actual": [
+          310,
+          89
+        ],
+        "reference": [
+          310,
+          90
+        ],
+        "meanRgb": 0.1126,
+        "referencePositionMeanRgb": 0.1114
+      },
+      "13-blockquote": {
+        "actual": [
+          310,
+          148
+        ],
+        "reference": [
+          310,
+          149
+        ],
+        "meanRgb": 10.7025,
+        "referencePositionMeanRgb": 10.6306
+      },
+      "14-p": {
+        "actual": [
+          310,
+          89
+        ],
+        "reference": [
+          310,
+          89
+        ],
+        "meanRgb": 14.1468,
+        "referencePositionMeanRgb": 10.4151
+      }
+    }
+  },
+  "chat-phone-dark": {
+    "preview": {
+      "actual": [
+        358,
+        2142
+      ],
+      "reference": [
+        358,
+        2142
+      ],
+      "meanRgb": 3.7575
+    },
+    "components": {
+      "01-p": {
+        "actual": [
+          310,
+          178
+        ],
+        "reference": [
+          310,
+          178
+        ],
+        "meanRgb": 11.5177,
+        "referencePositionMeanRgb": 10.3922
+      },
+      "02-h3": {
+        "actual": [
+          310,
+          28
+        ],
+        "reference": [
+          310,
+          29
+        ],
+        "meanRgb": 11.7141,
+        "referencePositionMeanRgb": 2.6693
+      },
+      "03-p": {
+        "actual": [
+          310,
+          60
+        ],
+        "reference": [
+          310,
+          60
+        ],
+        "meanRgb": 11.758,
+        "referencePositionMeanRgb": 10.4859
+      },
+      "04-pre": {
+        "actual": [
+          310,
+          46
+        ],
+        "reference": [
+          310,
+          45
+        ],
+        "meanRgb": 9.7972,
+        "referencePositionMeanRgb": 0.0343
+      },
+      "05-ul": {
+        "actual": [
+          310,
+          185
+        ],
+        "reference": [
+          310,
+          187
+        ],
+        "meanRgb": 3.8083,
+        "referencePositionMeanRgb": 3.7676
+      },
+      "06-h3": {
+        "actual": [
+          310,
+          28
+        ],
+        "reference": [
+          310,
+          28
+        ],
+        "meanRgb": 4.9046,
+        "referencePositionMeanRgb": 4.9046
+      },
+      "07-table": {
+        "actual": [
+          310,
+          355
+        ],
+        "reference": [
+          310,
+          356
+        ],
+        "meanRgb": 10.5148,
+        "referencePositionMeanRgb": 3.5273
+      },
+      "08-p": {
+        "actual": [
+          310,
+          148
+        ],
+        "reference": [
+          310,
+          149
+        ],
+        "meanRgb": 5.7337,
+        "referencePositionMeanRgb": 5.6952
+      },
+      "09-pre": {
+        "actual": [
+          310,
+          155
+        ],
+        "reference": [
+          310,
+          156
+        ],
+        "meanRgb": 0.1903,
+        "referencePositionMeanRgb": 0.3593
+      },
+      "10-h3": {
+        "actual": [
+          310,
+          28
+        ],
+        "reference": [
+          310,
+          28
+        ],
+        "meanRgb": 4.1909,
+        "referencePositionMeanRgb": 4.1909
+      },
+      "11-p": {
+        "actual": [
+          310,
+          60
+        ],
+        "reference": [
+          310,
+          60
+        ],
+        "meanRgb": 5.0497,
+        "referencePositionMeanRgb": 5.0497
+      },
+      "12-pre": {
+        "actual": [
+          310,
+          89
+        ],
+        "reference": [
+          310,
+          90
+        ],
+        "meanRgb": 0.3154,
+        "referencePositionMeanRgb": 0.3119
+      },
+      "13-blockquote": {
+        "actual": [
+          310,
+          148
+        ],
+        "reference": [
+          310,
+          149
+        ],
+        "meanRgb": 10.3449,
+        "referencePositionMeanRgb": 10.2755
+      },
+      "14-p": {
+        "actual": [
+          310,
+          89
+        ],
+        "reference": [
+          310,
+          89
+        ],
+        "meanRgb": 13.6222,
+        "referencePositionMeanRgb": 10.0085
+      }
+    }
+  },
+  "article-desktop-light": {
+    "preview": {
+      "actual": [
+        800,
+        3415
+      ],
+      "reference": [
+        800,
+        3415
+      ],
+      "meanRgb": 3.5298
+    },
+    "components": {
+      "01-h1": {
+        "actual": [
+          556,
+          35
+        ],
+        "reference": [
+          556,
+          35
+        ],
+        "meanRgb": 4.6674,
+        "referencePositionMeanRgb": 4.6674
+      },
+      "02-p": {
+        "actual": [
+          556,
+          132
+        ],
+        "reference": [
+          556,
+          132
+        ],
+        "meanRgb": 12.0046,
+        "referencePositionMeanRgb": 12.2995
+      },
+      "03-p": {
+        "actual": [
+          556,
+          105
+        ],
+        "reference": [
+          556,
+          106
+        ],
+        "meanRgb": 14.4139,
+        "referencePositionMeanRgb": 11.8642
+      },
+      "04-figure": {
+        "actual": [
+          556,
+          346
+        ],
+        "reference": [
+          556,
+          348
+        ],
+        "meanRgb": 4.324,
+        "referencePositionMeanRgb": 2.3479
+      },
+      "05-h2": {
+        "actual": [
+          556,
+          27
+        ],
+        "reference": [
+          556,
+          27
+        ],
+        "meanRgb": 8.3104,
+        "referencePositionMeanRgb": 2.3444
+      },
+      "06-p": {
+        "actual": [
+          556,
+          132
+        ],
+        "reference": [
+          556,
+          132
+        ],
+        "meanRgb": 13.0122,
+        "referencePositionMeanRgb": 16.9527
+      },
+      "07-p": {
+        "actual": [
+          556,
+          132
+        ],
+        "reference": [
+          556,
+          132
+        ],
+        "meanRgb": 11.4546,
+        "referencePositionMeanRgb": 15.7432
+      },
+      "08-blockquote": {
+        "actual": [
+          556,
+          79
+        ],
+        "reference": [
+          556,
+          80
+        ],
+        "meanRgb": 10.4175,
+        "referencePositionMeanRgb": 10.2873
+      },
+      "09-p": {
+        "actual": [
+          556,
+          158
+        ],
+        "reference": [
+          556,
+          159
+        ],
+        "meanRgb": 9.0418,
+        "referencePositionMeanRgb": 8.985
+      },
+      "10-h2": {
+        "actual": [
+          556,
+          27
+        ],
+        "reference": [
+          556,
+          27
+        ],
+        "meanRgb": 8.7842,
+        "referencePositionMeanRgb": 2.6498
+      },
+      "11-figure": {
+        "actual": [
+          556,
+          774
+        ],
+        "reference": [
+          556,
+          775
+        ],
+        "meanRgb": 1.2987,
+        "referencePositionMeanRgb": 1.297
+      },
+      "12-p": {
+        "actual": [
+          556,
+          27
+        ],
+        "reference": [
+          556,
+          27
+        ],
+        "meanRgb": 17.5096,
+        "referencePositionMeanRgb": 5.1744
+      },
+      "13-ul": {
+        "actual": [
+          556,
+          225
+        ],
+        "reference": [
+          556,
+          226
+        ],
+        "meanRgb": 13.5832,
+        "referencePositionMeanRgb": 8.1048
+      },
+      "14-p": {
+        "actual": [
+          556,
+          132
+        ],
+        "reference": [
+          556,
+          133
+        ],
+        "meanRgb": 9.3874,
+        "referencePositionMeanRgb": 9.3168
+      },
+      "15-hr": {
+        "actual": [
+          556,
+          1
+        ],
+        "reference": [
+          556,
+          2
+        ],
+        "meanRgb": 0.0468,
+        "referencePositionMeanRgb": 0.0234
+      },
+      "16-h2": {
+        "actual": [
+          556,
+          27
+        ],
+        "reference": [
+          556,
+          27
+        ],
+        "meanRgb": 1.2329,
+        "referencePositionMeanRgb": 1.2329
+      },
+      "17-p": {
+        "actual": [
+          556,
+          27
+        ],
+        "reference": [
+          556,
+          28
+        ],
+        "meanRgb": 4.8016,
+        "referencePositionMeanRgb": 4.6301
+      },
+      "18-ol": {
+        "actual": [
+          556,
+          225
+        ],
+        "reference": [
+          556,
+          226
+        ],
+        "meanRgb": 5.8241,
+        "referencePositionMeanRgb": 5.7983
+      },
+      "19-p": {
+        "actual": [
+          556,
+          132
+        ],
+        "reference": [
+          556,
+          132
+        ],
+        "meanRgb": 5.7811,
+        "referencePositionMeanRgb": 5.7811
+      },
+      "20-p": {
+        "actual": [
+          556,
+          53
+        ],
+        "reference": [
+          556,
+          54
+        ],
+        "meanRgb": 6.197,
+        "referencePositionMeanRgb": 6.0822
+      }
+    }
+  },
+  "article-desktop-dark": {
+    "preview": {
+      "actual": [
+        800,
+        3415
+      ],
+      "reference": [
+        800,
+        3415
+      ],
+      "meanRgb": 3.2938
+    },
+    "components": {
+      "01-h1": {
+        "actual": [
+          556,
+          35
+        ],
+        "reference": [
+          556,
+          35
+        ],
+        "meanRgb": 4.4762,
+        "referencePositionMeanRgb": 4.4762
+      },
+      "02-p": {
+        "actual": [
+          556,
+          132
+        ],
+        "reference": [
+          556,
+          132
+        ],
+        "meanRgb": 11.6463,
+        "referencePositionMeanRgb": 11.9256
+      },
+      "03-p": {
+        "actual": [
+          556,
+          105
+        ],
+        "reference": [
+          556,
+          106
+        ],
+        "meanRgb": 13.9534,
+        "referencePositionMeanRgb": 11.4845
+      },
+      "04-figure": {
+        "actual": [
+          556,
+          346
+        ],
+        "reference": [
+          556,
+          348
+        ],
+        "meanRgb": 2.5852,
+        "referencePositionMeanRgb": 1.5003
+      },
+      "05-h2": {
+        "actual": [
+          556,
+          27
+        ],
+        "reference": [
+          556,
+          27
+        ],
+        "meanRgb": 7.8985,
+        "referencePositionMeanRgb": 2.2378
+      },
+      "06-p": {
+        "actual": [
+          556,
+          132
+        ],
+        "reference": [
+          556,
+          132
+        ],
+        "meanRgb": 12.5838,
+        "referencePositionMeanRgb": 16.419
+      },
+      "07-p": {
+        "actual": [
+          556,
+          132
+        ],
+        "reference": [
+          556,
+          132
+        ],
+        "meanRgb": 11.0585,
+        "referencePositionMeanRgb": 15.2359
+      },
+      "08-blockquote": {
+        "actual": [
+          556,
+          79
+        ],
+        "reference": [
+          556,
+          80
+        ],
+        "meanRgb": 10.0874,
+        "referencePositionMeanRgb": 9.9613
+      },
+      "09-p": {
+        "actual": [
+          556,
+          158
+        ],
+        "reference": [
+          556,
+          159
+        ],
+        "meanRgb": 8.705,
+        "referencePositionMeanRgb": 8.6502
+      },
+      "10-h2": {
+        "actual": [
+          556,
+          27
+        ],
+        "reference": [
+          556,
+          27
+        ],
+        "meanRgb": 8.3453,
+        "referencePositionMeanRgb": 2.5237
+      },
+      "11-figure": {
+        "actual": [
+          556,
+          774
+        ],
+        "reference": [
+          556,
+          775
+        ],
+        "meanRgb": 0.8586,
+        "referencePositionMeanRgb": 0.8575
+      },
+      "12-p": {
+        "actual": [
+          556,
+          27
+        ],
+        "reference": [
+          556,
+          27
+        ],
+        "meanRgb": 17.0144,
+        "referencePositionMeanRgb": 4.9835
+      },
+      "13-ul": {
+        "actual": [
+          556,
+          225
+        ],
+        "reference": [
+          556,
+          226
+        ],
+        "meanRgb": 13.1359,
+        "referencePositionMeanRgb": 7.8255
+      },
+      "14-p": {
+        "actual": [
+          556,
+          132
+        ],
+        "reference": [
+          556,
+          133
+        ],
+        "meanRgb": 9.0571,
+        "referencePositionMeanRgb": 8.989
+      },
+      "15-hr": {
+        "actual": [
+          556,
+          1
+        ],
+        "reference": [
+          556,
+          2
+        ],
+        "meanRgb": 0.7086,
+        "referencePositionMeanRgb": 0.3543
+      },
+      "16-h2": {
+        "actual": [
+          556,
+          27
+        ],
+        "reference": [
+          556,
+          27
+        ],
+        "meanRgb": 1.1903,
+        "referencePositionMeanRgb": 1.1903
+      },
+      "17-p": {
+        "actual": [
+          556,
+          27
+        ],
+        "reference": [
+          556,
+          28
+        ],
+        "meanRgb": 4.6079,
+        "referencePositionMeanRgb": 4.4433
+      },
+      "18-ol": {
+        "actual": [
+          556,
+          225
+        ],
+        "reference": [
+          556,
+          226
+        ],
+        "meanRgb": 5.6169,
+        "referencePositionMeanRgb": 5.592
+      },
+      "19-p": {
+        "actual": [
+          556,
+          132
+        ],
+        "reference": [
+          556,
+          132
+        ],
+        "meanRgb": 5.5419,
+        "referencePositionMeanRgb": 5.5419
+      },
+      "20-p": {
+        "actual": [
+          556,
+          53
+        ],
+        "reference": [
+          556,
+          54
+        ],
+        "meanRgb": 6.0187,
+        "referencePositionMeanRgb": 5.9072
+      }
+    }
+  },
+  "article-phone-light": {
+    "preview": {
+      "actual": [
+        358,
+        4755
+      ],
+      "reference": [
+        358,
+        4755
+      ],
+      "meanRgb": 5.2327
+    },
+    "components": {
+      "01-h1": {
+        "actual": [
+          310,
+          77
+        ],
+        "reference": [
+          310,
+          77
+        ],
+        "meanRgb": 15.6461,
+        "referencePositionMeanRgb": 4.3
+      },
+      "02-p": {
+        "actual": [
+          310,
+          266
+        ],
+        "reference": [
+          310,
+          267
+        ],
+        "meanRgb": 5.9866,
+        "referencePositionMeanRgb": 5.9641
+      },
+      "03-p": {
+        "actual": [
+          310,
+          237
+        ],
+        "reference": [
+          310,
+          237
+        ],
+        "meanRgb": 5.8363,
+        "referencePositionMeanRgb": 5.8363
+      },
+      "04-figure": {
+        "actual": [
+          310,
+          213
+        ],
+        "reference": [
+          310,
+          214
+        ],
+        "meanRgb": 5.7309,
+        "referencePositionMeanRgb": 0.6454
+      },
+      "05-h2": {
+        "actual": [
+          310,
+          30
+        ],
+        "reference": [
+          310,
+          31
+        ],
+        "meanRgb": 15.5551,
+        "referencePositionMeanRgb": 4.4203
+      },
+      "06-p": {
+        "actual": [
+          310,
+          325
+        ],
+        "reference": [
+          310,
+          325
+        ],
+        "meanRgb": 14.1719,
+        "referencePositionMeanRgb": 11.6743
+      },
+      "07-p": {
+        "actual": [
+          310,
+          296
+        ],
+        "reference": [
+          310,
+          297
+        ],
+        "meanRgb": 11.744,
+        "referencePositionMeanRgb": 11.7045
+      },
+      "08-blockquote": {
+        "actual": [
+          310,
+          178
+        ],
+        "reference": [
+          310,
+          178
+        ],
+        "meanRgb": 9.2006,
+        "referencePositionMeanRgb": 9.2006
+      },
+      "09-p": {
+        "actual": [
+          310,
+          355
+        ],
+        "reference": [
+          310,
+          356
+        ],
+        "meanRgb": 7.1663,
+        "referencePositionMeanRgb": 7.1462
+      },
+      "10-h2": {
+        "actual": [
+          310,
+          30
+        ],
+        "reference": [
+          310,
+          31
+        ],
+        "meanRgb": 16.5694,
+        "referencePositionMeanRgb": 4.9954
+      },
+      "11-figure": {
+        "actual": [
+          310,
+          451
+        ],
+        "reference": [
+          310,
+          453
+        ],
+        "meanRgb": 2.3574,
+        "referencePositionMeanRgb": 0.1252
+      },
+      "12-p": {
+        "actual": [
+          310,
+          60
+        ],
+        "reference": [
+          310,
+          60
+        ],
+        "meanRgb": 12.0893,
+        "referencePositionMeanRgb": 9.5843
+      },
+      "13-ul": {
+        "actual": [
+          310,
+          459
+        ],
+        "reference": [
+          310,
+          461
+        ],
+        "meanRgb": 7.7063,
+        "referencePositionMeanRgb": 7.6729
+      },
+      "14-p": {
+        "actual": [
+          310,
+          296
+        ],
+        "reference": [
+          310,
+          296
+        ],
+        "meanRgb": 7.005,
+        "referencePositionMeanRgb": 7.005
+      },
+      "15-hr": {
+        "actual": [
+          310,
+          1
+        ],
+        "reference": [
+          310,
+          2
+        ],
+        "meanRgb": 26.0,
+        "referencePositionMeanRgb": 0.0
+      },
+      "16-h2": {
+        "actual": [
+          310,
+          30
+        ],
+        "reference": [
+          310,
+          31
+        ],
+        "meanRgb": 9.2495,
+        "referencePositionMeanRgb": 2.2833
+      },
+      "17-p": {
+        "actual": [
+          310,
+          60
+        ],
+        "reference": [
+          310,
+          60
+        ],
+        "meanRgb": 10.7073,
+        "referencePositionMeanRgb": 7.7833
+      },
+      "18-ol": {
+        "actual": [
+          310,
+          431
+        ],
+        "reference": [
+          310,
+          431
+        ],
+        "meanRgb": 13.1419,
+        "referencePositionMeanRgb": 8.362
+      },
+      "19-p": {
+        "actual": [
+          310,
+          266
+        ],
+        "reference": [
+          310,
+          267
+        ],
+        "meanRgb": 9.3328,
+        "referencePositionMeanRgb": 9.2979
+      },
+      "20-p": {
+        "actual": [
+          310,
+          119
+        ],
+        "reference": [
+          310,
+          119
+        ],
+        "meanRgb": 5.6963,
+        "referencePositionMeanRgb": 5.6963
+      }
+    }
+  },
+  "article-phone-dark": {
+    "preview": {
+      "actual": [
+        358,
+        4755
+      ],
+      "reference": [
+        358,
+        4755
+      ],
+      "meanRgb": 5.0224
+    },
+    "components": {
+      "01-h1": {
+        "actual": [
+          310,
+          77
+        ],
+        "reference": [
+          310,
+          77
+        ],
+        "meanRgb": 14.8112,
+        "referencePositionMeanRgb": 4.0828
+      },
+      "02-p": {
+        "actual": [
+          310,
+          266
+        ],
+        "reference": [
+          310,
+          267
+        ],
+        "meanRgb": 5.7207,
+        "referencePositionMeanRgb": 5.6993
+      },
+      "03-p": {
+        "actual": [
+          310,
+          237
+        ],
+        "reference": [
+          310,
+          237
+        ],
+        "meanRgb": 5.5756,
+        "referencePositionMeanRgb": 5.5756
+      },
+      "04-figure": {
+        "actual": [
+          310,
+          213
+        ],
+        "reference": [
+          310,
+          214
+        ],
+        "meanRgb": 3.9363,
+        "referencePositionMeanRgb": 0.6935
+      },
+      "05-h2": {
+        "actual": [
+          310,
+          30
+        ],
+        "reference": [
+          310,
+          31
+        ],
+        "meanRgb": 14.7273,
+        "referencePositionMeanRgb": 4.1923
+      },
+      "06-p": {
+        "actual": [
+          310,
+          325
+        ],
+        "reference": [
+          310,
+          325
+        ],
+        "meanRgb": 13.6404,
+        "referencePositionMeanRgb": 11.2126
+      },
+      "07-p": {
+        "actual": [
+          310,
+          296
+        ],
+        "reference": [
+          310,
+          297
+        ],
+        "meanRgb": 11.287,
+        "referencePositionMeanRgb": 11.249
+      },
+      "08-blockquote": {
+        "actual": [
+          310,
+          178
+        ],
+        "reference": [
+          310,
+          178
+        ],
+        "meanRgb": 8.8578,
+        "referencePositionMeanRgb": 8.8578
+      },
+      "09-p": {
+        "actual": [
+          310,
+          355
+        ],
+        "reference": [
+          310,
+          356
+        ],
+        "meanRgb": 6.8579,
+        "referencePositionMeanRgb": 6.8387
+      },
+      "10-h2": {
+        "actual": [
+          310,
+          30
+        ],
+        "reference": [
+          310,
+          31
+        ],
+        "meanRgb": 15.7124,
+        "referencePositionMeanRgb": 4.7399
+      },
+      "11-figure": {
+        "actual": [
+          310,
+          451
+        ],
+        "reference": [
+          310,
+          453
+        ],
+        "meanRgb": 1.7679,
+        "referencePositionMeanRgb": 0.1342
+      },
+      "12-p": {
+        "actual": [
+          310,
+          60
+        ],
+        "reference": [
+          310,
+          60
+        ],
+        "meanRgb": 11.6809,
+        "referencePositionMeanRgb": 9.1918
+      },
+      "13-ul": {
+        "actual": [
+          310,
+          459
+        ],
+        "reference": [
+          310,
+          461
+        ],
+        "meanRgb": 7.3737,
+        "referencePositionMeanRgb": 7.3417
+      },
+      "14-p": {
+        "actual": [
+          310,
+          296
+        ],
+        "reference": [
+          310,
+          296
+        ],
+        "meanRgb": 6.7049,
+        "referencePositionMeanRgb": 6.7049
+      },
+      "15-hr": {
+        "actual": [
+          310,
+          1
+        ],
+        "reference": [
+          310,
+          2
+        ],
+        "meanRgb": 24.0,
+        "referencePositionMeanRgb": 0.3333
+      },
+      "16-h2": {
+        "actual": [
+          310,
+          30
+        ],
+        "reference": [
+          310,
+          31
+        ],
+        "meanRgb": 8.7742,
+        "referencePositionMeanRgb": 2.1667
+      },
+      "17-p": {
+        "actual": [
+          310,
+          60
+        ],
+        "reference": [
+          310,
+          60
+        ],
+        "meanRgb": 10.363,
+        "referencePositionMeanRgb": 7.4929
+      },
+      "18-ol": {
+        "actual": [
+          310,
+          431
+        ],
+        "reference": [
+          310,
+          431
+        ],
+        "meanRgb": 12.6999,
+        "referencePositionMeanRgb": 8.048
+      },
+      "19-p": {
+        "actual": [
+          310,
+          266
+        ],
+        "reference": [
+          310,
+          267
+        ],
+        "meanRgb": 8.9513,
+        "referencePositionMeanRgb": 8.9177
+      },
+      "20-p": {
+        "actual": [
+          310,
+          119
+        ],
+        "reference": [
+          310,
+          119
+        ],
+        "meanRgb": 5.4671,
+        "referencePositionMeanRgb": 5.4671
+      }
+    }
+  },
+  "changelog-desktop-light": {
+    "preview": {
+      "actual": [
+        800,
+        1317
+      ],
+      "reference": [
+        800,
+        1317
+      ],
+      "meanRgb": 1.7884
+    },
+    "components": {
+      "01-h1": {
+        "actual": [
+          556,
+          35
+        ],
+        "reference": [
+          556,
+          35
+        ],
+        "meanRgb": 1.4715,
+        "referencePositionMeanRgb": 1.4715
+      },
+      "02-h2": {
+        "actual": [
+          556,
+          27
+        ],
+        "reference": [
+          556,
+          28
+        ],
+        "meanRgb": 0.6325,
+        "referencePositionMeanRgb": 0.6099
+      },
+      "03-p": {
+        "actual": [
+          556,
+          27
+        ],
+        "reference": [
+          556,
+          27
+        ],
+        "meanRgb": 4.6738,
+        "referencePositionMeanRgb": 1.2375
+      },
+      "04-ul": {
+        "actual": [
+          556,
+          266
+        ],
+        "reference": [
+          556,
+          267
+        ],
+        "meanRgb": 13.3053,
+        "referencePositionMeanRgb": 4.9915
+      },
+      "05-h3": {
+        "actual": [
+          556,
+          25
+        ],
+        "reference": [
+          556,
+          25
+        ],
+        "meanRgb": 2.0802,
+        "referencePositionMeanRgb": 2.0802
+      },
+      "06-p": {
+        "actual": [
+          556,
+          53
+        ],
+        "reference": [
+          556,
+          54
+        ],
+        "meanRgb": 4.2751,
+        "referencePositionMeanRgb": 4.1959
+      },
+      "07-pre": {
+        "actual": [
+          556,
+          59
+        ],
+        "reference": [
+          556,
+          60
+        ],
+        "meanRgb": 2.3907,
+        "referencePositionMeanRgb": 2.3509
+      },
+      "08-h2": {
+        "actual": [
+          556,
+          27
+        ],
+        "reference": [
+          556,
+          27
+        ],
+        "meanRgb": 2.3864,
+        "referencePositionMeanRgb": 0.5541
+      },
+      "09-p": {
+        "actual": [
+          556,
+          27
+        ],
+        "reference": [
+          556,
+          27
+        ],
+        "meanRgb": 4.8769,
+        "referencePositionMeanRgb": 1.3293
+      },
+      "10-ul": {
+        "actual": [
+          556,
+          113
+        ],
+        "reference": [
+          556,
+          113
+        ],
+        "meanRgb": 11.1675,
+        "referencePositionMeanRgb": 7.4931
+      },
+      "11-h2": {
+        "actual": [
+          556,
+          27
+        ],
+        "reference": [
+          556,
+          27
+        ],
+        "meanRgb": 0.6243,
+        "referencePositionMeanRgb": 0.6243
+      },
+      "12-p": {
+        "actual": [
+          556,
+          27
+        ],
+        "reference": [
+          556,
+          28
+        ],
+        "meanRgb": 1.2441,
+        "referencePositionMeanRgb": 1.1997
+      },
+      "13-ul": {
+        "actual": [
+          556,
+          146
+        ],
+        "reference": [
+          556,
+          148
+        ],
+        "meanRgb": 4.018,
+        "referencePositionMeanRgb": 3.9637
+      }
+    }
+  },
+  "changelog-desktop-dark": {
+    "preview": {
+      "actual": [
+        800,
+        1317
+      ],
+      "reference": [
+        800,
+        1317
+      ],
+      "meanRgb": 1.7162
+    },
+    "components": {
+      "01-h1": {
+        "actual": [
+          556,
+          35
+        ],
+        "reference": [
+          556,
+          35
+        ],
+        "meanRgb": 1.4097,
+        "referencePositionMeanRgb": 1.4097
+      },
+      "02-h2": {
+        "actual": [
+          556,
+          27
+        ],
+        "reference": [
+          556,
+          28
+        ],
+        "meanRgb": 0.6001,
+        "referencePositionMeanRgb": 0.5786
+      },
+      "03-p": {
+        "actual": [
+          556,
+          27
+        ],
+        "reference": [
+          556,
+          27
+        ],
+        "meanRgb": 4.5282,
+        "referencePositionMeanRgb": 1.2066
+      },
+      "04-ul": {
+        "actual": [
+          556,
+          266
+        ],
+        "reference": [
+          556,
+          267
+        ],
+        "meanRgb": 12.8871,
+        "referencePositionMeanRgb": 4.796
+      },
+      "05-h3": {
+        "actual": [
+          556,
+          25
+        ],
+        "reference": [
+          556,
+          25
+        ],
+        "meanRgb": 1.9439,
+        "referencePositionMeanRgb": 1.9439
+      },
+      "06-p": {
+        "actual": [
+          556,
+          53
+        ],
+        "reference": [
+          556,
+          54
+        ],
+        "meanRgb": 4.1971,
+        "referencePositionMeanRgb": 4.1194
+      },
+      "07-pre": {
+        "actual": [
+          556,
+          59
+        ],
+        "reference": [
+          556,
+          60
+        ],
+        "meanRgb": 2.184,
+        "referencePositionMeanRgb": 2.1476
+      },
+      "08-h2": {
+        "actual": [
+          556,
+          27
+        ],
+        "reference": [
+          556,
+          27
+        ],
+        "meanRgb": 2.2806,
+        "referencePositionMeanRgb": 0.5338
+      },
+      "09-p": {
+        "actual": [
+          556,
+          27
+        ],
+        "reference": [
+          556,
+          27
+        ],
+        "meanRgb": 4.7198,
+        "referencePositionMeanRgb": 1.2802
+      },
+      "10-ul": {
+        "actual": [
+          556,
+          113
+        ],
+        "reference": [
+          556,
+          113
+        ],
+        "meanRgb": 10.8342,
+        "referencePositionMeanRgb": 7.2353
+      },
+      "11-h2": {
+        "actual": [
+          556,
+          27
+        ],
+        "reference": [
+          556,
+          27
+        ],
+        "meanRgb": 0.5993,
+        "referencePositionMeanRgb": 0.5993
+      },
+      "12-p": {
+        "actual": [
+          556,
+          27
+        ],
+        "reference": [
+          556,
+          28
+        ],
+        "meanRgb": 1.2032,
+        "referencePositionMeanRgb": 1.1602
+      },
+      "13-ul": {
+        "actual": [
+          556,
+          146
+        ],
+        "reference": [
+          556,
+          148
+        ],
+        "meanRgb": 3.8249,
+        "referencePositionMeanRgb": 3.7732
+      }
+    }
+  },
+  "changelog-phone-light": {
+    "preview": {
+      "actual": [
+        358,
+        1860
+      ],
+      "reference": [
+        358,
+        1860
+      ],
+      "meanRgb": 4.4186
+    },
+    "components": {
+      "01-h1": {
+        "actual": [
+          310,
+          39
+        ],
+        "reference": [
+          310,
+          39
+        ],
+        "meanRgb": 10.3645,
+        "referencePositionMeanRgb": 2.7399
+      },
+      "02-h2": {
+        "actual": [
+          310,
+          30
+        ],
+        "reference": [
+          310,
+          31
+        ],
+        "meanRgb": 1.2566,
+        "referencePositionMeanRgb": 1.2161
+      },
+      "03-p": {
+        "actual": [
+          310,
+          30
+        ],
+        "reference": [
+          310,
+          31
+        ],
+        "meanRgb": 2.2813,
+        "referencePositionMeanRgb": 2.2077
+      },
+      "04-ul": {
+        "actual": [
+          310,
+          565
+        ],
+        "reference": [
+          310,
+          566
+        ],
+        "meanRgb": 6.6229,
+        "referencePositionMeanRgb": 6.6112
+      },
+      "05-h3": {
+        "actual": [
+          310,
+          28
+        ],
+        "reference": [
+          310,
+          29
+        ],
+        "meanRgb": 14.8153,
+        "referencePositionMeanRgb": 3.5816
+      },
+      "06-p": {
+        "actual": [
+          310,
+          89
+        ],
+        "reference": [
+          310,
+          90
+        ],
+        "meanRgb": 6.7958,
+        "referencePositionMeanRgb": 6.7203
+      },
+      "07-pre": {
+        "actual": [
+          310,
+          66
+        ],
+        "reference": [
+          310,
+          68
+        ],
+        "meanRgb": 0.1596,
+        "referencePositionMeanRgb": 0.2944
+      },
+      "08-h2": {
+        "actual": [
+          310,
+          30
+        ],
+        "reference": [
+          310,
+          31
+        ],
+        "meanRgb": 4.4463,
+        "referencePositionMeanRgb": 1.0841
+      },
+      "09-p": {
+        "actual": [
+          310,
+          30
+        ],
+        "reference": [
+          310,
+          30
+        ],
+        "meanRgb": 9.2183,
+        "referencePositionMeanRgb": 2.4474
+      },
+      "10-ul": {
+        "actual": [
+          310,
+          215
+        ],
+        "reference": [
+          310,
+          217
+        ],
+        "meanRgb": 8.3448,
+        "referencePositionMeanRgb": 8.2679
+      },
+      "11-h2": {
+        "actual": [
+          310,
+          30
+        ],
+        "reference": [
+          310,
+          30
+        ],
+        "meanRgb": 1.2639,
+        "referencePositionMeanRgb": 1.2639
+      },
+      "12-p": {
+        "actual": [
+          310,
+          30
+        ],
+        "reference": [
+          310,
+          30
+        ],
+        "meanRgb": 8.7337,
+        "referencePositionMeanRgb": 2.2909
+      },
+      "13-ul": {
+        "actual": [
+          310,
+          283
+        ],
+        "reference": [
+          310,
+          283
+        ],
+        "meanRgb": 13.5575,
+        "referencePositionMeanRgb": 9.8927
+      }
+    }
+  },
+  "changelog-phone-dark": {
+    "preview": {
+      "actual": [
+        358,
+        1860
+      ],
+      "reference": [
+        358,
+        1860
+      ],
+      "meanRgb": 4.3116
+    },
+    "components": {
+      "01-h1": {
+        "actual": [
+          310,
+          39
+        ],
+        "reference": [
+          310,
+          39
+        ],
+        "meanRgb": 9.7913,
+        "referencePositionMeanRgb": 2.5788
+      },
+      "02-h2": {
+        "actual": [
+          310,
+          30
+        ],
+        "reference": [
+          310,
+          31
+        ],
+        "meanRgb": 1.1991,
+        "referencePositionMeanRgb": 1.1604
+      },
+      "03-p": {
+        "actual": [
+          310,
+          30
+        ],
+        "reference": [
+          310,
+          31
+        ],
+        "meanRgb": 2.1904,
+        "referencePositionMeanRgb": 2.1197
+      },
+      "04-ul": {
+        "actual": [
+          310,
+          565
+        ],
+        "reference": [
+          310,
+          566
+        ],
+        "meanRgb": 6.3423,
+        "referencePositionMeanRgb": 6.331
+      },
+      "05-h3": {
+        "actual": [
+          310,
+          28
+        ],
+        "reference": [
+          310,
+          29
+        ],
+        "meanRgb": 14.0056,
+        "referencePositionMeanRgb": 3.3924
+      },
+      "06-p": {
+        "actual": [
+          310,
+          89
+        ],
+        "reference": [
+          310,
+          90
+        ],
+        "meanRgb": 6.324,
+        "referencePositionMeanRgb": 6.2537
+      },
+      "07-pre": {
+        "actual": [
+          310,
+          66
+        ],
+        "reference": [
+          310,
+          68
+        ],
+        "meanRgb": 0.447,
+        "referencePositionMeanRgb": 0.8242
+      },
+      "08-h2": {
+        "actual": [
+          310,
+          30
+        ],
+        "reference": [
+          310,
+          31
+        ],
+        "meanRgb": 4.2301,
+        "referencePositionMeanRgb": 1.0351
+      },
+      "09-p": {
+        "actual": [
+          310,
+          30
+        ],
+        "reference": [
+          310,
+          30
+        ],
+        "meanRgb": 8.8515,
+        "referencePositionMeanRgb": 2.3523
+      },
+      "10-ul": {
+        "actual": [
+          310,
+          215
+        ],
+        "reference": [
+          310,
+          217
+        ],
+        "meanRgb": 8.0263,
+        "referencePositionMeanRgb": 7.9523
+      },
+      "11-h2": {
+        "actual": [
+          310,
+          30
+        ],
+        "reference": [
+          310,
+          30
+        ],
+        "meanRgb": 1.1991,
+        "referencePositionMeanRgb": 1.1991
+      },
+      "12-p": {
+        "actual": [
+          310,
+          30
+        ],
+        "reference": [
+          310,
+          30
+        ],
+        "meanRgb": 8.3967,
+        "referencePositionMeanRgb": 2.2012
+      },
+      "13-ul": {
+        "actual": [
+          310,
+          283
+        ],
+        "reference": [
+          310,
+          283
+        ],
+        "meanRgb": 13.5728,
+        "referencePositionMeanRgb": 9.9927
+      }
+    }
+  },
+  "notes-desktop-light": {
+    "preview": {
+      "actual": [
+        800,
+        1238
+      ],
+      "reference": [
+        800,
+        1238
+      ],
+      "meanRgb": 1.8513
+    },
+    "components": {
+      "01-h1": {
+        "actual": [
+          556,
+          35
+        ],
+        "reference": [
+          556,
+          35
+        ],
+        "meanRgb": 2.7491,
+        "referencePositionMeanRgb": 2.7491
+      },
+      "02-p": {
+        "actual": [
+          556,
+          27
+        ],
+        "reference": [
+          556,
+          27
+        ],
+        "meanRgb": 12.5595,
+        "referencePositionMeanRgb": 3.624
+      },
+      "03-h2": {
+        "actual": [
+          556,
+          27
+        ],
+        "reference": [
+          556,
+          27
+        ],
+        "meanRgb": 4.6847,
+        "referencePositionMeanRgb": 1.1275
+      },
+      "04-ul": {
+        "actual": [
+          556,
+          173
+        ],
+        "reference": [
+          556,
+          173
+        ],
+        "meanRgb": 13.936,
+        "referencePositionMeanRgb": 4.2626
+      },
+      "05-h2": {
+        "actual": [
+          556,
+          27
+        ],
+        "reference": [
+          556,
+          27
+        ],
+        "meanRgb": 1.4514,
+        "referencePositionMeanRgb": 1.4514
+      },
+      "06-ul": {
+        "actual": [
+          556,
+          127
+        ],
+        "reference": [
+          556,
+          128
+        ],
+        "meanRgb": 4.3544,
+        "referencePositionMeanRgb": 4.3204
+      },
+      "07-h2": {
+        "actual": [
+          556,
+          27
+        ],
+        "reference": [
+          556,
+          28
+        ],
+        "meanRgb": 1.298,
+        "referencePositionMeanRgb": 1.2516
+      },
+      "08-ul": {
+        "actual": [
+          556,
+          334
+        ],
+        "reference": [
+          556,
+          335
+        ],
+        "meanRgb": 4.0198,
+        "referencePositionMeanRgb": 4.0078
+      },
+      "09-blockquote": {
+        "actual": [
+          556,
+          53
+        ],
+        "reference": [
+          556,
+          53
+        ],
+        "meanRgb": 11.5423,
+        "referencePositionMeanRgb": 6.9029
+      }
+    }
+  },
+  "notes-desktop-dark": {
+    "preview": {
+      "actual": [
+        800,
+        1238
+      ],
+      "reference": [
+        800,
+        1238
+      ],
+      "meanRgb": 1.7851
+    },
+    "components": {
+      "01-h1": {
+        "actual": [
+          556,
+          35
+        ],
+        "reference": [
+          556,
+          35
+        ],
+        "meanRgb": 2.6139,
+        "referencePositionMeanRgb": 2.6139
+      },
+      "02-p": {
+        "actual": [
+          556,
+          27
+        ],
+        "reference": [
+          556,
+          27
+        ],
+        "meanRgb": 12.2211,
+        "referencePositionMeanRgb": 3.5098
+      },
+      "03-h2": {
+        "actual": [
+          556,
+          27
+        ],
+        "reference": [
+          556,
+          27
+        ],
+        "meanRgb": 4.4487,
+        "referencePositionMeanRgb": 1.0828
+      },
+      "04-ul": {
+        "actual": [
+          556,
+          173
+        ],
+        "reference": [
+          556,
+          173
+        ],
+        "meanRgb": 13.53,
+        "referencePositionMeanRgb": 4.0871
+      },
+      "05-h2": {
+        "actual": [
+          556,
+          27
+        ],
+        "reference": [
+          556,
+          27
+        ],
+        "meanRgb": 1.3908,
+        "referencePositionMeanRgb": 1.3908
+      },
+      "06-ul": {
+        "actual": [
+          556,
+          127
+        ],
+        "reference": [
+          556,
+          128
+        ],
+        "meanRgb": 4.2312,
+        "referencePositionMeanRgb": 4.1982
+      },
+      "07-h2": {
+        "actual": [
+          556,
+          27
+        ],
+        "reference": [
+          556,
+          28
+        ],
+        "meanRgb": 1.2333,
+        "referencePositionMeanRgb": 1.1892
+      },
+      "08-ul": {
+        "actual": [
+          556,
+          334
+        ],
+        "reference": [
+          556,
+          335
+        ],
+        "meanRgb": 3.8778,
+        "referencePositionMeanRgb": 3.8663
+      },
+      "09-blockquote": {
+        "actual": [
+          556,
+          53
+        ],
+        "reference": [
+          556,
+          53
+        ],
+        "meanRgb": 11.1904,
+        "referencePositionMeanRgb": 6.6741
+      }
+    }
+  },
+  "notes-phone-light": {
+    "preview": {
+      "actual": [
+        358,
+        1868
+      ],
+      "reference": [
+        358,
+        1868
+      ],
+      "meanRgb": 4.3558
+    },
+    "components": {
+      "01-h1": {
+        "actual": [
+          310,
+          77
+        ],
+        "reference": [
+          310,
+          77
+        ],
+        "meanRgb": 9.7999,
+        "referencePositionMeanRgb": 2.5777
+      },
+      "02-p": {
+        "actual": [
+          310,
+          60
+        ],
+        "reference": [
+          310,
+          60
+        ],
+        "meanRgb": 3.3521,
+        "referencePositionMeanRgb": 3.3521
+      },
+      "03-h2": {
+        "actual": [
+          310,
+          30
+        ],
+        "reference": [
+          310,
+          31
+        ],
+        "meanRgb": 8.776,
+        "referencePositionMeanRgb": 2.1318
+      },
+      "04-ul": {
+        "actual": [
+          310,
+          342
+        ],
+        "reference": [
+          310,
+          342
+        ],
+        "meanRgb": 11.9853,
+        "referencePositionMeanRgb": 7.4942
+      },
+      "05-h2": {
+        "actual": [
+          310,
+          30
+        ],
+        "reference": [
+          310,
+          31
+        ],
+        "meanRgb": 9.8362,
+        "referencePositionMeanRgb": 2.7705
+      },
+      "06-ul": {
+        "actual": [
+          310,
+          261
+        ],
+        "reference": [
+          310,
+          263
+        ],
+        "meanRgb": 6.6519,
+        "referencePositionMeanRgb": 6.6013
+      },
+      "07-h2": {
+        "actual": [
+          310,
+          30
+        ],
+        "reference": [
+          310,
+          31
+        ],
+        "meanRgb": 9.4987,
+        "referencePositionMeanRgb": 2.389
+      },
+      "08-ul": {
+        "actual": [
+          310,
+          611
+        ],
+        "reference": [
+          310,
+          613
+        ],
+        "meanRgb": 5.8828,
+        "referencePositionMeanRgb": 5.8636
+      },
+      "09-blockquote": {
+        "actual": [
+          310,
+          89
+        ],
+        "reference": [
+          310,
+          89
+        ],
+        "meanRgb": 13.3186,
+        "referencePositionMeanRgb": 9.8543
+      }
+    }
+  },
+  "notes-phone-dark": {
+    "preview": {
+      "actual": [
+        358,
+        1868
+      ],
+      "reference": [
+        358,
+        1868
+      ],
+      "meanRgb": 4.1908
+    },
+    "components": {
+      "01-h1": {
+        "actual": [
+          310,
+          77
+        ],
+        "reference": [
+          310,
+          77
+        ],
+        "meanRgb": 9.3006,
+        "referencePositionMeanRgb": 2.4607
+      },
+      "02-p": {
+        "actual": [
+          310,
+          60
+        ],
+        "reference": [
+          310,
+          60
+        ],
+        "meanRgb": 3.2169,
+        "referencePositionMeanRgb": 3.2169
+      },
+      "03-h2": {
+        "actual": [
+          310,
+          30
+        ],
+        "reference": [
+          310,
+          31
+        ],
+        "meanRgb": 8.3365,
+        "referencePositionMeanRgb": 2.0187
+      },
+      "04-ul": {
+        "actual": [
+          310,
+          342
+        ],
+        "reference": [
+          310,
+          342
+        ],
+        "meanRgb": 11.5462,
+        "referencePositionMeanRgb": 7.2044
+      },
+      "05-h2": {
+        "actual": [
+          310,
+          30
+        ],
+        "reference": [
+          310,
+          31
+        ],
+        "meanRgb": 9.3632,
+        "referencePositionMeanRgb": 2.6448
+      },
+      "06-ul": {
+        "actual": [
+          310,
+          261
+        ],
+        "reference": [
+          310,
+          263
+        ],
+        "meanRgb": 6.4128,
+        "referencePositionMeanRgb": 6.3641
+      },
+      "07-h2": {
+        "actual": [
+          310,
+          30
+        ],
+        "reference": [
+          310,
+          31
+        ],
+        "meanRgb": 9.0198,
+        "referencePositionMeanRgb": 2.2578
+      },
+      "08-ul": {
+        "actual": [
+          310,
+          611
+        ],
+        "reference": [
+          310,
+          613
+        ],
+        "meanRgb": 5.6648,
+        "referencePositionMeanRgb": 5.6464
+      },
+      "09-blockquote": {
+        "actual": [
+          310,
+          89
+        ],
+        "reference": [
+          310,
+          89
+        ],
+        "meanRgb": 12.8571,
+        "referencePositionMeanRgb": 9.4895
+      }
+    }
+  }
+}

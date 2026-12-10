@@ -1,0 +1,2312 @@
+{
+  "chromium": "156.0.8078.80",
+  "referenceManifestSha256": "bc49b908f6f2b23d9101411a62749711e70efab9d286645da01673a959b43c0e",
+  "siteEntrySha256": "4394770bcaf4495f4e0a13830f62663bee07d284d7e3e6a8470751582939312f",
+  "deviceScaleFactor": 1,
+  "viewports": {
+    "desktop": [
+      1440,
+      1000
+    ],
+    "phone": [
+      390,
+      844
+    ]
+  },
+  "captures": {
+    "gallery/all/desktop-light.png": {
+      "actual": [
+        1440,
+        6227
+      ],
+      "reference": [
+        1440,
+        6227
+      ],
+      "overlap": [
+        1440,
+        6227
+      ],
+      "comparedPixels": 8966880,
+      "referenceCoverage": 1.0,
+      "meanRgb": 1.5451,
+      "upstreamMissingImages": []
+    },
+    "gallery/sidebar/desktop-light.png": {
+      "actual": [
+        1440,
+        17791
+      ],
+      "reference": [
+        1440,
+        17791
+      ],
+      "overlap": [
+        1440,
+        17791
+      ],
+      "comparedPixels": 25619040,
+      "referenceCoverage": 1.0,
+      "meanRgb": 1.122,
+      "upstreamMissingImages": []
+    },
+    "gallery/login/desktop-light.png": {
+      "actual": [
+        1440,
+        5977
+      ],
+      "reference": [
+        1440,
+        5977
+      ],
+      "overlap": [
+        1440,
+        5977
+      ],
+      "comparedPixels": 8606880,
+      "referenceCoverage": 1.0,
+      "meanRgb": 1.1848,
+      "upstreamMissingImages": []
+    },
+    "gallery/signup/desktop-light.png": {
+      "actual": [
+        1440,
+        5977
+      ],
+      "reference": [
+        1440,
+        5977
+      ],
+      "overlap": [
+        1440,
+        5977
+      ],
+      "comparedPixels": 8606880,
+      "referenceCoverage": 1.0,
+      "meanRgb": 1.3106,
+      "upstreamMissingImages": []
+    },
+    "examples/dashboard-01/desktop-light.png": {
+      "actual": [
+        1440,
+        1436
+      ],
+      "reference": [
+        1440,
+        1436
+      ],
+      "overlap": [
+        1440,
+        1436
+      ],
+      "comparedPixels": 1938784,
+      "referenceCoverage": 0.937589,
+      "meanRgb": 1.7563,
+      "upstreamMissingImages": []
+    },
+    "examples/sidebar-07/desktop-light.png": {
+      "actual": [
+        1440,
+        1000
+      ],
+      "reference": [
+        1440,
+        1000
+      ],
+      "overlap": [
+        1440,
+        1000
+      ],
+      "comparedPixels": 1440000,
+      "referenceCoverage": 1.0,
+      "meanRgb": 0.6799,
+      "upstreamMissingImages": []
+    },
+    "examples/sidebar-03/desktop-light.png": {
+      "actual": [
+        1440,
+        1000
+      ],
+      "reference": [
+        1440,
+        1000
+      ],
+      "overlap": [
+        1440,
+        1000
+      ],
+      "comparedPixels": 1440000,
+      "referenceCoverage": 1.0,
+      "meanRgb": 0.7977,
+      "upstreamMissingImages": []
+    },
+    "examples/login-03/desktop-light.png": {
+      "actual": [
+        1440,
+        1000
+      ],
+      "reference": [
+        1440,
+        1000
+      ],
+      "overlap": [
+        1440,
+        1000
+      ],
+      "comparedPixels": 1440000,
+      "referenceCoverage": 1.0,
+      "meanRgb": 0.8313,
+      "upstreamMissingImages": []
+    },
+    "examples/login-04/desktop-light.png": {
+      "actual": [
+        1440,
+        1000
+      ],
+      "reference": [
+        1440,
+        1000
+      ],
+      "overlap": [
+        1440,
+        1000
+      ],
+      "comparedPixels": 1440000,
+      "referenceCoverage": 1.0,
+      "meanRgb": 0.4785,
+      "upstreamMissingImages": []
+    },
+    "examples/sidebar-01/desktop-light.png": {
+      "actual": [
+        1440,
+        1000
+      ],
+      "reference": [
+        1440,
+        1000
+      ],
+      "overlap": [
+        1440,
+        1000
+      ],
+      "comparedPixels": 1440000,
+      "referenceCoverage": 1.0,
+      "meanRgb": 0.3744,
+      "upstreamMissingImages": []
+    },
+    "examples/sidebar-02/desktop-light.png": {
+      "actual": [
+        1440,
+        1616
+      ],
+      "reference": [
+        1440,
+        1616
+      ],
+      "overlap": [
+        1440,
+        1616
+      ],
+      "comparedPixels": 2169344,
+      "referenceCoverage": 0.932233,
+      "meanRgb": 0.4918,
+      "upstreamMissingImages": []
+    },
+    "examples/sidebar-04/desktop-light.png": {
+      "actual": [
+        1440,
+        1000
+      ],
+      "reference": [
+        1440,
+        1000
+      ],
+      "overlap": [
+        1440,
+        1000
+      ],
+      "comparedPixels": 1440000,
+      "referenceCoverage": 1.0,
+      "meanRgb": 0.4724,
+      "upstreamMissingImages": []
+    },
+    "examples/sidebar-05/desktop-light.png": {
+      "actual": [
+        1440,
+        1000
+      ],
+      "reference": [
+        1440,
+        1000
+      ],
+      "overlap": [
+        1440,
+        1000
+      ],
+      "comparedPixels": 1440000,
+      "referenceCoverage": 1.0,
+      "meanRgb": 0.3528,
+      "upstreamMissingImages": []
+    },
+    "examples/sidebar-06/desktop-light.png": {
+      "actual": [
+        1440,
+        1000
+      ],
+      "reference": [
+        1440,
+        1000
+      ],
+      "overlap": [
+        1440,
+        1000
+      ],
+      "comparedPixels": 1440000,
+      "referenceCoverage": 1.0,
+      "meanRgb": 0.2435,
+      "upstreamMissingImages": []
+    },
+    "examples/sidebar-08/desktop-light.png": {
+      "actual": [
+        1440,
+        1000
+      ],
+      "reference": [
+        1440,
+        1000
+      ],
+      "overlap": [
+        1440,
+        1000
+      ],
+      "comparedPixels": 1440000,
+      "referenceCoverage": 1.0,
+      "meanRgb": 0.4437,
+      "upstreamMissingImages": []
+    },
+    "examples/sidebar-09/desktop-light.png": {
+      "actual": [
+        1440,
+        1613
+      ],
+      "reference": [
+        1440,
+        1613
+      ],
+      "overlap": [
+        1440,
+        1613
+      ],
+      "comparedPixels": 2108170,
+      "referenceCoverage": 0.90763,
+      "meanRgb": 1.3942,
+      "upstreamMissingImages": []
+    },
+    "examples/sidebar-10/desktop-light.png": {
+      "actual": [
+        1440,
+        1000
+      ],
+      "reference": [
+        1440,
+        1000
+      ],
+      "overlap": [
+        1440,
+        1000
+      ],
+      "comparedPixels": 1440000,
+      "referenceCoverage": 1.0,
+      "meanRgb": 0.9074,
+      "upstreamMissingImages": []
+    },
+    "examples/sidebar-11/desktop-light.png": {
+      "actual": [
+        1440,
+        1000
+      ],
+      "reference": [
+        1440,
+        1000
+      ],
+      "overlap": [
+        1440,
+        1000
+      ],
+      "comparedPixels": 1440000,
+      "referenceCoverage": 1.0,
+      "meanRgb": 0.4999,
+      "upstreamMissingImages": []
+    },
+    "examples/sidebar-12/desktop-light.png": {
+      "actual": [
+        1440,
+        1014
+      ],
+      "reference": [
+        1440,
+        1014
+      ],
+      "overlap": [
+        1440,
+        1014
+      ],
+      "comparedPixels": 1456576,
+      "referenceCoverage": 0.997545,
+      "meanRgb": 0.4138,
+      "upstreamMissingImages": []
+    },
+    "examples/sidebar-13/desktop-light.png": {
+      "actual": [
+        1440,
+        1000
+      ],
+      "reference": [
+        1440,
+        1000
+      ],
+      "overlap": [
+        1440,
+        1000
+      ],
+      "comparedPixels": 1440000,
+      "referenceCoverage": 1.0,
+      "meanRgb": 0.333,
+      "upstreamMissingImages": []
+    },
+    "examples/sidebar-14/desktop-light.png": {
+      "actual": [
+        1440,
+        1000
+      ],
+      "reference": [
+        1440,
+        1000
+      ],
+      "overlap": [
+        1440,
+        1000
+      ],
+      "comparedPixels": 1440000,
+      "referenceCoverage": 1.0,
+      "meanRgb": 0.4526,
+      "upstreamMissingImages": []
+    },
+    "examples/sidebar-15/desktop-light.png": {
+      "actual": [
+        1440,
+        1200
+      ],
+      "reference": [
+        1440,
+        1200
+      ],
+      "overlap": [
+        1440,
+        1200
+      ],
+      "comparedPixels": 1625600,
+      "referenceCoverage": 0.940741,
+      "meanRgb": 1.0475,
+      "upstreamMissingImages": []
+    },
+    "examples/sidebar-16/desktop-light.png": {
+      "actual": [
+        1440,
+        1000
+      ],
+      "reference": [
+        1440,
+        1000
+      ],
+      "overlap": [
+        1440,
+        1000
+      ],
+      "comparedPixels": 1440000,
+      "referenceCoverage": 1.0,
+      "meanRgb": 0.4243,
+      "upstreamMissingImages": []
+    },
+    "examples/login-01/desktop-light.png": {
+      "actual": [
+        1440,
+        1000
+      ],
+      "reference": [
+        1440,
+        1000
+      ],
+      "overlap": [
+        1440,
+        1000
+      ],
+      "comparedPixels": 1440000,
+      "referenceCoverage": 1.0,
+      "meanRgb": 0.251,
+      "upstreamMissingImages": []
+    },
+    "examples/login-02/desktop-light.png": {
+      "actual": [
+        1440,
+        1000
+      ],
+      "reference": [
+        1440,
+        1000
+      ],
+      "overlap": [
+        1440,
+        1000
+      ],
+      "comparedPixels": 1440000,
+      "referenceCoverage": 1.0,
+      "meanRgb": 0.393,
+      "upstreamMissingImages": []
+    },
+    "examples/login-05/desktop-light.png": {
+      "actual": [
+        1440,
+        1000
+      ],
+      "reference": [
+        1440,
+        1000
+      ],
+      "overlap": [
+        1440,
+        1000
+      ],
+      "comparedPixels": 1440000,
+      "referenceCoverage": 1.0,
+      "meanRgb": 0.561,
+      "upstreamMissingImages": []
+    },
+    "examples/signup-01/desktop-light.png": {
+      "actual": [
+        1440,
+        1000
+      ],
+      "reference": [
+        1440,
+        1000
+      ],
+      "overlap": [
+        1440,
+        1000
+      ],
+      "comparedPixels": 1440000,
+      "referenceCoverage": 1.0,
+      "meanRgb": 0.4715,
+      "upstreamMissingImages": []
+    },
+    "examples/signup-02/desktop-light.png": {
+      "actual": [
+        1440,
+        1000
+      ],
+      "reference": [
+        1440,
+        1000
+      ],
+      "overlap": [
+        1440,
+        1000
+      ],
+      "comparedPixels": 1440000,
+      "referenceCoverage": 1.0,
+      "meanRgb": 0.6519,
+      "upstreamMissingImages": []
+    },
+    "examples/signup-03/desktop-light.png": {
+      "actual": [
+        1440,
+        1000
+      ],
+      "reference": [
+        1440,
+        1000
+      ],
+      "overlap": [
+        1440,
+        1000
+      ],
+      "comparedPixels": 1440000,
+      "referenceCoverage": 1.0,
+      "meanRgb": 0.8225,
+      "upstreamMissingImages": []
+    },
+    "examples/signup-04/desktop-light.png": {
+      "actual": [
+        1440,
+        1000
+      ],
+      "reference": [
+        1440,
+        1000
+      ],
+      "overlap": [
+        1440,
+        1000
+      ],
+      "comparedPixels": 1440000,
+      "referenceCoverage": 1.0,
+      "meanRgb": 0.6649,
+      "upstreamMissingImages": []
+    },
+    "examples/signup-05/desktop-light.png": {
+      "actual": [
+        1440,
+        1000
+      ],
+      "reference": [
+        1440,
+        1000
+      ],
+      "overlap": [
+        1440,
+        1000
+      ],
+      "comparedPixels": 1440000,
+      "referenceCoverage": 1.0,
+      "meanRgb": 0.575,
+      "upstreamMissingImages": []
+    },
+    "gallery/all/desktop-dark.png": {
+      "actual": [
+        1440,
+        6227
+      ],
+      "reference": [
+        1440,
+        6227
+      ],
+      "overlap": [
+        1440,
+        6227
+      ],
+      "comparedPixels": 8966880,
+      "referenceCoverage": 1.0,
+      "meanRgb": 1.7563,
+      "upstreamMissingImages": []
+    },
+    "gallery/sidebar/desktop-dark.png": {
+      "actual": [
+        1440,
+        17791
+      ],
+      "reference": [
+        1440,
+        17791
+      ],
+      "overlap": [
+        1440,
+        17791
+      ],
+      "comparedPixels": 25619040,
+      "referenceCoverage": 1.0,
+      "meanRgb": 1.2788,
+      "upstreamMissingImages": []
+    },
+    "gallery/login/desktop-dark.png": {
+      "actual": [
+        1440,
+        5977
+      ],
+      "reference": [
+        1440,
+        5977
+      ],
+      "overlap": [
+        1440,
+        5977
+      ],
+      "comparedPixels": 8606880,
+      "referenceCoverage": 1.0,
+      "meanRgb": 1.3555,
+      "upstreamMissingImages": []
+    },
+    "gallery/signup/desktop-dark.png": {
+      "actual": [
+        1440,
+        5977
+      ],
+      "reference": [
+        1440,
+        5977
+      ],
+      "overlap": [
+        1440,
+        5977
+      ],
+      "comparedPixels": 8606880,
+      "referenceCoverage": 1.0,
+      "meanRgb": 1.4868,
+      "upstreamMissingImages": []
+    },
+    "examples/dashboard-01/desktop-dark.png": {
+      "actual": [
+        1440,
+        1436
+      ],
+      "reference": [
+        1440,
+        1436
+      ],
+      "overlap": [
+        1440,
+        1436
+      ],
+      "comparedPixels": 1938784,
+      "referenceCoverage": 0.937589,
+      "meanRgb": 1.6984,
+      "upstreamMissingImages": []
+    },
+    "examples/sidebar-07/desktop-dark.png": {
+      "actual": [
+        1440,
+        1000
+      ],
+      "reference": [
+        1440,
+        1000
+      ],
+      "overlap": [
+        1440,
+        1000
+      ],
+      "comparedPixels": 1440000,
+      "referenceCoverage": 1.0,
+      "meanRgb": 0.6685,
+      "upstreamMissingImages": []
+    },
+    "examples/sidebar-03/desktop-dark.png": {
+      "actual": [
+        1440,
+        1000
+      ],
+      "reference": [
+        1440,
+        1000
+      ],
+      "overlap": [
+        1440,
+        1000
+      ],
+      "comparedPixels": 1440000,
+      "referenceCoverage": 1.0,
+      "meanRgb": 1.3605,
+      "upstreamMissingImages": []
+    },
+    "examples/login-03/desktop-dark.png": {
+      "actual": [
+        1440,
+        1000
+      ],
+      "reference": [
+        1440,
+        1000
+      ],
+      "overlap": [
+        1440,
+        1000
+      ],
+      "comparedPixels": 1440000,
+      "referenceCoverage": 1.0,
+      "meanRgb": 0.7902,
+      "upstreamMissingImages": []
+    },
+    "examples/login-04/desktop-dark.png": {
+      "actual": [
+        1440,
+        1000
+      ],
+      "reference": [
+        1440,
+        1000
+      ],
+      "overlap": [
+        1440,
+        1000
+      ],
+      "comparedPixels": 1440000,
+      "referenceCoverage": 1.0,
+      "meanRgb": 0.4487,
+      "upstreamMissingImages": []
+    },
+    "examples/sidebar-01/desktop-dark.png": {
+      "actual": [
+        1440,
+        1000
+      ],
+      "reference": [
+        1440,
+        1000
+      ],
+      "overlap": [
+        1440,
+        1000
+      ],
+      "comparedPixels": 1440000,
+      "referenceCoverage": 1.0,
+      "meanRgb": 0.367,
+      "upstreamMissingImages": []
+    },
+    "examples/sidebar-02/desktop-dark.png": {
+      "actual": [
+        1440,
+        1616
+      ],
+      "reference": [
+        1440,
+        1616
+      ],
+      "overlap": [
+        1440,
+        1616
+      ],
+      "comparedPixels": 2169344,
+      "referenceCoverage": 0.932233,
+      "meanRgb": 0.5057,
+      "upstreamMissingImages": []
+    },
+    "examples/sidebar-04/desktop-dark.png": {
+      "actual": [
+        1440,
+        1000
+      ],
+      "reference": [
+        1440,
+        1000
+      ],
+      "overlap": [
+        1440,
+        1000
+      ],
+      "comparedPixels": 1440000,
+      "referenceCoverage": 1.0,
+      "meanRgb": 0.4456,
+      "upstreamMissingImages": []
+    },
+    "examples/sidebar-05/desktop-dark.png": {
+      "actual": [
+        1440,
+        1000
+      ],
+      "reference": [
+        1440,
+        1000
+      ],
+      "overlap": [
+        1440,
+        1000
+      ],
+      "comparedPixels": 1440000,
+      "referenceCoverage": 1.0,
+      "meanRgb": 0.3516,
+      "upstreamMissingImages": []
+    },
+    "examples/sidebar-06/desktop-dark.png": {
+      "actual": [
+        1440,
+        1000
+      ],
+      "reference": [
+        1440,
+        1000
+      ],
+      "overlap": [
+        1440,
+        1000
+      ],
+      "comparedPixels": 1440000,
+      "referenceCoverage": 1.0,
+      "meanRgb": 0.2388,
+      "upstreamMissingImages": []
+    },
+    "examples/sidebar-08/desktop-dark.png": {
+      "actual": [
+        1440,
+        1000
+      ],
+      "reference": [
+        1440,
+        1000
+      ],
+      "overlap": [
+        1440,
+        1000
+      ],
+      "comparedPixels": 1440000,
+      "referenceCoverage": 1.0,
+      "meanRgb": 0.3626,
+      "upstreamMissingImages": []
+    },
+    "examples/sidebar-09/desktop-dark.png": {
+      "actual": [
+        1440,
+        1613
+      ],
+      "reference": [
+        1440,
+        1613
+      ],
+      "overlap": [
+        1440,
+        1613
+      ],
+      "comparedPixels": 2108170,
+      "referenceCoverage": 0.90763,
+      "meanRgb": 1.357,
+      "upstreamMissingImages": []
+    },
+    "examples/sidebar-10/desktop-dark.png": {
+      "actual": [
+        1440,
+        1000
+      ],
+      "reference": [
+        1440,
+        1000
+      ],
+      "overlap": [
+        1440,
+        1000
+      ],
+      "comparedPixels": 1440000,
+      "referenceCoverage": 1.0,
+      "meanRgb": 0.8317,
+      "upstreamMissingImages": []
+    },
+    "examples/sidebar-11/desktop-dark.png": {
+      "actual": [
+        1440,
+        1000
+      ],
+      "reference": [
+        1440,
+        1000
+      ],
+      "overlap": [
+        1440,
+        1000
+      ],
+      "comparedPixels": 1440000,
+      "referenceCoverage": 1.0,
+      "meanRgb": 0.4866,
+      "upstreamMissingImages": []
+    },
+    "examples/sidebar-12/desktop-dark.png": {
+      "actual": [
+        1440,
+        1014
+      ],
+      "reference": [
+        1440,
+        1014
+      ],
+      "overlap": [
+        1440,
+        1014
+      ],
+      "comparedPixels": 1456576,
+      "referenceCoverage": 0.997545,
+      "meanRgb": 0.4862,
+      "upstreamMissingImages": []
+    },
+    "examples/sidebar-13/desktop-dark.png": {
+      "actual": [
+        1440,
+        1000
+      ],
+      "reference": [
+        1440,
+        1000
+      ],
+      "overlap": [
+        1440,
+        1000
+      ],
+      "comparedPixels": 1440000,
+      "referenceCoverage": 1.0,
+      "meanRgb": 0.3102,
+      "upstreamMissingImages": []
+    },
+    "examples/sidebar-14/desktop-dark.png": {
+      "actual": [
+        1440,
+        1000
+      ],
+      "reference": [
+        1440,
+        1000
+      ],
+      "overlap": [
+        1440,
+        1000
+      ],
+      "comparedPixels": 1440000,
+      "referenceCoverage": 1.0,
+      "meanRgb": 0.4406,
+      "upstreamMissingImages": []
+    },
+    "examples/sidebar-15/desktop-dark.png": {
+      "actual": [
+        1440,
+        1200
+      ],
+      "reference": [
+        1440,
+        1200
+      ],
+      "overlap": [
+        1440,
+        1200
+      ],
+      "comparedPixels": 1625600,
+      "referenceCoverage": 0.940741,
+      "meanRgb": 0.9098,
+      "upstreamMissingImages": []
+    },
+    "examples/sidebar-16/desktop-dark.png": {
+      "actual": [
+        1440,
+        1000
+      ],
+      "reference": [
+        1440,
+        1000
+      ],
+      "overlap": [
+        1440,
+        1000
+      ],
+      "comparedPixels": 1440000,
+      "referenceCoverage": 1.0,
+      "meanRgb": 0.4113,
+      "upstreamMissingImages": []
+    },
+    "examples/login-01/desktop-dark.png": {
+      "actual": [
+        1440,
+        1000
+      ],
+      "reference": [
+        1440,
+        1000
+      ],
+      "overlap": [
+        1440,
+        1000
+      ],
+      "comparedPixels": 1440000,
+      "referenceCoverage": 1.0,
+      "meanRgb": 0.2455,
+      "upstreamMissingImages": []
+    },
+    "examples/login-02/desktop-dark.png": {
+      "actual": [
+        1440,
+        1000
+      ],
+      "reference": [
+        1440,
+        1000
+      ],
+      "overlap": [
+        1440,
+        1000
+      ],
+      "comparedPixels": 1440000,
+      "referenceCoverage": 1.0,
+      "meanRgb": 0.3924,
+      "upstreamMissingImages": []
+    },
+    "examples/login-05/desktop-dark.png": {
+      "actual": [
+        1440,
+        1000
+      ],
+      "reference": [
+        1440,
+        1000
+      ],
+      "overlap": [
+        1440,
+        1000
+      ],
+      "comparedPixels": 1440000,
+      "referenceCoverage": 1.0,
+      "meanRgb": 0.5759,
+      "upstreamMissingImages": []
+    },
+    "examples/signup-01/desktop-dark.png": {
+      "actual": [
+        1440,
+        1000
+      ],
+      "reference": [
+        1440,
+        1000
+      ],
+      "overlap": [
+        1440,
+        1000
+      ],
+      "comparedPixels": 1440000,
+      "referenceCoverage": 1.0,
+      "meanRgb": 0.4733,
+      "upstreamMissingImages": []
+    },
+    "examples/signup-02/desktop-dark.png": {
+      "actual": [
+        1440,
+        1000
+      ],
+      "reference": [
+        1440,
+        1000
+      ],
+      "overlap": [
+        1440,
+        1000
+      ],
+      "comparedPixels": 1440000,
+      "referenceCoverage": 1.0,
+      "meanRgb": 0.6759,
+      "upstreamMissingImages": []
+    },
+    "examples/signup-03/desktop-dark.png": {
+      "actual": [
+        1440,
+        1000
+      ],
+      "reference": [
+        1440,
+        1000
+      ],
+      "overlap": [
+        1440,
+        1000
+      ],
+      "comparedPixels": 1440000,
+      "referenceCoverage": 1.0,
+      "meanRgb": 0.7858,
+      "upstreamMissingImages": []
+    },
+    "examples/signup-04/desktop-dark.png": {
+      "actual": [
+        1440,
+        1000
+      ],
+      "reference": [
+        1440,
+        1000
+      ],
+      "overlap": [
+        1440,
+        1000
+      ],
+      "comparedPixels": 1440000,
+      "referenceCoverage": 1.0,
+      "meanRgb": 0.6331,
+      "upstreamMissingImages": []
+    },
+    "examples/signup-05/desktop-dark.png": {
+      "actual": [
+        1440,
+        1000
+      ],
+      "reference": [
+        1440,
+        1000
+      ],
+      "overlap": [
+        1440,
+        1000
+      ],
+      "comparedPixels": 1440000,
+      "referenceCoverage": 1.0,
+      "meanRgb": 0.5884,
+      "upstreamMissingImages": []
+    },
+    "gallery/all/phone-light.png": {
+      "actual": [
+        390,
+        2007
+      ],
+      "reference": [
+        390,
+        2007
+      ],
+      "overlap": [
+        390,
+        2007
+      ],
+      "comparedPixels": 782730,
+      "referenceCoverage": 1.0,
+      "meanRgb": 2.077,
+      "upstreamMissingImages": []
+    },
+    "gallery/sidebar/phone-light.png": {
+      "actual": [
+        390,
+        5070
+      ],
+      "reference": [
+        390,
+        5070
+      ],
+      "overlap": [
+        390,
+        5070
+      ],
+      "comparedPixels": 1977300,
+      "referenceCoverage": 1.0,
+      "meanRgb": 1.5512,
+      "upstreamMissingImages": []
+    },
+    "gallery/login/phone-light.png": {
+      "actual": [
+        390,
+        1875
+      ],
+      "reference": [
+        390,
+        1875
+      ],
+      "overlap": [
+        390,
+        1875
+      ],
+      "comparedPixels": 731250,
+      "referenceCoverage": 1.0,
+      "meanRgb": 1.9334,
+      "upstreamMissingImages": []
+    },
+    "gallery/signup/phone-light.png": {
+      "actual": [
+        390,
+        1875
+      ],
+      "reference": [
+        390,
+        1875
+      ],
+      "overlap": [
+        390,
+        1875
+      ],
+      "comparedPixels": 731250,
+      "referenceCoverage": 1.0,
+      "meanRgb": 6.4899,
+      "upstreamMissingImages": [
+        {
+          "url": "https://ui.shadcn.com/r/styles/new-york/signup-01-light.png",
+          "status": 404,
+          "optimizedUrl": "https://ui.shadcn.com/_next/image?url=%2Fr%2Fstyles%2Fnew-york%2Fsignup-01-light.png&w=1920&q=75&dpl=dpl_7wArWeh4z9GURw9Wj1mdyo2sAzay",
+          "optimizedStatus": 400
+        },
+        {
+          "url": "https://ui.shadcn.com/r/styles/new-york/signup-02-light.png",
+          "status": 404,
+          "optimizedUrl": "https://ui.shadcn.com/_next/image?url=%2Fr%2Fstyles%2Fnew-york%2Fsignup-02-light.png&w=1920&q=75&dpl=dpl_7wArWeh4z9GURw9Wj1mdyo2sAzay",
+          "optimizedStatus": 400
+        },
+        {
+          "url": "https://ui.shadcn.com/r/styles/new-york/signup-03-light.png",
+          "status": 404,
+          "optimizedUrl": "https://ui.shadcn.com/_next/image?url=%2Fr%2Fstyles%2Fnew-york%2Fsignup-03-light.png&w=1920&q=75&dpl=dpl_7wArWeh4z9GURw9Wj1mdyo2sAzay",
+          "optimizedStatus": 400
+        },
+        {
+          "url": "https://ui.shadcn.com/r/styles/new-york/signup-04-light.png",
+          "status": 404,
+          "optimizedUrl": "https://ui.shadcn.com/_next/image?url=%2Fr%2Fstyles%2Fnew-york%2Fsignup-04-light.png&w=1920&q=75&dpl=dpl_7wArWeh4z9GURw9Wj1mdyo2sAzay",
+          "optimizedStatus": 400
+        },
+        {
+          "url": "https://ui.shadcn.com/r/styles/new-york/signup-05-light.png",
+          "status": 404,
+          "optimizedUrl": "https://ui.shadcn.com/_next/image?url=%2Fr%2Fstyles%2Fnew-york%2Fsignup-05-light.png&w=1920&q=75&dpl=dpl_7wArWeh4z9GURw9Wj1mdyo2sAzay",
+          "optimizedStatus": 400
+        }
+      ]
+    },
+    "examples/dashboard-01/phone-light.png": {
+      "actual": [
+        390,
+        1956
+      ],
+      "reference": [
+        390,
+        1956
+      ],
+      "overlap": [
+        390,
+        1956
+      ],
+      "comparedPixels": 762840,
+      "referenceCoverage": 1.0,
+      "meanRgb": 1.0619,
+      "upstreamMissingImages": []
+    },
+    "examples/sidebar-07/phone-light.png": {
+      "actual": [
+        390,
+        1576
+      ],
+      "reference": [
+        390,
+        1576
+      ],
+      "overlap": [
+        390,
+        1576
+      ],
+      "comparedPixels": 614640,
+      "referenceCoverage": 1.0,
+      "meanRgb": 0.0469,
+      "upstreamMissingImages": []
+    },
+    "examples/sidebar-03/phone-light.png": {
+      "actual": [
+        390,
+        1592
+      ],
+      "reference": [
+        390,
+        1592
+      ],
+      "overlap": [
+        390,
+        1592
+      ],
+      "comparedPixels": 620880,
+      "referenceCoverage": 1.0,
+      "meanRgb": 0.0471,
+      "upstreamMissingImages": []
+    },
+    "examples/login-03/phone-light.png": {
+      "actual": [
+        390,
+        844
+      ],
+      "reference": [
+        390,
+        844
+      ],
+      "overlap": [
+        390,
+        844
+      ],
+      "comparedPixels": 329160,
+      "referenceCoverage": 1.0,
+      "meanRgb": 3.5864,
+      "upstreamMissingImages": []
+    },
+    "examples/login-04/phone-light.png": {
+      "actual": [
+        390,
+        844
+      ],
+      "reference": [
+        390,
+        844
+      ],
+      "overlap": [
+        390,
+        844
+      ],
+      "comparedPixels": 329160,
+      "referenceCoverage": 1.0,
+      "meanRgb": 1.9129,
+      "upstreamMissingImages": []
+    },
+    "examples/sidebar-01/phone-light.png": {
+      "actual": [
+        390,
+        1592
+      ],
+      "reference": [
+        390,
+        1592
+      ],
+      "overlap": [
+        390,
+        1592
+      ],
+      "comparedPixels": 620880,
+      "referenceCoverage": 1.0,
+      "meanRgb": 0.0464,
+      "upstreamMissingImages": []
+    },
+    "examples/sidebar-02/phone-light.png": {
+      "actual": [
+        390,
+        1616
+      ],
+      "reference": [
+        390,
+        1616
+      ],
+      "overlap": [
+        390,
+        1616
+      ],
+      "comparedPixels": 630240,
+      "referenceCoverage": 1.0,
+      "meanRgb": 0.0535,
+      "upstreamMissingImages": []
+    },
+    "examples/sidebar-04/phone-light.png": {
+      "actual": [
+        390,
+        1576
+      ],
+      "reference": [
+        390,
+        1576
+      ],
+      "overlap": [
+        390,
+        1576
+      ],
+      "comparedPixels": 614640,
+      "referenceCoverage": 1.0,
+      "meanRgb": 0.0469,
+      "upstreamMissingImages": []
+    },
+    "examples/sidebar-05/phone-light.png": {
+      "actual": [
+        390,
+        1592
+      ],
+      "reference": [
+        390,
+        1592
+      ],
+      "overlap": [
+        390,
+        1592
+      ],
+      "comparedPixels": 620880,
+      "referenceCoverage": 1.0,
+      "meanRgb": 0.0464,
+      "upstreamMissingImages": []
+    },
+    "examples/sidebar-06/phone-light.png": {
+      "actual": [
+        390,
+        1592
+      ],
+      "reference": [
+        390,
+        1592
+      ],
+      "overlap": [
+        390,
+        1592
+      ],
+      "comparedPixels": 620880,
+      "referenceCoverage": 1.0,
+      "meanRgb": 0.8991,
+      "upstreamMissingImages": []
+    },
+    "examples/sidebar-08/phone-light.png": {
+      "actual": [
+        390,
+        1576
+      ],
+      "reference": [
+        390,
+        1576
+      ],
+      "overlap": [
+        390,
+        1576
+      ],
+      "comparedPixels": 614640,
+      "referenceCoverage": 1.0,
+      "meanRgb": 0.0469,
+      "upstreamMissingImages": []
+    },
+    "examples/sidebar-09/phone-light.png": {
+      "actual": [
+        390,
+        1613
+      ],
+      "reference": [
+        390,
+        1613
+      ],
+      "overlap": [
+        390,
+        1613
+      ],
+      "comparedPixels": 629070,
+      "referenceCoverage": 1.0,
+      "meanRgb": 0.0353,
+      "upstreamMissingImages": []
+    },
+    "examples/sidebar-10/phone-light.png": {
+      "actual": [
+        390,
+        844
+      ],
+      "reference": [
+        390,
+        844
+      ],
+      "overlap": [
+        390,
+        844
+      ],
+      "comparedPixels": 329160,
+      "referenceCoverage": 1.0,
+      "meanRgb": 0.7301,
+      "upstreamMissingImages": []
+    },
+    "examples/sidebar-11/phone-light.png": {
+      "actual": [
+        390,
+        1592
+      ],
+      "reference": [
+        390,
+        1592
+      ],
+      "overlap": [
+        390,
+        1592
+      ],
+      "comparedPixels": 620880,
+      "referenceCoverage": 1.0,
+      "meanRgb": 0.0387,
+      "upstreamMissingImages": []
+    },
+    "examples/sidebar-12/phone-light.png": {
+      "actual": [
+        390,
+        7560
+      ],
+      "reference": [
+        390,
+        7560
+      ],
+      "overlap": [
+        390,
+        7560
+      ],
+      "comparedPixels": 2948400,
+      "referenceCoverage": 1.0,
+      "meanRgb": 0.0104,
+      "upstreamMissingImages": []
+    },
+    "examples/sidebar-13/phone-light.png": {
+      "actual": [
+        390,
+        844
+      ],
+      "reference": [
+        390,
+        844
+      ],
+      "overlap": [
+        390,
+        844
+      ],
+      "comparedPixels": 329160,
+      "referenceCoverage": 1.0,
+      "meanRgb": 0.149,
+      "upstreamMissingImages": []
+    },
+    "examples/sidebar-14/phone-light.png": {
+      "actual": [
+        390,
+        1592
+      ],
+      "reference": [
+        390,
+        1592
+      ],
+      "overlap": [
+        390,
+        1592
+      ],
+      "comparedPixels": 620880,
+      "referenceCoverage": 1.0,
+      "meanRgb": 0.0464,
+      "upstreamMissingImages": []
+    },
+    "examples/sidebar-15/phone-light.png": {
+      "actual": [
+        390,
+        1044
+      ],
+      "reference": [
+        390,
+        1044
+      ],
+      "overlap": [
+        390,
+        1044
+      ],
+      "comparedPixels": 407160,
+      "referenceCoverage": 1.0,
+      "meanRgb": 0.1413,
+      "upstreamMissingImages": []
+    },
+    "examples/sidebar-16/phone-light.png": {
+      "actual": [
+        390,
+        1585
+      ],
+      "reference": [
+        390,
+        1585
+      ],
+      "overlap": [
+        390,
+        1585
+      ],
+      "comparedPixels": 618150,
+      "referenceCoverage": 1.0,
+      "meanRgb": 0.048,
+      "upstreamMissingImages": []
+    },
+    "examples/login-01/phone-light.png": {
+      "actual": [
+        390,
+        844
+      ],
+      "reference": [
+        390,
+        844
+      ],
+      "overlap": [
+        390,
+        844
+      ],
+      "comparedPixels": 329160,
+      "referenceCoverage": 1.0,
+      "meanRgb": 1.0916,
+      "upstreamMissingImages": []
+    },
+    "examples/login-02/phone-light.png": {
+      "actual": [
+        390,
+        844
+      ],
+      "reference": [
+        390,
+        844
+      ],
+      "overlap": [
+        390,
+        844
+      ],
+      "comparedPixels": 329160,
+      "referenceCoverage": 1.0,
+      "meanRgb": 1.7097,
+      "upstreamMissingImages": []
+    },
+    "examples/login-05/phone-light.png": {
+      "actual": [
+        390,
+        844
+      ],
+      "reference": [
+        390,
+        844
+      ],
+      "overlap": [
+        390,
+        844
+      ],
+      "comparedPixels": 329160,
+      "referenceCoverage": 1.0,
+      "meanRgb": 2.4456,
+      "upstreamMissingImages": []
+    },
+    "examples/signup-01/phone-light.png": {
+      "actual": [
+        390,
+        844
+      ],
+      "reference": [
+        390,
+        844
+      ],
+      "overlap": [
+        390,
+        844
+      ],
+      "comparedPixels": 329160,
+      "referenceCoverage": 1.0,
+      "meanRgb": 1.9492,
+      "upstreamMissingImages": []
+    },
+    "examples/signup-02/phone-light.png": {
+      "actual": [
+        390,
+        844
+      ],
+      "reference": [
+        390,
+        844
+      ],
+      "overlap": [
+        390,
+        844
+      ],
+      "comparedPixels": 329160,
+      "referenceCoverage": 1.0,
+      "meanRgb": 2.7579,
+      "upstreamMissingImages": []
+    },
+    "examples/signup-03/phone-light.png": {
+      "actual": [
+        390,
+        844
+      ],
+      "reference": [
+        390,
+        844
+      ],
+      "overlap": [
+        390,
+        844
+      ],
+      "comparedPixels": 329160,
+      "referenceCoverage": 1.0,
+      "meanRgb": 3.4058,
+      "upstreamMissingImages": []
+    },
+    "examples/signup-04/phone-light.png": {
+      "actual": [
+        390,
+        844
+      ],
+      "reference": [
+        390,
+        844
+      ],
+      "overlap": [
+        390,
+        844
+      ],
+      "comparedPixels": 329160,
+      "referenceCoverage": 1.0,
+      "meanRgb": 3.4775,
+      "upstreamMissingImages": []
+    },
+    "examples/signup-05/phone-light.png": {
+      "actual": [
+        390,
+        844
+      ],
+      "reference": [
+        390,
+        844
+      ],
+      "overlap": [
+        390,
+        844
+      ],
+      "comparedPixels": 329160,
+      "referenceCoverage": 1.0,
+      "meanRgb": 2.5067,
+      "upstreamMissingImages": []
+    },
+    "gallery/all/phone-dark.png": {
+      "actual": [
+        390,
+        2007
+      ],
+      "reference": [
+        390,
+        2007
+      ],
+      "overlap": [
+        390,
+        2007
+      ],
+      "comparedPixels": 782730,
+      "referenceCoverage": 1.0,
+      "meanRgb": 2.3408,
+      "upstreamMissingImages": []
+    },
+    "gallery/sidebar/phone-dark.png": {
+      "actual": [
+        390,
+        5070
+      ],
+      "reference": [
+        390,
+        5070
+      ],
+      "overlap": [
+        390,
+        5070
+      ],
+      "comparedPixels": 1977300,
+      "referenceCoverage": 1.0,
+      "meanRgb": 1.9351,
+      "upstreamMissingImages": []
+    },
+    "gallery/login/phone-dark.png": {
+      "actual": [
+        390,
+        1875
+      ],
+      "reference": [
+        390,
+        1875
+      ],
+      "overlap": [
+        390,
+        1875
+      ],
+      "comparedPixels": 731250,
+      "referenceCoverage": 1.0,
+      "meanRgb": 2.1656,
+      "upstreamMissingImages": []
+    },
+    "gallery/signup/phone-dark.png": {
+      "actual": [
+        390,
+        1875
+      ],
+      "reference": [
+        390,
+        1875
+      ],
+      "overlap": [
+        390,
+        1875
+      ],
+      "comparedPixels": 731250,
+      "referenceCoverage": 1.0,
+      "meanRgb": 11.0354,
+      "upstreamMissingImages": [
+        {
+          "url": "https://ui.shadcn.com/r/styles/new-york/signup-01-dark.png",
+          "status": 404,
+          "optimizedUrl": "https://ui.shadcn.com/_next/image?url=%2Fr%2Fstyles%2Fnew-york%2Fsignup-01-dark.png&w=1920&q=75&dpl=dpl_7wArWeh4z9GURw9Wj1mdyo2sAzay",
+          "optimizedStatus": 400
+        },
+        {
+          "url": "https://ui.shadcn.com/r/styles/new-york/signup-02-dark.png",
+          "status": 404,
+          "optimizedUrl": "https://ui.shadcn.com/_next/image?url=%2Fr%2Fstyles%2Fnew-york%2Fsignup-02-dark.png&w=1920&q=75&dpl=dpl_7wArWeh4z9GURw9Wj1mdyo2sAzay",
+          "optimizedStatus": 400
+        },
+        {
+          "url": "https://ui.shadcn.com/r/styles/new-york/signup-03-dark.png",
+          "status": 404,
+          "optimizedUrl": "https://ui.shadcn.com/_next/image?url=%2Fr%2Fstyles%2Fnew-york%2Fsignup-03-dark.png&w=1920&q=75&dpl=dpl_7wArWeh4z9GURw9Wj1mdyo2sAzay",
+          "optimizedStatus": 400
+        },
+        {
+          "url": "https://ui.shadcn.com/r/styles/new-york/signup-04-dark.png",
+          "status": 404,
+          "optimizedUrl": "https://ui.shadcn.com/_next/image?url=%2Fr%2Fstyles%2Fnew-york%2Fsignup-04-dark.png&w=1920&q=75&dpl=dpl_7wArWeh4z9GURw9Wj1mdyo2sAzay",
+          "optimizedStatus": 400
+        },
+        {
+          "url": "https://ui.shadcn.com/r/styles/new-york/signup-05-dark.png",
+          "status": 404,
+          "optimizedUrl": "https://ui.shadcn.com/_next/image?url=%2Fr%2Fstyles%2Fnew-york%2Fsignup-05-dark.png&w=1920&q=75&dpl=dpl_7wArWeh4z9GURw9Wj1mdyo2sAzay",
+          "optimizedStatus": 400
+        }
+      ]
+    },
+    "examples/dashboard-01/phone-dark.png": {
+      "actual": [
+        390,
+        1956
+      ],
+      "reference": [
+        390,
+        1956
+      ],
+      "overlap": [
+        390,
+        1956
+      ],
+      "comparedPixels": 762840,
+      "referenceCoverage": 1.0,
+      "meanRgb": 1.0836,
+      "upstreamMissingImages": []
+    },
+    "examples/sidebar-07/phone-dark.png": {
+      "actual": [
+        390,
+        1576
+      ],
+      "reference": [
+        390,
+        1576
+      ],
+      "overlap": [
+        390,
+        1576
+      ],
+      "comparedPixels": 614640,
+      "referenceCoverage": 1.0,
+      "meanRgb": 0.0484,
+      "upstreamMissingImages": []
+    },
+    "examples/sidebar-03/phone-dark.png": {
+      "actual": [
+        390,
+        1592
+      ],
+      "reference": [
+        390,
+        1592
+      ],
+      "overlap": [
+        390,
+        1592
+      ],
+      "comparedPixels": 620880,
+      "referenceCoverage": 1.0,
+      "meanRgb": 0.0524,
+      "upstreamMissingImages": []
+    },
+    "examples/login-03/phone-dark.png": {
+      "actual": [
+        390,
+        844
+      ],
+      "reference": [
+        390,
+        844
+      ],
+      "overlap": [
+        390,
+        844
+      ],
+      "comparedPixels": 329160,
+      "referenceCoverage": 1.0,
+      "meanRgb": 3.3987,
+      "upstreamMissingImages": []
+    },
+    "examples/login-04/phone-dark.png": {
+      "actual": [
+        390,
+        844
+      ],
+      "reference": [
+        390,
+        844
+      ],
+      "overlap": [
+        390,
+        844
+      ],
+      "comparedPixels": 329160,
+      "referenceCoverage": 1.0,
+      "meanRgb": 1.8046,
+      "upstreamMissingImages": []
+    },
+    "examples/sidebar-01/phone-dark.png": {
+      "actual": [
+        390,
+        1592
+      ],
+      "reference": [
+        390,
+        1592
+      ],
+      "overlap": [
+        390,
+        1592
+      ],
+      "comparedPixels": 620880,
+      "referenceCoverage": 1.0,
+      "meanRgb": 0.0518,
+      "upstreamMissingImages": []
+    },
+    "examples/sidebar-02/phone-dark.png": {
+      "actual": [
+        390,
+        1616
+      ],
+      "reference": [
+        390,
+        1616
+      ],
+      "overlap": [
+        390,
+        1616
+      ],
+      "comparedPixels": 630240,
+      "referenceCoverage": 1.0,
+      "meanRgb": 0.0699,
+      "upstreamMissingImages": []
+    },
+    "examples/sidebar-04/phone-dark.png": {
+      "actual": [
+        390,
+        1576
+      ],
+      "reference": [
+        390,
+        1576
+      ],
+      "overlap": [
+        390,
+        1576
+      ],
+      "comparedPixels": 614640,
+      "referenceCoverage": 1.0,
+      "meanRgb": 0.0484,
+      "upstreamMissingImages": []
+    },
+    "examples/sidebar-05/phone-dark.png": {
+      "actual": [
+        390,
+        1592
+      ],
+      "reference": [
+        390,
+        1592
+      ],
+      "overlap": [
+        390,
+        1592
+      ],
+      "comparedPixels": 620880,
+      "referenceCoverage": 1.0,
+      "meanRgb": 0.0518,
+      "upstreamMissingImages": []
+    },
+    "examples/sidebar-06/phone-dark.png": {
+      "actual": [
+        390,
+        1592
+      ],
+      "reference": [
+        390,
+        1592
+      ],
+      "overlap": [
+        390,
+        1592
+      ],
+      "comparedPixels": 620880,
+      "referenceCoverage": 1.0,
+      "meanRgb": 0.0518,
+      "upstreamMissingImages": []
+    },
+    "examples/sidebar-08/phone-dark.png": {
+      "actual": [
+        390,
+        1576
+      ],
+      "reference": [
+        390,
+        1576
+      ],
+      "overlap": [
+        390,
+        1576
+      ],
+      "comparedPixels": 614640,
+      "referenceCoverage": 1.0,
+      "meanRgb": 0.0484,
+      "upstreamMissingImages": []
+    },
+    "examples/sidebar-09/phone-dark.png": {
+      "actual": [
+        390,
+        1613
+      ],
+      "reference": [
+        390,
+        1613
+      ],
+      "overlap": [
+        390,
+        1613
+      ],
+      "comparedPixels": 629070,
+      "referenceCoverage": 1.0,
+      "meanRgb": 3.072,
+      "upstreamMissingImages": []
+    },
+    "examples/sidebar-10/phone-dark.png": {
+      "actual": [
+        390,
+        844
+      ],
+      "reference": [
+        390,
+        844
+      ],
+      "overlap": [
+        390,
+        844
+      ],
+      "comparedPixels": 329160,
+      "referenceCoverage": 1.0,
+      "meanRgb": 0.6608,
+      "upstreamMissingImages": []
+    },
+    "examples/sidebar-11/phone-dark.png": {
+      "actual": [
+        390,
+        1592
+      ],
+      "reference": [
+        390,
+        1592
+      ],
+      "overlap": [
+        390,
+        1592
+      ],
+      "comparedPixels": 620880,
+      "referenceCoverage": 1.0,
+      "meanRgb": 0.0447,
+      "upstreamMissingImages": []
+    },
+    "examples/sidebar-12/phone-dark.png": {
+      "actual": [
+        390,
+        7560
+      ],
+      "reference": [
+        390,
+        7560
+      ],
+      "overlap": [
+        390,
+        7560
+      ],
+      "comparedPixels": 2948400,
+      "referenceCoverage": 1.0,
+      "meanRgb": 0.0139,
+      "upstreamMissingImages": []
+    },
+    "examples/sidebar-13/phone-dark.png": {
+      "actual": [
+        390,
+        844
+      ],
+      "reference": [
+        390,
+        844
+      ],
+      "overlap": [
+        390,
+        844
+      ],
+      "comparedPixels": 329160,
+      "referenceCoverage": 1.0,
+      "meanRgb": 0.134,
+      "upstreamMissingImages": []
+    },
+    "examples/sidebar-14/phone-dark.png": {
+      "actual": [
+        390,
+        1592
+      ],
+      "reference": [
+        390,
+        1592
+      ],
+      "overlap": [
+        390,
+        1592
+      ],
+      "comparedPixels": 620880,
+      "referenceCoverage": 1.0,
+      "meanRgb": 0.0517,
+      "upstreamMissingImages": []
+    },
+    "examples/sidebar-15/phone-dark.png": {
+      "actual": [
+        390,
+        1044
+      ],
+      "reference": [
+        390,
+        1044
+      ],
+      "overlap": [
+        390,
+        1044
+      ],
+      "comparedPixels": 407160,
+      "referenceCoverage": 1.0,
+      "meanRgb": 0.139,
+      "upstreamMissingImages": []
+    },
+    "examples/sidebar-16/phone-dark.png": {
+      "actual": [
+        390,
+        1585
+      ],
+      "reference": [
+        390,
+        1585
+      ],
+      "overlap": [
+        390,
+        1585
+      ],
+      "comparedPixels": 618150,
+      "referenceCoverage": 1.0,
+      "meanRgb": 0.0554,
+      "upstreamMissingImages": []
+    },
+    "examples/login-01/phone-dark.png": {
+      "actual": [
+        390,
+        844
+      ],
+      "reference": [
+        390,
+        844
+      ],
+      "overlap": [
+        390,
+        844
+      ],
+      "comparedPixels": 329160,
+      "referenceCoverage": 1.0,
+      "meanRgb": 1.0652,
+      "upstreamMissingImages": []
+    },
+    "examples/login-02/phone-dark.png": {
+      "actual": [
+        390,
+        844
+      ],
+      "reference": [
+        390,
+        844
+      ],
+      "overlap": [
+        390,
+        844
+      ],
+      "comparedPixels": 329160,
+      "referenceCoverage": 1.0,
+      "meanRgb": 1.7355,
+      "upstreamMissingImages": []
+    },
+    "examples/login-05/phone-dark.png": {
+      "actual": [
+        390,
+        844
+      ],
+      "reference": [
+        390,
+        844
+      ],
+      "overlap": [
+        390,
+        844
+      ],
+      "comparedPixels": 329160,
+      "referenceCoverage": 1.0,
+      "meanRgb": 2.5112,
+      "upstreamMissingImages": []
+    },
+    "examples/signup-01/phone-dark.png": {
+      "actual": [
+        390,
+        844
+      ],
+      "reference": [
+        390,
+        844
+      ],
+      "overlap": [
+        390,
+        844
+      ],
+      "comparedPixels": 329160,
+      "referenceCoverage": 1.0,
+      "meanRgb": 1.9509,
+      "upstreamMissingImages": []
+    },
+    "examples/signup-02/phone-dark.png": {
+      "actual": [
+        390,
+        844
+      ],
+      "reference": [
+        390,
+        844
+      ],
+      "overlap": [
+        390,
+        844
+      ],
+      "comparedPixels": 329160,
+      "referenceCoverage": 1.0,
+      "meanRgb": 2.8906,
+      "upstreamMissingImages": []
+    },
+    "examples/signup-03/phone-dark.png": {
+      "actual": [
+        390,
+        844
+      ],
+      "reference": [
+        390,
+        844
+      ],
+      "overlap": [
+        390,
+        844
+      ],
+      "comparedPixels": 329160,
+      "referenceCoverage": 1.0,
+      "meanRgb": 3.2475,
+      "upstreamMissingImages": []
+    },
+    "examples/signup-04/phone-dark.png": {
+      "actual": [
+        390,
+        844
+      ],
+      "reference": [
+        390,
+        844
+      ],
+      "overlap": [
+        390,
+        844
+      ],
+      "comparedPixels": 329160,
+      "referenceCoverage": 1.0,
+      "meanRgb": 3.3459,
+      "upstreamMissingImages": []
+    },
+    "examples/signup-05/phone-dark.png": {
+      "actual": [
+        390,
+        844
+      ],
+      "reference": [
+        390,
+        844
+      ],
+      "overlap": [
+        390,
+        844
+      ],
+      "comparedPixels": 329160,
+      "referenceCoverage": 1.0,
+      "meanRgb": 2.5658,
+      "upstreamMissingImages": []
+    }
+  }
+}

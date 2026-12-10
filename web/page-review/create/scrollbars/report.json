@@ -1,0 +1,1944 @@
+{
+  "source": "nsh",
+  "capturedAt": "2026-12-10T09:54:48.222005+00:00",
+  "cases": {
+    "preview-01/desktop-light": {
+      "top": {
+        "vertical": {
+          "target": 0,
+          "offset": 0,
+          "extent": 1470,
+          "gutter": 0,
+          "scrollbarWidth": "none",
+          "scrollbarDisplay": "none",
+          "runtimeIndicator": false,
+          "thumbOpacity": null,
+          "customBar": false
+        },
+        "horizontal": {
+          "target": 0,
+          "offset": 0,
+          "extent": 1826,
+          "gutter": 0,
+          "scrollbarWidth": "none",
+          "scrollbarDisplay": "none",
+          "runtimeIndicator": false,
+          "thumbOpacity": null,
+          "customBar": false
+        },
+        "customizer": {
+          "target": 0,
+          "offset": 0,
+          "extent": 482,
+          "gutter": 0,
+          "scrollbarWidth": "none",
+          "scrollbarDisplay": "none",
+          "runtimeIndicator": false,
+          "thumbOpacity": null,
+          "customBar": false
+        },
+        "viewportDiff": {
+          "meanRgbDifference": 6.501,
+          "comparedPixels": 1440000,
+          "samePixels": false
+        }
+      },
+      "vertical-middle": {
+        "vertical": {
+          "target": 735,
+          "offset": 735,
+          "extent": 1470,
+          "gutter": 0,
+          "scrollbarWidth": "none",
+          "scrollbarDisplay": "none",
+          "runtimeIndicator": false,
+          "thumbOpacity": null,
+          "customBar": false
+        },
+        "horizontal": {
+          "target": 0,
+          "offset": 0,
+          "extent": 1826,
+          "gutter": 0,
+          "scrollbarWidth": "none",
+          "scrollbarDisplay": "none",
+          "runtimeIndicator": false,
+          "thumbOpacity": null,
+          "customBar": false
+        },
+        "customizer": {
+          "target": 0,
+          "offset": 0,
+          "extent": 482,
+          "gutter": 0,
+          "scrollbarWidth": "none",
+          "scrollbarDisplay": "none",
+          "runtimeIndicator": false,
+          "thumbOpacity": null,
+          "customBar": false
+        },
+        "viewportDiff": {
+          "meanRgbDifference": 6.766,
+          "comparedPixels": 1440000,
+          "samePixels": false
+        }
+      },
+      "bottom": {
+        "vertical": {
+          "target": 1470,
+          "offset": 1470,
+          "extent": 1470,
+          "gutter": 0,
+          "scrollbarWidth": "none",
+          "scrollbarDisplay": "none",
+          "runtimeIndicator": false,
+          "thumbOpacity": null,
+          "customBar": true
+        },
+        "horizontal": {
+          "target": 0,
+          "offset": 0,
+          "extent": 1826,
+          "gutter": 0,
+          "scrollbarWidth": "none",
+          "scrollbarDisplay": "none",
+          "runtimeIndicator": false,
+          "thumbOpacity": null,
+          "customBar": true
+        },
+        "customizer": {
+          "target": 0,
+          "offset": 0,
+          "extent": 482,
+          "gutter": 0,
+          "scrollbarWidth": "none",
+          "scrollbarDisplay": "none",
+          "runtimeIndicator": false,
+          "thumbOpacity": null,
+          "customBar": false
+        },
+        "viewportDiff": {
+          "meanRgbDifference": 6.235,
+          "comparedPixels": 1440000,
+          "samePixels": false
+        }
+      },
+      "horizontal-middle": {
+        "vertical": {
+          "target": 1470,
+          "offset": 1470,
+          "extent": 1470,
+          "gutter": 0,
+          "scrollbarWidth": "none",
+          "scrollbarDisplay": "none",
+          "runtimeIndicator": false,
+          "thumbOpacity": null,
+          "customBar": true
+        },
+        "horizontal": {
+          "target": 913,
+          "offset": 913,
+          "extent": 1826,
+          "gutter": 0,
+          "scrollbarWidth": "none",
+          "scrollbarDisplay": "none",
+          "runtimeIndicator": false,
+          "thumbOpacity": null,
+          "customBar": true
+        },
+        "customizer": {
+          "target": 0,
+          "offset": 0,
+          "extent": 482,
+          "gutter": 0,
+          "scrollbarWidth": "none",
+          "scrollbarDisplay": "none",
+          "runtimeIndicator": false,
+          "thumbOpacity": null,
+          "customBar": false
+        },
+        "viewportDiff": {
+          "meanRgbDifference": 3.635,
+          "comparedPixels": 1440000,
+          "samePixels": false
+        }
+      },
+      "horizontal-end": {
+        "vertical": {
+          "target": 1470,
+          "offset": 1470,
+          "extent": 1470,
+          "gutter": 0,
+          "scrollbarWidth": "none",
+          "scrollbarDisplay": "none",
+          "runtimeIndicator": false,
+          "thumbOpacity": null,
+          "customBar": true
+        },
+        "horizontal": {
+          "target": 1826,
+          "offset": 1826,
+          "extent": 1826,
+          "gutter": 0,
+          "scrollbarWidth": "none",
+          "scrollbarDisplay": "none",
+          "runtimeIndicator": false,
+          "thumbOpacity": null,
+          "customBar": true
+        },
+        "customizer": {
+          "target": 0,
+          "offset": 0,
+          "extent": 482,
+          "gutter": 0,
+          "scrollbarWidth": "none",
+          "scrollbarDisplay": "none",
+          "runtimeIndicator": false,
+          "thumbOpacity": null,
+          "customBar": false
+        },
+        "viewportDiff": {
+          "meanRgbDifference": 4.2,
+          "comparedPixels": 1440000,
+          "samePixels": false
+        }
+      },
+      "customizer-end": {
+        "vertical": {
+          "target": 0,
+          "offset": 0,
+          "extent": 1470,
+          "gutter": 0,
+          "scrollbarWidth": "none",
+          "scrollbarDisplay": "none",
+          "runtimeIndicator": false,
+          "thumbOpacity": null,
+          "customBar": false
+        },
+        "horizontal": {
+          "target": 0,
+          "offset": 0,
+          "extent": 1826,
+          "gutter": 0,
+          "scrollbarWidth": "none",
+          "scrollbarDisplay": "none",
+          "runtimeIndicator": false,
+          "thumbOpacity": null,
+          "customBar": false
+        },
+        "customizer": {
+          "target": 482,
+          "offset": 482,
+          "extent": 482,
+          "gutter": 0,
+          "scrollbarWidth": "none",
+          "scrollbarDisplay": "none",
+          "runtimeIndicator": false,
+          "thumbOpacity": null,
+          "customBar": false
+        },
+        "viewportDiff": {
+          "meanRgbDifference": 8.945,
+          "comparedPixels": 1440000,
+          "samePixels": false
+        }
+      }
+    },
+    "preview-02/desktop-light": {
+      "top": {
+        "vertical": {
+          "target": 0,
+          "offset": 0,
+          "extent": 809,
+          "gutter": 0,
+          "scrollbarWidth": "none",
+          "scrollbarDisplay": "none",
+          "runtimeIndicator": false,
+          "thumbOpacity": null,
+          "customBar": false
+        },
+        "horizontal": {
+          "target": 0,
+          "offset": 0,
+          "extent": 1826,
+          "gutter": 0,
+          "scrollbarWidth": "none",
+          "scrollbarDisplay": "none",
+          "runtimeIndicator": false,
+          "thumbOpacity": null,
+          "customBar": false
+        },
+        "customizer": {
+          "target": 0,
+          "offset": 0,
+          "extent": 482,
+          "gutter": 0,
+          "scrollbarWidth": "none",
+          "scrollbarDisplay": "none",
+          "runtimeIndicator": false,
+          "thumbOpacity": null,
+          "customBar": false
+        },
+        "viewportDiff": {
+          "meanRgbDifference": 16.466,
+          "comparedPixels": 1440000,
+          "samePixels": false
+        }
+      },
+      "vertical-middle": {
+        "vertical": {
+          "target": 405,
+          "offset": 405,
+          "extent": 809,
+          "gutter": 0,
+          "scrollbarWidth": "none",
+          "scrollbarDisplay": "none",
+          "runtimeIndicator": false,
+          "thumbOpacity": null,
+          "customBar": false
+        },
+        "horizontal": {
+          "target": 0,
+          "offset": 0,
+          "extent": 1826,
+          "gutter": 0,
+          "scrollbarWidth": "none",
+          "scrollbarDisplay": "none",
+          "runtimeIndicator": false,
+          "thumbOpacity": null,
+          "customBar": false
+        },
+        "customizer": {
+          "target": 0,
+          "offset": 0,
+          "extent": 482,
+          "gutter": 0,
+          "scrollbarWidth": "none",
+          "scrollbarDisplay": "none",
+          "runtimeIndicator": false,
+          "thumbOpacity": null,
+          "customBar": false
+        },
+        "viewportDiff": {
+          "meanRgbDifference": 15.463,
+          "comparedPixels": 1440000,
+          "samePixels": false
+        }
+      },
+      "bottom": {
+        "vertical": {
+          "target": 809,
+          "offset": 809,
+          "extent": 809,
+          "gutter": 0,
+          "scrollbarWidth": "none",
+          "scrollbarDisplay": "none",
+          "runtimeIndicator": false,
+          "thumbOpacity": null,
+          "customBar": true
+        },
+        "horizontal": {
+          "target": 0,
+          "offset": 0,
+          "extent": 1826,
+          "gutter": 0,
+          "scrollbarWidth": "none",
+          "scrollbarDisplay": "none",
+          "runtimeIndicator": false,
+          "thumbOpacity": null,
+          "customBar": true
+        },
+        "customizer": {
+          "target": 0,
+          "offset": 0,
+          "extent": 482,
+          "gutter": 0,
+          "scrollbarWidth": "none",
+          "scrollbarDisplay": "none",
+          "runtimeIndicator": false,
+          "thumbOpacity": null,
+          "customBar": false
+        },
+        "viewportDiff": {
+          "meanRgbDifference": 9.897,
+          "comparedPixels": 1440000,
+          "samePixels": false
+        }
+      },
+      "horizontal-middle": {
+        "vertical": {
+          "target": 809,
+          "offset": 809,
+          "extent": 809,
+          "gutter": 0,
+          "scrollbarWidth": "none",
+          "scrollbarDisplay": "none",
+          "runtimeIndicator": false,
+          "thumbOpacity": null,
+          "customBar": true
+        },
+        "horizontal": {
+          "target": 913,
+          "offset": 913,
+          "extent": 1826,
+          "gutter": 0,
+          "scrollbarWidth": "none",
+          "scrollbarDisplay": "none",
+          "runtimeIndicator": false,
+          "thumbOpacity": null,
+          "customBar": true
+        },
+        "customizer": {
+          "target": 0,
+          "offset": 0,
+          "extent": 482,
+          "gutter": 0,
+          "scrollbarWidth": "none",
+          "scrollbarDisplay": "none",
+          "runtimeIndicator": false,
+          "thumbOpacity": null,
+          "customBar": false
+        },
+        "viewportDiff": {
+          "meanRgbDifference": 5.185,
+          "comparedPixels": 1440000,
+          "samePixels": false
+        }
+      },
+      "horizontal-end": {
+        "vertical": {
+          "target": 809,
+          "offset": 809,
+          "extent": 809,
+          "gutter": 0,
+          "scrollbarWidth": "none",
+          "scrollbarDisplay": "none",
+          "runtimeIndicator": false,
+          "thumbOpacity": null,
+          "customBar": true
+        },
+        "horizontal": {
+          "target": 1826,
+          "offset": 1826,
+          "extent": 1826,
+          "gutter": 0,
+          "scrollbarWidth": "none",
+          "scrollbarDisplay": "none",
+          "runtimeIndicator": false,
+          "thumbOpacity": null,
+          "customBar": true
+        },
+        "customizer": {
+          "target": 0,
+          "offset": 0,
+          "extent": 482,
+          "gutter": 0,
+          "scrollbarWidth": "none",
+          "scrollbarDisplay": "none",
+          "runtimeIndicator": false,
+          "thumbOpacity": null,
+          "customBar": false
+        },
+        "viewportDiff": {
+          "meanRgbDifference": 4.837,
+          "comparedPixels": 1440000,
+          "samePixels": false
+        }
+      },
+      "customizer-end": {
+        "vertical": {
+          "target": 0,
+          "offset": 0,
+          "extent": 809,
+          "gutter": 0,
+          "scrollbarWidth": "none",
+          "scrollbarDisplay": "none",
+          "runtimeIndicator": false,
+          "thumbOpacity": null,
+          "customBar": false
+        },
+        "horizontal": {
+          "target": 0,
+          "offset": 0,
+          "extent": 1826,
+          "gutter": 0,
+          "scrollbarWidth": "none",
+          "scrollbarDisplay": "none",
+          "runtimeIndicator": false,
+          "thumbOpacity": null,
+          "customBar": false
+        },
+        "customizer": {
+          "target": 482,
+          "offset": 482,
+          "extent": 482,
+          "gutter": 0,
+          "scrollbarWidth": "none",
+          "scrollbarDisplay": "none",
+          "runtimeIndicator": false,
+          "thumbOpacity": null,
+          "customBar": false
+        },
+        "viewportDiff": {
+          "meanRgbDifference": 18.907,
+          "comparedPixels": 1440000,
+          "samePixels": false
+        }
+      }
+    },
+    "preview-01/desktop-dark": {
+      "top": {
+        "vertical": {
+          "target": 0,
+          "offset": 0,
+          "extent": 1470,
+          "gutter": 0,
+          "scrollbarWidth": "none",
+          "scrollbarDisplay": "none",
+          "runtimeIndicator": false,
+          "thumbOpacity": null,
+          "customBar": false
+        },
+        "horizontal": {
+          "target": 0,
+          "offset": 0,
+          "extent": 1826,
+          "gutter": 0,
+          "scrollbarWidth": "none",
+          "scrollbarDisplay": "none",
+          "runtimeIndicator": false,
+          "thumbOpacity": null,
+          "customBar": false
+        },
+        "customizer": {
+          "target": 0,
+          "offset": 0,
+          "extent": 482,
+          "gutter": 0,
+          "scrollbarWidth": "none",
+          "scrollbarDisplay": "none",
+          "runtimeIndicator": false,
+          "thumbOpacity": null,
+          "customBar": false
+        },
+        "viewportDiff": {
+          "meanRgbDifference": 6.281,
+          "comparedPixels": 1440000,
+          "samePixels": false
+        }
+      },
+      "vertical-middle": {
+        "vertical": {
+          "target": 735,
+          "offset": 735,
+          "extent": 1470,
+          "gutter": 0,
+          "scrollbarWidth": "none",
+          "scrollbarDisplay": "none",
+          "runtimeIndicator": false,
+          "thumbOpacity": null,
+          "customBar": false
+        },
+        "horizontal": {
+          "target": 0,
+          "offset": 0,
+          "extent": 1826,
+          "gutter": 0,
+          "scrollbarWidth": "none",
+          "scrollbarDisplay": "none",
+          "runtimeIndicator": false,
+          "thumbOpacity": null,
+          "customBar": false
+        },
+        "customizer": {
+          "target": 0,
+          "offset": 0,
+          "extent": 482,
+          "gutter": 0,
+          "scrollbarWidth": "none",
+          "scrollbarDisplay": "none",
+          "runtimeIndicator": false,
+          "thumbOpacity": null,
+          "customBar": false
+        },
+        "viewportDiff": {
+          "meanRgbDifference": 6.682,
+          "comparedPixels": 1440000,
+          "samePixels": false
+        }
+      },
+      "bottom": {
+        "vertical": {
+          "target": 1470,
+          "offset": 1470,
+          "extent": 1470,
+          "gutter": 0,
+          "scrollbarWidth": "none",
+          "scrollbarDisplay": "none",
+          "runtimeIndicator": false,
+          "thumbOpacity": null,
+          "customBar": true
+        },
+        "horizontal": {
+          "target": 0,
+          "offset": 0,
+          "extent": 1826,
+          "gutter": 0,
+          "scrollbarWidth": "none",
+          "scrollbarDisplay": "none",
+          "runtimeIndicator": false,
+          "thumbOpacity": null,
+          "customBar": true
+        },
+        "customizer": {
+          "target": 0,
+          "offset": 0,
+          "extent": 482,
+          "gutter": 0,
+          "scrollbarWidth": "none",
+          "scrollbarDisplay": "none",
+          "runtimeIndicator": false,
+          "thumbOpacity": null,
+          "customBar": false
+        },
+        "viewportDiff": {
+          "meanRgbDifference": 6.095,
+          "comparedPixels": 1440000,
+          "samePixels": false
+        }
+      },
+      "horizontal-middle": {
+        "vertical": {
+          "target": 1470,
+          "offset": 1470,
+          "extent": 1470,
+          "gutter": 0,
+          "scrollbarWidth": "none",
+          "scrollbarDisplay": "none",
+          "runtimeIndicator": false,
+          "thumbOpacity": null,
+          "customBar": true
+        },
+        "horizontal": {
+          "target": 913,
+          "offset": 913,
+          "extent": 1826,
+          "gutter": 0,
+          "scrollbarWidth": "none",
+          "scrollbarDisplay": "none",
+          "runtimeIndicator": false,
+          "thumbOpacity": null,
+          "customBar": true
+        },
+        "customizer": {
+          "target": 0,
+          "offset": 0,
+          "extent": 482,
+          "gutter": 0,
+          "scrollbarWidth": "none",
+          "scrollbarDisplay": "none",
+          "runtimeIndicator": false,
+          "thumbOpacity": null,
+          "customBar": false
+        },
+        "viewportDiff": {
+          "meanRgbDifference": 3.722,
+          "comparedPixels": 1440000,
+          "samePixels": false
+        }
+      },
+      "horizontal-end": {
+        "vertical": {
+          "target": 1470,
+          "offset": 1470,
+          "extent": 1470,
+          "gutter": 0,
+          "scrollbarWidth": "none",
+          "scrollbarDisplay": "none",
+          "runtimeIndicator": false,
+          "thumbOpacity": null,
+          "customBar": true
+        },
+        "horizontal": {
+          "target": 1826,
+          "offset": 1826,
+          "extent": 1826,
+          "gutter": 0,
+          "scrollbarWidth": "none",
+          "scrollbarDisplay": "none",
+          "runtimeIndicator": false,
+          "thumbOpacity": null,
+          "customBar": true
+        },
+        "customizer": {
+          "target": 0,
+          "offset": 0,
+          "extent": 482,
+          "gutter": 0,
+          "scrollbarWidth": "none",
+          "scrollbarDisplay": "none",
+          "runtimeIndicator": false,
+          "thumbOpacity": null,
+          "customBar": false
+        },
+        "viewportDiff": {
+          "meanRgbDifference": 4.206,
+          "comparedPixels": 1440000,
+          "samePixels": false
+        }
+      },
+      "customizer-end": {
+        "vertical": {
+          "target": 0,
+          "offset": 0,
+          "extent": 1470,
+          "gutter": 0,
+          "scrollbarWidth": "none",
+          "scrollbarDisplay": "none",
+          "runtimeIndicator": false,
+          "thumbOpacity": null,
+          "customBar": false
+        },
+        "horizontal": {
+          "target": 0,
+          "offset": 0,
+          "extent": 1826,
+          "gutter": 0,
+          "scrollbarWidth": "none",
+          "scrollbarDisplay": "none",
+          "runtimeIndicator": false,
+          "thumbOpacity": null,
+          "customBar": false
+        },
+        "customizer": {
+          "target": 482,
+          "offset": 482,
+          "extent": 482,
+          "gutter": 0,
+          "scrollbarWidth": "none",
+          "scrollbarDisplay": "none",
+          "runtimeIndicator": false,
+          "thumbOpacity": null,
+          "customBar": false
+        },
+        "viewportDiff": {
+          "meanRgbDifference": 7.508,
+          "comparedPixels": 1440000,
+          "samePixels": false
+        }
+      }
+    },
+    "preview-02/desktop-dark": {
+      "top": {
+        "vertical": {
+          "target": 0,
+          "offset": 0,
+          "extent": 809,
+          "gutter": 0,
+          "scrollbarWidth": "none",
+          "scrollbarDisplay": "none",
+          "runtimeIndicator": false,
+          "thumbOpacity": null,
+          "customBar": false
+        },
+        "horizontal": {
+          "target": 0,
+          "offset": 0,
+          "extent": 1826,
+          "gutter": 0,
+          "scrollbarWidth": "none",
+          "scrollbarDisplay": "none",
+          "runtimeIndicator": false,
+          "thumbOpacity": null,
+          "customBar": false
+        },
+        "customizer": {
+          "target": 0,
+          "offset": 0,
+          "extent": 482,
+          "gutter": 0,
+          "scrollbarWidth": "none",
+          "scrollbarDisplay": "none",
+          "runtimeIndicator": false,
+          "thumbOpacity": null,
+          "customBar": false
+        },
+        "viewportDiff": {
+          "meanRgbDifference": 9.216,
+          "comparedPixels": 1440000,
+          "samePixels": false
+        }
+      },
+      "vertical-middle": {
+        "vertical": {
+          "target": 405,
+          "offset": 405,
+          "extent": 809,
+          "gutter": 0,
+          "scrollbarWidth": "none",
+          "scrollbarDisplay": "none",
+          "runtimeIndicator": false,
+          "thumbOpacity": null,
+          "customBar": false
+        },
+        "horizontal": {
+          "target": 0,
+          "offset": 0,
+          "extent": 1826,
+          "gutter": 0,
+          "scrollbarWidth": "none",
+          "scrollbarDisplay": "none",
+          "runtimeIndicator": false,
+          "thumbOpacity": null,
+          "customBar": false
+        },
+        "customizer": {
+          "target": 0,
+          "offset": 0,
+          "extent": 482,
+          "gutter": 0,
+          "scrollbarWidth": "none",
+          "scrollbarDisplay": "none",
+          "runtimeIndicator": false,
+          "thumbOpacity": null,
+          "customBar": false
+        },
+        "viewportDiff": {
+          "meanRgbDifference": 8.258,
+          "comparedPixels": 1440000,
+          "samePixels": false
+        }
+      },
+      "bottom": {
+        "vertical": {
+          "target": 809,
+          "offset": 809,
+          "extent": 809,
+          "gutter": 0,
+          "scrollbarWidth": "none",
+          "scrollbarDisplay": "none",
+          "runtimeIndicator": false,
+          "thumbOpacity": null,
+          "customBar": true
+        },
+        "horizontal": {
+          "target": 0,
+          "offset": 0,
+          "extent": 1826,
+          "gutter": 0,
+          "scrollbarWidth": "none",
+          "scrollbarDisplay": "none",
+          "runtimeIndicator": false,
+          "thumbOpacity": null,
+          "customBar": true
+        },
+        "customizer": {
+          "target": 0,
+          "offset": 0,
+          "extent": 482,
+          "gutter": 0,
+          "scrollbarWidth": "none",
+          "scrollbarDisplay": "none",
+          "runtimeIndicator": false,
+          "thumbOpacity": null,
+          "customBar": false
+        },
+        "viewportDiff": {
+          "meanRgbDifference": 8.523,
+          "comparedPixels": 1440000,
+          "samePixels": false
+        }
+      },
+      "horizontal-middle": {
+        "vertical": {
+          "target": 809,
+          "offset": 809,
+          "extent": 809,
+          "gutter": 0,
+          "scrollbarWidth": "none",
+          "scrollbarDisplay": "none",
+          "runtimeIndicator": false,
+          "thumbOpacity": null,
+          "customBar": true
+        },
+        "horizontal": {
+          "target": 913,
+          "offset": 913,
+          "extent": 1826,
+          "gutter": 0,
+          "scrollbarWidth": "none",
+          "scrollbarDisplay": "none",
+          "runtimeIndicator": false,
+          "thumbOpacity": null,
+          "customBar": true
+        },
+        "customizer": {
+          "target": 0,
+          "offset": 0,
+          "extent": 482,
+          "gutter": 0,
+          "scrollbarWidth": "none",
+          "scrollbarDisplay": "none",
+          "runtimeIndicator": false,
+          "thumbOpacity": null,
+          "customBar": false
+        },
+        "viewportDiff": {
+          "meanRgbDifference": 5.312,
+          "comparedPixels": 1440000,
+          "samePixels": false
+        }
+      },
+      "horizontal-end": {
+        "vertical": {
+          "target": 809,
+          "offset": 809,
+          "extent": 809,
+          "gutter": 0,
+          "scrollbarWidth": "none",
+          "scrollbarDisplay": "none",
+          "runtimeIndicator": false,
+          "thumbOpacity": null,
+          "customBar": true
+        },
+        "horizontal": {
+          "target": 1826,
+          "offset": 1826,
+          "extent": 1826,
+          "gutter": 0,
+          "scrollbarWidth": "none",
+          "scrollbarDisplay": "none",
+          "runtimeIndicator": false,
+          "thumbOpacity": null,
+          "customBar": true
+        },
+        "customizer": {
+          "target": 0,
+          "offset": 0,
+          "extent": 482,
+          "gutter": 0,
+          "scrollbarWidth": "none",
+          "scrollbarDisplay": "none",
+          "runtimeIndicator": false,
+          "thumbOpacity": null,
+          "customBar": false
+        },
+        "viewportDiff": {
+          "meanRgbDifference": 4.894,
+          "comparedPixels": 1440000,
+          "samePixels": false
+        }
+      },
+      "customizer-end": {
+        "vertical": {
+          "target": 0,
+          "offset": 0,
+          "extent": 809,
+          "gutter": 0,
+          "scrollbarWidth": "none",
+          "scrollbarDisplay": "none",
+          "runtimeIndicator": false,
+          "thumbOpacity": null,
+          "customBar": false
+        },
+        "horizontal": {
+          "target": 0,
+          "offset": 0,
+          "extent": 1826,
+          "gutter": 0,
+          "scrollbarWidth": "none",
+          "scrollbarDisplay": "none",
+          "runtimeIndicator": false,
+          "thumbOpacity": null,
+          "customBar": false
+        },
+        "customizer": {
+          "target": 482,
+          "offset": 482,
+          "extent": 482,
+          "gutter": 0,
+          "scrollbarWidth": "none",
+          "scrollbarDisplay": "none",
+          "runtimeIndicator": false,
+          "thumbOpacity": null,
+          "customBar": false
+        },
+        "viewportDiff": {
+          "meanRgbDifference": 10.459,
+          "comparedPixels": 1440000,
+          "samePixels": false
+        }
+      }
+    },
+    "preview-01/phone-light": {
+      "top": {
+        "vertical": {
+          "target": 0,
+          "offset": 0,
+          "extent": 1687,
+          "gutter": 0,
+          "scrollbarWidth": "none",
+          "scrollbarDisplay": "none",
+          "runtimeIndicator": false,
+          "thumbOpacity": null,
+          "customBar": false
+        },
+        "horizontal": {
+          "target": 0,
+          "offset": 0,
+          "extent": 2044,
+          "gutter": 0,
+          "scrollbarWidth": "none",
+          "scrollbarDisplay": "none",
+          "runtimeIndicator": false,
+          "thumbOpacity": null,
+          "customBar": false
+        },
+        "customizer": {
+          "target": 0,
+          "offset": 0,
+          "extent": 2168,
+          "gutter": 0,
+          "scrollbarWidth": "none",
+          "scrollbarDisplay": "none",
+          "runtimeIndicator": false,
+          "thumbOpacity": null,
+          "customBar": false
+        },
+        "viewportDiff": {
+          "meanRgbDifference": 9.22,
+          "comparedPixels": 329160,
+          "samePixels": false
+        }
+      },
+      "vertical-middle": {
+        "vertical": {
+          "target": 844,
+          "offset": 844,
+          "extent": 1687,
+          "gutter": 0,
+          "scrollbarWidth": "none",
+          "scrollbarDisplay": "none",
+          "runtimeIndicator": false,
+          "thumbOpacity": null,
+          "customBar": false
+        },
+        "horizontal": {
+          "target": 0,
+          "offset": 0,
+          "extent": 2044,
+          "gutter": 0,
+          "scrollbarWidth": "none",
+          "scrollbarDisplay": "none",
+          "runtimeIndicator": false,
+          "thumbOpacity": null,
+          "customBar": false
+        },
+        "customizer": {
+          "target": 0,
+          "offset": 0,
+          "extent": 2168,
+          "gutter": 0,
+          "scrollbarWidth": "none",
+          "scrollbarDisplay": "none",
+          "runtimeIndicator": false,
+          "thumbOpacity": null,
+          "customBar": false
+        },
+        "viewportDiff": {
+          "meanRgbDifference": 14.207,
+          "comparedPixels": 329160,
+          "samePixels": false
+        }
+      },
+      "bottom": {
+        "vertical": {
+          "target": 1687,
+          "offset": 1687,
+          "extent": 1687,
+          "gutter": 0,
+          "scrollbarWidth": "none",
+          "scrollbarDisplay": "none",
+          "runtimeIndicator": false,
+          "thumbOpacity": null,
+          "customBar": false
+        },
+        "horizontal": {
+          "target": 0,
+          "offset": 0,
+          "extent": 2044,
+          "gutter": 0,
+          "scrollbarWidth": "none",
+          "scrollbarDisplay": "none",
+          "runtimeIndicator": false,
+          "thumbOpacity": null,
+          "customBar": false
+        },
+        "customizer": {
+          "target": 0,
+          "offset": 0,
+          "extent": 2168,
+          "gutter": 0,
+          "scrollbarWidth": "none",
+          "scrollbarDisplay": "none",
+          "runtimeIndicator": false,
+          "thumbOpacity": null,
+          "customBar": false
+        },
+        "viewportDiff": {
+          "meanRgbDifference": 11.087,
+          "comparedPixels": 329160,
+          "samePixels": false
+        }
+      },
+      "horizontal-middle": {
+        "vertical": {
+          "target": 1687,
+          "offset": 1687,
+          "extent": 1687,
+          "gutter": 0,
+          "scrollbarWidth": "none",
+          "scrollbarDisplay": "none",
+          "runtimeIndicator": false,
+          "thumbOpacity": null,
+          "customBar": false
+        },
+        "horizontal": {
+          "target": 1022,
+          "offset": 1022,
+          "extent": 2044,
+          "gutter": 0,
+          "scrollbarWidth": "none",
+          "scrollbarDisplay": "none",
+          "runtimeIndicator": false,
+          "thumbOpacity": null,
+          "customBar": false
+        },
+        "customizer": {
+          "target": 0,
+          "offset": 0,
+          "extent": 2168,
+          "gutter": 0,
+          "scrollbarWidth": "none",
+          "scrollbarDisplay": "none",
+          "runtimeIndicator": false,
+          "thumbOpacity": null,
+          "customBar": false
+        },
+        "viewportDiff": {
+          "meanRgbDifference": 7.024,
+          "comparedPixels": 329160,
+          "samePixels": false
+        }
+      },
+      "horizontal-end": {
+        "vertical": {
+          "target": 1687,
+          "offset": 1687,
+          "extent": 1687,
+          "gutter": 0,
+          "scrollbarWidth": "none",
+          "scrollbarDisplay": "none",
+          "runtimeIndicator": false,
+          "thumbOpacity": null,
+          "customBar": false
+        },
+        "horizontal": {
+          "target": 2044,
+          "offset": 2044,
+          "extent": 2044,
+          "gutter": 0,
+          "scrollbarWidth": "none",
+          "scrollbarDisplay": "none",
+          "runtimeIndicator": false,
+          "thumbOpacity": null,
+          "customBar": false
+        },
+        "customizer": {
+          "target": 0,
+          "offset": 0,
+          "extent": 2168,
+          "gutter": 0,
+          "scrollbarWidth": "none",
+          "scrollbarDisplay": "none",
+          "runtimeIndicator": false,
+          "thumbOpacity": null,
+          "customBar": false
+        },
+        "viewportDiff": {
+          "meanRgbDifference": 7.81,
+          "comparedPixels": 329160,
+          "samePixels": false
+        }
+      },
+      "customizer-end": {
+        "vertical": {
+          "target": 0,
+          "offset": 0,
+          "extent": 1687,
+          "gutter": 0,
+          "scrollbarWidth": "none",
+          "scrollbarDisplay": "none",
+          "runtimeIndicator": false,
+          "thumbOpacity": null,
+          "customBar": false
+        },
+        "horizontal": {
+          "target": 0,
+          "offset": 0,
+          "extent": 2044,
+          "gutter": 0,
+          "scrollbarWidth": "none",
+          "scrollbarDisplay": "none",
+          "runtimeIndicator": false,
+          "thumbOpacity": null,
+          "customBar": false
+        },
+        "customizer": {
+          "target": 2168,
+          "offset": 2168,
+          "extent": 2168,
+          "gutter": 0,
+          "scrollbarWidth": "none",
+          "scrollbarDisplay": "none",
+          "runtimeIndicator": false,
+          "thumbOpacity": null,
+          "customBar": false
+        },
+        "viewportDiff": {
+          "meanRgbDifference": 11.101,
+          "comparedPixels": 329160,
+          "samePixels": false
+        }
+      }
+    },
+    "preview-02/phone-light": {
+      "top": {
+        "vertical": {
+          "target": 0,
+          "offset": 0,
+          "extent": 1374,
+          "gutter": 0,
+          "scrollbarWidth": "none",
+          "scrollbarDisplay": "none",
+          "runtimeIndicator": false,
+          "thumbOpacity": null,
+          "customBar": false
+        },
+        "horizontal": {
+          "target": 0,
+          "offset": 0,
+          "extent": 2044,
+          "gutter": 0,
+          "scrollbarWidth": "none",
+          "scrollbarDisplay": "none",
+          "runtimeIndicator": false,
+          "thumbOpacity": null,
+          "customBar": false
+        },
+        "customizer": {
+          "target": 0,
+          "offset": 0,
+          "extent": 2168,
+          "gutter": 0,
+          "scrollbarWidth": "none",
+          "scrollbarDisplay": "none",
+          "runtimeIndicator": false,
+          "thumbOpacity": null,
+          "customBar": false
+        },
+        "viewportDiff": {
+          "meanRgbDifference": 11.53,
+          "comparedPixels": 329160,
+          "samePixels": false
+        }
+      },
+      "vertical-middle": {
+        "vertical": {
+          "target": 687,
+          "offset": 687,
+          "extent": 1374,
+          "gutter": 0,
+          "scrollbarWidth": "none",
+          "scrollbarDisplay": "none",
+          "runtimeIndicator": false,
+          "thumbOpacity": null,
+          "customBar": false
+        },
+        "horizontal": {
+          "target": 0,
+          "offset": 0,
+          "extent": 2044,
+          "gutter": 0,
+          "scrollbarWidth": "none",
+          "scrollbarDisplay": "none",
+          "runtimeIndicator": false,
+          "thumbOpacity": null,
+          "customBar": false
+        },
+        "customizer": {
+          "target": 0,
+          "offset": 0,
+          "extent": 2168,
+          "gutter": 0,
+          "scrollbarWidth": "none",
+          "scrollbarDisplay": "none",
+          "runtimeIndicator": false,
+          "thumbOpacity": null,
+          "customBar": false
+        },
+        "viewportDiff": {
+          "meanRgbDifference": 8.555,
+          "comparedPixels": 329160,
+          "samePixels": false
+        }
+      },
+      "bottom": {
+        "vertical": {
+          "target": 1374,
+          "offset": 1374,
+          "extent": 1374,
+          "gutter": 0,
+          "scrollbarWidth": "none",
+          "scrollbarDisplay": "none",
+          "runtimeIndicator": false,
+          "thumbOpacity": null,
+          "customBar": false
+        },
+        "horizontal": {
+          "target": 0,
+          "offset": 0,
+          "extent": 2044,
+          "gutter": 0,
+          "scrollbarWidth": "none",
+          "scrollbarDisplay": "none",
+          "runtimeIndicator": false,
+          "thumbOpacity": null,
+          "customBar": false
+        },
+        "customizer": {
+          "target": 0,
+          "offset": 0,
+          "extent": 2168,
+          "gutter": 0,
+          "scrollbarWidth": "none",
+          "scrollbarDisplay": "none",
+          "runtimeIndicator": false,
+          "thumbOpacity": null,
+          "customBar": false
+        },
+        "viewportDiff": {
+          "meanRgbDifference": 11.042,
+          "comparedPixels": 329160,
+          "samePixels": false
+        }
+      },
+      "horizontal-middle": {
+        "vertical": {
+          "target": 1374,
+          "offset": 1374,
+          "extent": 1374,
+          "gutter": 0,
+          "scrollbarWidth": "none",
+          "scrollbarDisplay": "none",
+          "runtimeIndicator": false,
+          "thumbOpacity": null,
+          "customBar": false
+        },
+        "horizontal": {
+          "target": 1022,
+          "offset": 1022,
+          "extent": 2044,
+          "gutter": 0,
+          "scrollbarWidth": "none",
+          "scrollbarDisplay": "none",
+          "runtimeIndicator": false,
+          "thumbOpacity": null,
+          "customBar": false
+        },
+        "customizer": {
+          "target": 0,
+          "offset": 0,
+          "extent": 2168,
+          "gutter": 0,
+          "scrollbarWidth": "none",
+          "scrollbarDisplay": "none",
+          "runtimeIndicator": false,
+          "thumbOpacity": null,
+          "customBar": false
+        },
+        "viewportDiff": {
+          "meanRgbDifference": 6.001,
+          "comparedPixels": 329160,
+          "samePixels": false
+        }
+      },
+      "horizontal-end": {
+        "vertical": {
+          "target": 1374,
+          "offset": 1374,
+          "extent": 1374,
+          "gutter": 0,
+          "scrollbarWidth": "none",
+          "scrollbarDisplay": "none",
+          "runtimeIndicator": false,
+          "thumbOpacity": null,
+          "customBar": false
+        },
+        "horizontal": {
+          "target": 2044,
+          "offset": 2044,
+          "extent": 2044,
+          "gutter": 0,
+          "scrollbarWidth": "none",
+          "scrollbarDisplay": "none",
+          "runtimeIndicator": false,
+          "thumbOpacity": null,
+          "customBar": false
+        },
+        "customizer": {
+          "target": 0,
+          "offset": 0,
+          "extent": 2168,
+          "gutter": 0,
+          "scrollbarWidth": "none",
+          "scrollbarDisplay": "none",
+          "runtimeIndicator": false,
+          "thumbOpacity": null,
+          "customBar": false
+        },
+        "viewportDiff": {
+          "meanRgbDifference": 5.406,
+          "comparedPixels": 329160,
+          "samePixels": false
+        }
+      },
+      "customizer-end": {
+        "vertical": {
+          "target": 0,
+          "offset": 0,
+          "extent": 1374,
+          "gutter": 0,
+          "scrollbarWidth": "none",
+          "scrollbarDisplay": "none",
+          "runtimeIndicator": false,
+          "thumbOpacity": null,
+          "customBar": false
+        },
+        "horizontal": {
+          "target": 0,
+          "offset": 0,
+          "extent": 2044,
+          "gutter": 0,
+          "scrollbarWidth": "none",
+          "scrollbarDisplay": "none",
+          "runtimeIndicator": false,
+          "thumbOpacity": null,
+          "customBar": false
+        },
+        "customizer": {
+          "target": 2168,
+          "offset": 2168,
+          "extent": 2168,
+          "gutter": 0,
+          "scrollbarWidth": "none",
+          "scrollbarDisplay": "none",
+          "runtimeIndicator": false,
+          "thumbOpacity": null,
+          "customBar": false
+        },
+        "viewportDiff": {
+          "meanRgbDifference": 13.411,
+          "comparedPixels": 329160,
+          "samePixels": false
+        }
+      }
+    },
+    "preview-01/phone-dark": {
+      "top": {
+        "vertical": {
+          "target": 0,
+          "offset": 0,
+          "extent": 1687,
+          "gutter": 0,
+          "scrollbarWidth": "none",
+          "scrollbarDisplay": "none",
+          "runtimeIndicator": false,
+          "thumbOpacity": null,
+          "customBar": false
+        },
+        "horizontal": {
+          "target": 0,
+          "offset": 0,
+          "extent": 2044,
+          "gutter": 0,
+          "scrollbarWidth": "none",
+          "scrollbarDisplay": "none",
+          "runtimeIndicator": false,
+          "thumbOpacity": null,
+          "customBar": false
+        },
+        "customizer": {
+          "target": 0,
+          "offset": 0,
+          "extent": 2168,
+          "gutter": 0,
+          "scrollbarWidth": "none",
+          "scrollbarDisplay": "none",
+          "runtimeIndicator": false,
+          "thumbOpacity": null,
+          "customBar": false
+        },
+        "viewportDiff": {
+          "meanRgbDifference": 8.676,
+          "comparedPixels": 329160,
+          "samePixels": false
+        }
+      },
+      "vertical-middle": {
+        "vertical": {
+          "target": 844,
+          "offset": 844,
+          "extent": 1687,
+          "gutter": 0,
+          "scrollbarWidth": "none",
+          "scrollbarDisplay": "none",
+          "runtimeIndicator": false,
+          "thumbOpacity": null,
+          "customBar": false
+        },
+        "horizontal": {
+          "target": 0,
+          "offset": 0,
+          "extent": 2044,
+          "gutter": 0,
+          "scrollbarWidth": "none",
+          "scrollbarDisplay": "none",
+          "runtimeIndicator": false,
+          "thumbOpacity": null,
+          "customBar": false
+        },
+        "customizer": {
+          "target": 0,
+          "offset": 0,
+          "extent": 2168,
+          "gutter": 0,
+          "scrollbarWidth": "none",
+          "scrollbarDisplay": "none",
+          "runtimeIndicator": false,
+          "thumbOpacity": null,
+          "customBar": false
+        },
+        "viewportDiff": {
+          "meanRgbDifference": 14.093,
+          "comparedPixels": 329160,
+          "samePixels": false
+        }
+      },
+      "bottom": {
+        "vertical": {
+          "target": 1687,
+          "offset": 1687,
+          "extent": 1687,
+          "gutter": 0,
+          "scrollbarWidth": "none",
+          "scrollbarDisplay": "none",
+          "runtimeIndicator": false,
+          "thumbOpacity": null,
+          "customBar": false
+        },
+        "horizontal": {
+          "target": 0,
+          "offset": 0,
+          "extent": 2044,
+          "gutter": 0,
+          "scrollbarWidth": "none",
+          "scrollbarDisplay": "none",
+          "runtimeIndicator": false,
+          "thumbOpacity": null,
+          "customBar": false
+        },
+        "customizer": {
+          "target": 0,
+          "offset": 0,
+          "extent": 2168,
+          "gutter": 0,
+          "scrollbarWidth": "none",
+          "scrollbarDisplay": "none",
+          "runtimeIndicator": false,
+          "thumbOpacity": null,
+          "customBar": false
+        },
+        "viewportDiff": {
+          "meanRgbDifference": 10.696,
+          "comparedPixels": 329160,
+          "samePixels": false
+        }
+      },
+      "horizontal-middle": {
+        "vertical": {
+          "target": 1687,
+          "offset": 1687,
+          "extent": 1687,
+          "gutter": 0,
+          "scrollbarWidth": "none",
+          "scrollbarDisplay": "none",
+          "runtimeIndicator": false,
+          "thumbOpacity": null,
+          "customBar": false
+        },
+        "horizontal": {
+          "target": 1022,
+          "offset": 1022,
+          "extent": 2044,
+          "gutter": 0,
+          "scrollbarWidth": "none",
+          "scrollbarDisplay": "none",
+          "runtimeIndicator": false,
+          "thumbOpacity": null,
+          "customBar": false
+        },
+        "customizer": {
+          "target": 0,
+          "offset": 0,
+          "extent": 2168,
+          "gutter": 0,
+          "scrollbarWidth": "none",
+          "scrollbarDisplay": "none",
+          "runtimeIndicator": false,
+          "thumbOpacity": null,
+          "customBar": false
+        },
+        "viewportDiff": {
+          "meanRgbDifference": 6.825,
+          "comparedPixels": 329160,
+          "samePixels": false
+        }
+      },
+      "horizontal-end": {
+        "vertical": {
+          "target": 1687,
+          "offset": 1687,
+          "extent": 1687,
+          "gutter": 0,
+          "scrollbarWidth": "none",
+          "scrollbarDisplay": "none",
+          "runtimeIndicator": false,
+          "thumbOpacity": null,
+          "customBar": false
+        },
+        "horizontal": {
+          "target": 2044,
+          "offset": 2044,
+          "extent": 2044,
+          "gutter": 0,
+          "scrollbarWidth": "none",
+          "scrollbarDisplay": "none",
+          "runtimeIndicator": false,
+          "thumbOpacity": null,
+          "customBar": false
+        },
+        "customizer": {
+          "target": 0,
+          "offset": 0,
+          "extent": 2168,
+          "gutter": 0,
+          "scrollbarWidth": "none",
+          "scrollbarDisplay": "none",
+          "runtimeIndicator": false,
+          "thumbOpacity": null,
+          "customBar": false
+        },
+        "viewportDiff": {
+          "meanRgbDifference": 7.541,
+          "comparedPixels": 329160,
+          "samePixels": false
+        }
+      },
+      "customizer-end": {
+        "vertical": {
+          "target": 0,
+          "offset": 0,
+          "extent": 1687,
+          "gutter": 0,
+          "scrollbarWidth": "none",
+          "scrollbarDisplay": "none",
+          "runtimeIndicator": false,
+          "thumbOpacity": null,
+          "customBar": false
+        },
+        "horizontal": {
+          "target": 0,
+          "offset": 0,
+          "extent": 2044,
+          "gutter": 0,
+          "scrollbarWidth": "none",
+          "scrollbarDisplay": "none",
+          "runtimeIndicator": false,
+          "thumbOpacity": null,
+          "customBar": false
+        },
+        "customizer": {
+          "target": 2168,
+          "offset": 2168,
+          "extent": 2168,
+          "gutter": 0,
+          "scrollbarWidth": "none",
+          "scrollbarDisplay": "none",
+          "runtimeIndicator": false,
+          "thumbOpacity": null,
+          "customBar": false
+        },
+        "viewportDiff": {
+          "meanRgbDifference": 9.256,
+          "comparedPixels": 329160,
+          "samePixels": false
+        }
+      }
+    },
+    "preview-02/phone-dark": {
+      "top": {
+        "vertical": {
+          "target": 0,
+          "offset": 0,
+          "extent": 1374,
+          "gutter": 0,
+          "scrollbarWidth": "none",
+          "scrollbarDisplay": "none",
+          "runtimeIndicator": false,
+          "thumbOpacity": null,
+          "customBar": false
+        },
+        "horizontal": {
+          "target": 0,
+          "offset": 0,
+          "extent": 2044,
+          "gutter": 0,
+          "scrollbarWidth": "none",
+          "scrollbarDisplay": "none",
+          "runtimeIndicator": false,
+          "thumbOpacity": null,
+          "customBar": false
+        },
+        "customizer": {
+          "target": 0,
+          "offset": 0,
+          "extent": 2168,
+          "gutter": 0,
+          "scrollbarWidth": "none",
+          "scrollbarDisplay": "none",
+          "runtimeIndicator": false,
+          "thumbOpacity": null,
+          "customBar": false
+        },
+        "viewportDiff": {
+          "meanRgbDifference": 10.981,
+          "comparedPixels": 329160,
+          "samePixels": false
+        }
+      },
+      "vertical-middle": {
+        "vertical": {
+          "target": 687,
+          "offset": 687,
+          "extent": 1374,
+          "gutter": 0,
+          "scrollbarWidth": "none",
+          "scrollbarDisplay": "none",
+          "runtimeIndicator": false,
+          "thumbOpacity": null,
+          "customBar": false
+        },
+        "horizontal": {
+          "target": 0,
+          "offset": 0,
+          "extent": 2044,
+          "gutter": 0,
+          "scrollbarWidth": "none",
+          "scrollbarDisplay": "none",
+          "runtimeIndicator": false,
+          "thumbOpacity": null,
+          "customBar": false
+        },
+        "customizer": {
+          "target": 0,
+          "offset": 0,
+          "extent": 2168,
+          "gutter": 0,
+          "scrollbarWidth": "none",
+          "scrollbarDisplay": "none",
+          "runtimeIndicator": false,
+          "thumbOpacity": null,
+          "customBar": false
+        },
+        "viewportDiff": {
+          "meanRgbDifference": 8.364,
+          "comparedPixels": 329160,
+          "samePixels": false
+        }
+      },
+      "bottom": {
+        "vertical": {
+          "target": 1374,
+          "offset": 1374,
+          "extent": 1374,
+          "gutter": 0,
+          "scrollbarWidth": "none",
+          "scrollbarDisplay": "none",
+          "runtimeIndicator": false,
+          "thumbOpacity": null,
+          "customBar": false
+        },
+        "horizontal": {
+          "target": 0,
+          "offset": 0,
+          "extent": 2044,
+          "gutter": 0,
+          "scrollbarWidth": "none",
+          "scrollbarDisplay": "none",
+          "runtimeIndicator": false,
+          "thumbOpacity": null,
+          "customBar": false
+        },
+        "customizer": {
+          "target": 0,
+          "offset": 0,
+          "extent": 2168,
+          "gutter": 0,
+          "scrollbarWidth": "none",
+          "scrollbarDisplay": "none",
+          "runtimeIndicator": false,
+          "thumbOpacity": null,
+          "customBar": false
+        },
+        "viewportDiff": {
+          "meanRgbDifference": 10.687,
+          "comparedPixels": 329160,
+          "samePixels": false
+        }
+      },
+      "horizontal-middle": {
+        "vertical": {
+          "target": 1374,
+          "offset": 1374,
+          "extent": 1374,
+          "gutter": 0,
+          "scrollbarWidth": "none",
+          "scrollbarDisplay": "none",
+          "runtimeIndicator": false,
+          "thumbOpacity": null,
+          "customBar": false
+        },
+        "horizontal": {
+          "target": 1022,
+          "offset": 1022,
+          "extent": 2044,
+          "gutter": 0,
+          "scrollbarWidth": "none",
+          "scrollbarDisplay": "none",
+          "runtimeIndicator": false,
+          "thumbOpacity": null,
+          "customBar": false
+        },
+        "customizer": {
+          "target": 0,
+          "offset": 0,
+          "extent": 2168,
+          "gutter": 0,
+          "scrollbarWidth": "none",
+          "scrollbarDisplay": "none",
+          "runtimeIndicator": false,
+          "thumbOpacity": null,
+          "customBar": false
+        },
+        "viewportDiff": {
+          "meanRgbDifference": 5.865,
+          "comparedPixels": 329160,
+          "samePixels": false
+        }
+      },
+      "horizontal-end": {
+        "vertical": {
+          "target": 1374,
+          "offset": 1374,
+          "extent": 1374,
+          "gutter": 0,
+          "scrollbarWidth": "none",
+          "scrollbarDisplay": "none",
+          "runtimeIndicator": false,
+          "thumbOpacity": null,
+          "customBar": false
+        },
+        "horizontal": {
+          "target": 2044,
+          "offset": 2044,
+          "extent": 2044,
+          "gutter": 0,
+          "scrollbarWidth": "none",
+          "scrollbarDisplay": "none",
+          "runtimeIndicator": false,
+          "thumbOpacity": null,
+          "customBar": false
+        },
+        "customizer": {
+          "target": 0,
+          "offset": 0,
+          "extent": 2168,
+          "gutter": 0,
+          "scrollbarWidth": "none",
+          "scrollbarDisplay": "none",
+          "runtimeIndicator": false,
+          "thumbOpacity": null,
+          "customBar": false
+        },
+        "viewportDiff": {
+          "meanRgbDifference": 5.26,
+          "comparedPixels": 329160,
+          "samePixels": false
+        }
+      },
+      "customizer-end": {
+        "vertical": {
+          "target": 0,
+          "offset": 0,
+          "extent": 1374,
+          "gutter": 0,
+          "scrollbarWidth": "none",
+          "scrollbarDisplay": "none",
+          "runtimeIndicator": false,
+          "thumbOpacity": null,
+          "customBar": false
+        },
+        "horizontal": {
+          "target": 0,
+          "offset": 0,
+          "extent": 2044,
+          "gutter": 0,
+          "scrollbarWidth": "none",
+          "scrollbarDisplay": "none",
+          "runtimeIndicator": false,
+          "thumbOpacity": null,
+          "customBar": false
+        },
+        "customizer": {
+          "target": 2168,
+          "offset": 2168,
+          "extent": 2168,
+          "gutter": 0,
+          "scrollbarWidth": "none",
+          "scrollbarDisplay": "none",
+          "runtimeIndicator": false,
+          "thumbOpacity": null,
+          "customBar": false
+        },
+        "viewportDiff": {
+          "meanRgbDifference": 11.561,
+          "comparedPixels": 329160,
+          "samePixels": false
+        }
+      }
+    }
+  },
+  "chromium": "156.0.8078.80",
+  "rtlScrollbar": "passed"
+}

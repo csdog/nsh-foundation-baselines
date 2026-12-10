@@ -12,6 +12,8 @@
 
 截图文件名保留用例、视口和深浅色。
 
+[Web 页面专项基准 · Create、Blocks、Charts、Typeset](./web/page-review/Index.md)
+
 [动画基准](./animations/Index.md)
 
 [独立组件夹具 · Button](./fixtures/button/Index.md)

@@ -1,0 +1,16 @@
+{
+  "chromium": "156.0.8078.80",
+  "siteEntrySha256": "4394770bcaf4495f4e0a13830f62663bee07d284d7e3e6a8470751582939312f",
+  "referenceManifestSha256": "0a21f2ffe805e6c7f95f49293fd0cc01fb2bb1a13c68476cdd837d933357f624",
+  "deviceScaleFactor": 1,
+  "viewports": {
+    "desktop": [
+      1440,
+      1000
+    ],
+    "phone": [
+      390,
+      844
+    ]
+  }
+}

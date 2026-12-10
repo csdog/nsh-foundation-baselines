@@ -1,0 +1,542 @@
+{
+  "desktop-light": {
+    "area": {
+      "actual": [
+        1440,
+        3221
+      ],
+      "reference": [
+        1440,
+        3221
+      ],
+      "referenceCropOrigin": [
+        0,
+        0
+      ],
+      "overlap": [
+        1440,
+        3221
+      ],
+      "meanRgb": 1.6483
+    },
+    "bar": {
+      "actual": [
+        1440,
+        3221
+      ],
+      "reference": [
+        1440,
+        3221
+      ],
+      "referenceCropOrigin": [
+        0,
+        0
+      ],
+      "overlap": [
+        1440,
+        3221
+      ],
+      "meanRgb": 1.8471
+    },
+    "line": {
+      "actual": [
+        1440,
+        3221
+      ],
+      "reference": [
+        1440,
+        3221
+      ],
+      "referenceCropOrigin": [
+        0,
+        0
+      ],
+      "overlap": [
+        1440,
+        3221
+      ],
+      "meanRgb": 1.7503
+    },
+    "pie": {
+      "actual": [
+        1440,
+        2763
+      ],
+      "reference": [
+        1440,
+        2763
+      ],
+      "referenceCropOrigin": [
+        0,
+        0
+      ],
+      "overlap": [
+        1440,
+        2763
+      ],
+      "meanRgb": 1.7351
+    },
+    "radar": {
+      "actual": [
+        1440,
+        2763
+      ],
+      "reference": [
+        1440,
+        2763
+      ],
+      "referenceCropOrigin": [
+        0,
+        0
+      ],
+      "overlap": [
+        1440,
+        2763
+      ],
+      "meanRgb": 1.8348
+    },
+    "radial": {
+      "actual": [
+        1440,
+        2592
+      ],
+      "reference": [
+        1440,
+        2592
+      ],
+      "referenceCropOrigin": [
+        0,
+        0
+      ],
+      "overlap": [
+        1440,
+        2592
+      ],
+      "meanRgb": 1.6382
+    },
+    "tooltip": {
+      "actual": [
+        1440,
+        2677
+      ],
+      "reference": [
+        1440,
+        2677
+      ],
+      "referenceCropOrigin": [
+        0,
+        0
+      ],
+      "overlap": [
+        1440,
+        2677
+      ],
+      "meanRgb": 1.5055
+    }
+  },
+  "desktop-dark": {
+    "area": {
+      "actual": [
+        1440,
+        3221
+      ],
+      "reference": [
+        1440,
+        3221
+      ],
+      "referenceCropOrigin": [
+        0,
+        0
+      ],
+      "overlap": [
+        1440,
+        3221
+      ],
+      "meanRgb": 1.7891
+    },
+    "bar": {
+      "actual": [
+        1440,
+        3221
+      ],
+      "reference": [
+        1440,
+        3221
+      ],
+      "referenceCropOrigin": [
+        0,
+        0
+      ],
+      "overlap": [
+        1440,
+        3221
+      ],
+      "meanRgb": 1.9328
+    },
+    "line": {
+      "actual": [
+        1440,
+        3221
+      ],
+      "reference": [
+        1440,
+        3221
+      ],
+      "referenceCropOrigin": [
+        0,
+        0
+      ],
+      "overlap": [
+        1440,
+        3221
+      ],
+      "meanRgb": 1.8145
+    },
+    "pie": {
+      "actual": [
+        1440,
+        2763
+      ],
+      "reference": [
+        1440,
+        2763
+      ],
+      "referenceCropOrigin": [
+        0,
+        0
+      ],
+      "overlap": [
+        1440,
+        2763
+      ],
+      "meanRgb": 1.7464
+    },
+    "radar": {
+      "actual": [
+        1440,
+        2763
+      ],
+      "reference": [
+        1440,
+        2763
+      ],
+      "referenceCropOrigin": [
+        0,
+        0
+      ],
+      "overlap": [
+        1440,
+        2763
+      ],
+      "meanRgb": 1.9283
+    },
+    "radial": {
+      "actual": [
+        1440,
+        2592
+      ],
+      "reference": [
+        1440,
+        2592
+      ],
+      "referenceCropOrigin": [
+        0,
+        0
+      ],
+      "overlap": [
+        1440,
+        2592
+      ],
+      "meanRgb": 1.6172
+    },
+    "tooltip": {
+      "actual": [
+        1440,
+        2677
+      ],
+      "reference": [
+        1440,
+        2677
+      ],
+      "referenceCropOrigin": [
+        0,
+        0
+      ],
+      "overlap": [
+        1440,
+        2677
+      ],
+      "meanRgb": 1.6269
+    }
+  },
+  "phone-light": {
+    "area": {
+      "actual": [
+        390,
+        5918
+      ],
+      "reference": [
+        390,
+        5918
+      ],
+      "referenceCropOrigin": [
+        0,
+        0
+      ],
+      "overlap": [
+        390,
+        5918
+      ],
+      "meanRgb": 1.2632
+    },
+    "bar": {
+      "actual": [
+        390,
+        5918
+      ],
+      "reference": [
+        390,
+        5918
+      ],
+      "referenceCropOrigin": [
+        0,
+        0
+      ],
+      "overlap": [
+        390,
+        5918
+      ],
+      "meanRgb": 1.4453
+    },
+    "line": {
+      "actual": [
+        390,
+        5918
+      ],
+      "reference": [
+        390,
+        5918
+      ],
+      "referenceCropOrigin": [
+        0,
+        0
+      ],
+      "overlap": [
+        390,
+        5918
+      ],
+      "meanRgb": 1.3185
+    },
+    "pie": {
+      "actual": [
+        390,
+        6462
+      ],
+      "reference": [
+        390,
+        6462
+      ],
+      "referenceCropOrigin": [
+        0,
+        0
+      ],
+      "overlap": [
+        390,
+        6462
+      ],
+      "meanRgb": 1.3044
+    },
+    "radar": {
+      "actual": [
+        390,
+        7006
+      ],
+      "reference": [
+        390,
+        7006
+      ],
+      "referenceCropOrigin": [
+        0,
+        0
+      ],
+      "overlap": [
+        390,
+        7006
+      ],
+      "meanRgb": 1.5274
+    },
+    "radial": {
+      "actual": [
+        390,
+        3742
+      ],
+      "reference": [
+        390,
+        3742
+      ],
+      "referenceCropOrigin": [
+        0,
+        0
+      ],
+      "overlap": [
+        390,
+        3742
+      ],
+      "meanRgb": 1.9852
+    },
+    "tooltip": {
+      "actual": [
+        390,
+        5374
+      ],
+      "reference": [
+        390,
+        5374
+      ],
+      "referenceCropOrigin": [
+        0,
+        0
+      ],
+      "overlap": [
+        390,
+        5374
+      ],
+      "meanRgb": 1.372
+    }
+  },
+  "phone-dark": {
+    "area": {
+      "actual": [
+        390,
+        5918
+      ],
+      "reference": [
+        390,
+        5918
+      ],
+      "referenceCropOrigin": [
+        0,
+        0
+      ],
+      "overlap": [
+        390,
+        5918
+      ],
+      "meanRgb": 1.4442
+    },
+    "bar": {
+      "actual": [
+        390,
+        5918
+      ],
+      "reference": [
+        390,
+        5918
+      ],
+      "referenceCropOrigin": [
+        0,
+        0
+      ],
+      "overlap": [
+        390,
+        5918
+      ],
+      "meanRgb": 1.6389
+    },
+    "line": {
+      "actual": [
+        390,
+        5918
+      ],
+      "reference": [
+        390,
+        5918
+      ],
+      "referenceCropOrigin": [
+        0,
+        0
+      ],
+      "overlap": [
+        390,
+        5918
+      ],
+      "meanRgb": 1.4253
+    },
+    "pie": {
+      "actual": [
+        390,
+        6462
+      ],
+      "reference": [
+        390,
+        6462
+      ],
+      "referenceCropOrigin": [
+        0,
+        0
+      ],
+      "overlap": [
+        390,
+        6462
+      ],
+      "meanRgb": 1.357
+    },
+    "radar": {
+      "actual": [
+        390,
+        7006
+      ],
+      "reference": [
+        390,
+        7006
+      ],
+      "referenceCropOrigin": [
+        0,
+        0
+      ],
+      "overlap": [
+        390,
+        7006
+      ],
+      "meanRgb": 1.7222
+    },
+    "radial": {
+      "actual": [
+        390,
+        3742
+      ],
+      "reference": [
+        390,
+        3742
+      ],
+      "referenceCropOrigin": [
+        0,
+        0
+      ],
+      "overlap": [
+        390,
+        3742
+      ],
+      "meanRgb": 2.0407
+    },
+    "tooltip": {
+      "actual": [
+        390,
+        5374
+      ],
+      "reference": [
+        390,
+        5374
+      ],
+      "referenceCropOrigin": [
+        0,
+        0
+      ],
+      "overlap": [
+        390,
+        5374
+      ],
+      "meanRgb": 1.5392
+    }
+  }
+}

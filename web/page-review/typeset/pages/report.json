@@ -1,0 +1,222 @@
+{
+  "docs-desktop-light": {
+    "actual": [
+      1440,
+      1000
+    ],
+    "reference": [
+      1440,
+      1000
+    ],
+    "meanRgb": 4.1472
+  },
+  "docs-desktop-dark": {
+    "actual": [
+      1440,
+      1000
+    ],
+    "reference": [
+      1440,
+      1000
+    ],
+    "meanRgb": 4.3235
+  },
+  "docs-phone-light": {
+    "actual": [
+      390,
+      844
+    ],
+    "reference": [
+      390,
+      844
+    ],
+    "meanRgb": 2.3241
+  },
+  "docs-phone-dark": {
+    "actual": [
+      390,
+      844
+    ],
+    "reference": [
+      390,
+      844
+    ],
+    "meanRgb": 2.1513
+  },
+  "chat-desktop-light": {
+    "actual": [
+      1440,
+      1000
+    ],
+    "reference": [
+      1440,
+      1000
+    ],
+    "meanRgb": 4.2006
+  },
+  "chat-desktop-dark": {
+    "actual": [
+      1440,
+      1000
+    ],
+    "reference": [
+      1440,
+      1000
+    ],
+    "meanRgb": 3.9795
+  },
+  "chat-phone-light": {
+    "actual": [
+      390,
+      844
+    ],
+    "reference": [
+      390,
+      844
+    ],
+    "meanRgb": 4.0842
+  },
+  "chat-phone-dark": {
+    "actual": [
+      390,
+      844
+    ],
+    "reference": [
+      390,
+      844
+    ],
+    "meanRgb": 3.8541
+  },
+  "article-desktop-light": {
+    "actual": [
+      1440,
+      1000
+    ],
+    "reference": [
+      1440,
+      1000
+    ],
+    "meanRgb": 4.9016
+  },
+  "article-desktop-dark": {
+    "actual": [
+      1440,
+      1000
+    ],
+    "reference": [
+      1440,
+      1000
+    ],
+    "meanRgb": 4.575
+  },
+  "article-phone-light": {
+    "actual": [
+      390,
+      844
+    ],
+    "reference": [
+      390,
+      844
+    ],
+    "meanRgb": 1.7329
+  },
+  "article-phone-dark": {
+    "actual": [
+      390,
+      844
+    ],
+    "reference": [
+      390,
+      844
+    ],
+    "meanRgb": 1.5886
+  },
+  "changelog-desktop-light": {
+    "actual": [
+      1440,
+      1000
+    ],
+    "reference": [
+      1440,
+      1000
+    ],
+    "meanRgb": 4.0601
+  },
+  "changelog-desktop-dark": {
+    "actual": [
+      1440,
+      1000
+    ],
+    "reference": [
+      1440,
+      1000
+    ],
+    "meanRgb": 3.8448
+  },
+  "changelog-phone-light": {
+    "actual": [
+      390,
+      844
+    ],
+    "reference": [
+      390,
+      844
+    ],
+    "meanRgb": 2.4866
+  },
+  "changelog-phone-dark": {
+    "actual": [
+      390,
+      844
+    ],
+    "reference": [
+      390,
+      844
+    ],
+    "meanRgb": 2.3044
+  },
+  "notes-desktop-light": {
+    "actual": [
+      1440,
+      1000
+    ],
+    "reference": [
+      1440,
+      1000
+    ],
+    "meanRgb": 3.8977
+  },
+  "notes-desktop-dark": {
+    "actual": [
+      1440,
+      1000
+    ],
+    "reference": [
+      1440,
+      1000
+    ],
+    "meanRgb": 3.6986
+  },
+  "notes-phone-light": {
+    "actual": [
+      390,
+      844
+    ],
+    "reference": [
+      390,
+      844
+    ],
+    "meanRgb": 2.5644
+  },
+  "notes-phone-dark": {
+    "actual": [
+      390,
+      844
+    ],
+    "reference": [
+      390,
+      844
+    ],
+    "meanRgb": 2.4028
+  }
+}

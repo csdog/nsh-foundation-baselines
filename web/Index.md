@@ -1,5 +1,7 @@
 # Web 组件截图
 
+[Web 页面专项基准 · Create、Blocks、Charts、Typeset](./page-review/Index.md)
+
 [shadcn 上游组件索引](https://github.com/csdog/shadcn-baselines/blob/3d48a3317291a3d33ae3102542b3120973aad043/Index.md)
 
 | 序号 | 组件 | 本端截图 | shadcn 视觉基准 |
