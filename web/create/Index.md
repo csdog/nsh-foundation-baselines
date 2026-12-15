@@ -2,7 +2,7 @@
 
 [返回 Web 索引](../Index.md) · [参考与记录](https://github.com/csdog/shadcn-baselines/blob/3d48a3317291a3d33ae3102542b3120973aad043/create/Index.md)
 
-源代码 `77b7940ab8d5e73c94f0e0a13237a16a079e4e73`，Chromium 151.0.7922.34，DejaVu，UTC，1×。桌面和手机的深浅色截图均在两轮采集中逐像素一致。 [采集证据](https://github.com/csdog/nsh-foundation/actions/runs/48469779356)
+源代码 `ee6fcf6dd2d78e7ef01fa47da2e6ef882d253d64`，Chromium 151.0.7922.34，DejaVu，UTC，1×。预览框改用不占布局空间的描边。桌面和手机的深浅色截图均在两轮独立复拍中逐像素一致，并与 [PR #48 的 CI 截图](https://github.com/csdog/nsh-foundation/actions/runs/49439677444) 相同。此处记录 NSH 回归基准，四页的 shadcn 逐像素验收仍在进行。
 
 | 序号 | 变体 / 状态 | 视口 / 主题 | 本端截图 | shadcn 视觉基准 |
 | ---: | --- | --- | --- | --- |
