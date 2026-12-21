@@ -6,7 +6,7 @@
 
 | 序号 | 组件 | 本端截图 | shadcn 视觉基准 |
 | ---: | --- | --- | --- |
-| 1 | Accordion | [4 张](./accordion/Index.md) | [参考与记录](https://github.com/csdog/shadcn-baselines/blob/3d48a3317291a3d33ae3102542b3120973aad043/accordion/Index.md) |
+| 1 | Accordion | [12 张](./accordion/Index.md) | [参考与记录](https://github.com/csdog/shadcn-baselines/blob/3d48a3317291a3d33ae3102542b3120973aad043/accordion/Index.md) |
 | 2 | Alert | [4 张](./alert/Index.md) | [参考与记录](https://github.com/csdog/shadcn-baselines/blob/3d48a3317291a3d33ae3102542b3120973aad043/alert/Index.md) |
 | 3 | Alert Dialog | [4 张](./alert-dialog/Index.md) | [参考与记录](https://github.com/csdog/shadcn-baselines/blob/3d48a3317291a3d33ae3102542b3120973aad043/alert-dialog/Index.md) |
 | 4 | Aspect Ratio | [4 张](./aspect-ratio/Index.md) | [参考与记录](https://github.com/csdog/shadcn-baselines/blob/3d48a3317291a3d33ae3102542b3120973aad043/aspect-ratio/Index.md) |
@@ -15,22 +15,22 @@
 | 7 | Badge | [4 张](./badge/Index.md) | [参考与记录](https://github.com/csdog/shadcn-baselines/blob/3d48a3317291a3d33ae3102542b3120973aad043/badge/Index.md) |
 | 8 | Blocks | [4 张](./blocks/Index.md) | [参考与记录](https://github.com/csdog/shadcn-baselines/blob/3d48a3317291a3d33ae3102542b3120973aad043/blocks/Index.md) |
 | 9 | Breadcrumb | [4 张](./breadcrumb/Index.md) | [参考与记录](https://github.com/csdog/shadcn-baselines/blob/3d48a3317291a3d33ae3102542b3120973aad043/breadcrumb/Index.md) |
-| 10 | Bubble | [4 张](./bubble/Index.md) | [参考与记录](https://github.com/csdog/shadcn-baselines/blob/3d48a3317291a3d33ae3102542b3120973aad043/bubble/Index.md) |
+| 10 | Bubble | [12 张](./bubble/Index.md) | [参考与记录](https://github.com/csdog/shadcn-baselines/blob/3d48a3317291a3d33ae3102542b3120973aad043/bubble/Index.md) |
 | 11 | Button | [16 张](./button/Index.md) | [参考与记录](https://github.com/csdog/shadcn-baselines/blob/3d48a3317291a3d33ae3102542b3120973aad043/button/Index.md) |
 | 12 | Button Group | [4 张](./button-group/Index.md) | [参考与记录](https://github.com/csdog/shadcn-baselines/blob/3d48a3317291a3d33ae3102542b3120973aad043/button-group/Index.md) |
 | 13 | Calendar | [4 张](./calendar/Index.md) | [参考与记录](https://github.com/csdog/shadcn-baselines/blob/3d48a3317291a3d33ae3102542b3120973aad043/calendar/Index.md) |
 | 14 | Card | [4 张](./card/Index.md) | [参考与记录](https://github.com/csdog/shadcn-baselines/blob/3d48a3317291a3d33ae3102542b3120973aad043/card/Index.md) |
-| 15 | Carousel | [20 张](./carousel/Index.md) | [参考与记录](https://github.com/csdog/shadcn-baselines/blob/3d48a3317291a3d33ae3102542b3120973aad043/carousel/Index.md) |
+| 15 | Carousel | [32 张](./carousel/Index.md) | [参考与记录](https://github.com/csdog/shadcn-baselines/blob/3d48a3317291a3d33ae3102542b3120973aad043/carousel/Index.md) |
 | 16 | Chart | [4 张](./chart/Index.md) | [参考与记录](https://github.com/csdog/shadcn-baselines/blob/3d48a3317291a3d33ae3102542b3120973aad043/chart/Index.md) |
 | 17 | Checkbox | [4 张](./checkbox/Index.md) | [参考与记录](https://github.com/csdog/shadcn-baselines/blob/3d48a3317291a3d33ae3102542b3120973aad043/checkbox/Index.md) |
 | 18 | Code Block | [4 张](./code-block/Index.md) | [参考与记录](https://github.com/csdog/shadcn-baselines/blob/3d48a3317291a3d33ae3102542b3120973aad043/code-block/Index.md) |
-| 19 | Collapsible | [4 张](./collapsible/Index.md) | [参考与记录](https://github.com/csdog/shadcn-baselines/blob/3d48a3317291a3d33ae3102542b3120973aad043/collapsible/Index.md) |
+| 19 | Collapsible | [12 张](./collapsible/Index.md) | [参考与记录](https://github.com/csdog/shadcn-baselines/blob/3d48a3317291a3d33ae3102542b3120973aad043/collapsible/Index.md) |
 | 20 | Combobox | [4 张](./combobox/Index.md) | [参考与记录](https://github.com/csdog/shadcn-baselines/blob/3d48a3317291a3d33ae3102542b3120973aad043/combobox/Index.md) |
 | 21 | Command | [4 张](./command/Index.md) | [参考与记录](https://github.com/csdog/shadcn-baselines/blob/3d48a3317291a3d33ae3102542b3120973aad043/command/Index.md) |
 | 22 | Context Menu | [4 张](./context-menu/Index.md) | [参考与记录](https://github.com/csdog/shadcn-baselines/blob/3d48a3317291a3d33ae3102542b3120973aad043/context-menu/Index.md) |
 | 23 | Create | [4 张](./create/Index.md) | [参考与记录](https://github.com/csdog/shadcn-baselines/blob/3d48a3317291a3d33ae3102542b3120973aad043/create/Index.md) |
-| 24 | Data Table | [4 张](./data-table/Index.md) | — |
-| 25 | Date Picker | [4 张](./date-picker/Index.md) | — |
+| 24 | Data Table | [16 张](./data-table/Index.md) | — |
+| 25 | Date Picker | [12 张](./date-picker/Index.md) | — |
 | 26 | Dialog | [4 张](./dialog/Index.md) | [参考与记录](https://github.com/csdog/shadcn-baselines/blob/3d48a3317291a3d33ae3102542b3120973aad043/dialog/Index.md) |
 | 27 | Direction | [4 张](./direction/Index.md) | — |
 | 28 | Drawer | [12 张](./drawer/Index.md) | [参考与记录](https://github.com/csdog/shadcn-baselines/blob/3d48a3317291a3d33ae3102542b3120973aad043/drawer/Index.md) |
@@ -61,7 +61,7 @@
 | 53 | Select | [4 张](./select/Index.md) | [参考与记录](https://github.com/csdog/shadcn-baselines/blob/3d48a3317291a3d33ae3102542b3120973aad043/select/Index.md) |
 | 54 | Separator | [4 张](./separator/Index.md) | [参考与记录](https://github.com/csdog/shadcn-baselines/blob/3d48a3317291a3d33ae3102542b3120973aad043/separator/Index.md) |
 | 55 | Sheet | [4 张](./sheet/Index.md) | [参考与记录](https://github.com/csdog/shadcn-baselines/blob/3d48a3317291a3d33ae3102542b3120973aad043/sheet/Index.md) |
-| 56 | Sidebar | [4 张](./sidebar/Index.md) | [参考与记录](https://github.com/csdog/shadcn-baselines/blob/3d48a3317291a3d33ae3102542b3120973aad043/sidebar/Index.md) |
+| 56 | Sidebar | [12 张](./sidebar/Index.md) | [参考与记录](https://github.com/csdog/shadcn-baselines/blob/3d48a3317291a3d33ae3102542b3120973aad043/sidebar/Index.md) |
 | 57 | Skeleton | [4 张](./skeleton/Index.md) | [参考与记录](https://github.com/csdog/shadcn-baselines/blob/3d48a3317291a3d33ae3102542b3120973aad043/skeleton/Index.md) |
 | 58 | Slider | [4 张](./slider/Index.md) | [参考与记录](https://github.com/csdog/shadcn-baselines/blob/3d48a3317291a3d33ae3102542b3120973aad043/slider/Index.md) |
 | 59 | Spinner | [4 张](./spinner/Index.md) | [参考与记录](https://github.com/csdog/shadcn-baselines/blob/3d48a3317291a3d33ae3102542b3120973aad043/spinner/Index.md) |

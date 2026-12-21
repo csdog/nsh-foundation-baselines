@@ -24,3 +24,15 @@
 | 18 | rtl / initial | desktop / dark | ![Carousel dark](./carousel-rtl-desktop-dark.png) | ![shadcn dark](https://github.com/csdog/shadcn-baselines/raw/3d48a3317291a3d33ae3102542b3120973aad043/carousel/carousel-rtl-initial-dark.png) |
 | 19 | rtl / initial | phone / light | ![Carousel light](./carousel-rtl-phone-light.png) | ![shadcn light](https://github.com/csdog/shadcn-baselines/raw/3d48a3317291a3d33ae3102542b3120973aad043/carousel/carousel-rtl-initial-light.png) |
 | 20 | rtl / initial | phone / dark | ![Carousel dark](./carousel-rtl-phone-dark.png) | ![shadcn dark](https://github.com/csdog/shadcn-baselines/raw/3d48a3317291a3d33ae3102542b3120973aad043/carousel/carousel-rtl-initial-dark.png) |
+| 21 | orientation / first | desktop / light | ![Carousel light](./carousel-vertical-first-desktop-light.png) | — |
+| 22 | orientation / first | desktop / dark | ![Carousel dark](./carousel-vertical-first-desktop-dark.png) | — |
+| 23 | orientation / first | phone / light | ![Carousel light](./carousel-vertical-first-phone-light.png) | — |
+| 24 | orientation / first | phone / dark | ![Carousel dark](./carousel-vertical-first-phone-dark.png) | — |
+| 25 | orientation / next | desktop / light | ![Carousel light](./carousel-vertical-next-desktop-light.png) | — |
+| 26 | orientation / next | desktop / dark | ![Carousel dark](./carousel-vertical-next-desktop-dark.png) | — |
+| 27 | orientation / next | phone / light | ![Carousel light](./carousel-vertical-next-phone-light.png) | — |
+| 28 | orientation / next | phone / dark | ![Carousel dark](./carousel-vertical-next-phone-dark.png) | — |
+| 29 | orientation / previous | desktop / light | ![Carousel light](./carousel-vertical-previous-desktop-light.png) | — |
+| 30 | orientation / previous | desktop / dark | ![Carousel dark](./carousel-vertical-previous-desktop-dark.png) | — |
+| 31 | orientation / previous | phone / light | ![Carousel light](./carousel-vertical-previous-phone-light.png) | — |
+| 32 | orientation / previous | phone / dark | ![Carousel dark](./carousel-vertical-previous-phone-dark.png) | — |
